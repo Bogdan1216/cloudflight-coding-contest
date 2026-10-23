@@ -1,0 +1,20 @@
+{
+  "purpose": "Previous data-league experiment, archived before replay A/B/C reused the candidate filenames. Current experiment reports live under replay_training and final_candidate_report.md.",
+  "models": [
+    {
+      "filename": "candidate_A_68c7ec717737.onnx",
+      "sha256": "68c7ec717737f1868014fbdf5d6328bdc4276764c3ddc8b1efe94f8afb4eed4f",
+      "bytes": 2861609
+    },
+    {
+      "filename": "candidate_B_30e9913e8dd0.onnx",
+      "sha256": "30e9913e8dd03bea635d11b961371728f7e66465d26bcb27826c081246dc08bf",
+      "bytes": 2861609
+    },
+    {
+      "filename": "candidate_C_157097134ac6.onnx",
+      "sha256": "157097134ac67dd4380461517e512775cccb312930038edc9863365733f37fda",
+      "bytes": 2861609
+    }
+  ]
+}

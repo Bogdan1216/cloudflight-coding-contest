@@ -1,0 +1,59 @@
+{
+  "reference": "exhaustive clone + official env.step, no optimized capture probes",
+  "tests": [
+    {
+      "row": 0,
+      "match": 10476,
+      "ply": 1,
+      "passed": true
+    },
+    {
+      "row": 10,
+      "match": 10476,
+      "ply": 11,
+      "passed": true
+    },
+    {
+      "row": 50,
+      "match": 11397,
+      "ply": 3,
+      "passed": true
+    },
+    {
+      "row": 100,
+      "match": 11647,
+      "ply": 21,
+      "passed": true
+    },
+    {
+      "row": 150,
+      "match": 11899,
+      "ply": 10,
+      "passed": true
+    },
+    {
+      "row": 180,
+      "match": 12400,
+      "ply": 12,
+      "passed": true
+    },
+    {
+      "row": 230,
+      "match": 13155,
+      "ply": 10,
+      "passed": true
+    },
+    {
+      "row": 250,
+      "match": 13480,
+      "ply": 8,
+      "passed": true
+    },
+    {
+      "row": 278,
+      "match": 13480,
+      "ply": 36,
+      "passed": true
+    }
+  ]
+}

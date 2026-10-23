@@ -1,0 +1,22 @@
+====================================================================
+Colony: One -- submission validator
+model: artifacts\champion_v0.onnx
+====================================================================
+
+1/3  Tournament acceptance contract
+  [ok] accepted by the same acceptance policy used by the tournament server (144.5 ms dry run)
+        the Linux server additionally enforces hard memory/CPU limits this check cannot reproduce on every platform
+
+2/3  Check resource limits
+  [ok] within approximate resource limits
+        resource usage: peak RSS 3 MiB, CPU 0.03 s
+        the Linux server measures virtual address space and CPU time via hard POSIX rlimits; psutil RSS and polled CPU are approximations
+
+3/3  Level 3 match limits
+  [ok] one Level 3 match fits the server's limits (6 actions vs GreedyAgent)
+        resource usage: peak RSS 3 MiB, CPU 0.03 s
+        the server allows 15 s of CPU time per match; matches vary in length, so leave headroom
+
+====================================================================
+ACCEPTED -- this model satisfies the submission contract.
+====================================================================

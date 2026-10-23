@@ -1,0 +1,156 @@
+{
+  "candidate": "A",
+  "initial_sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+  "parameters": 709506,
+  "architecture": "unchanged TournamentNet",
+  "epochs": [
+    {
+      "epoch": 1,
+      "policy_loss": 2.1269284089406333,
+      "value_loss": 0.895304337143898,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 2,
+      "policy_loss": 2.1033504605293274,
+      "value_loss": 0.8547235975662867,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 3,
+      "policy_loss": 2.051271374026934,
+      "value_loss": 0.8903482258319855,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 4,
+      "policy_loss": 2.080359900991122,
+      "value_loss": 0.8369149441520373,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 5,
+      "policy_loss": 2.0657402525345483,
+      "value_loss": 0.8629577408234278,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 6,
+      "policy_loss": 2.0457634776830673,
+      "value_loss": 0.817019060254097,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 7,
+      "policy_loss": 2.005380555987358,
+      "value_loss": 0.8165141120553017,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 8,
+      "policy_loss": 2.044034312168757,
+      "value_loss": 0.8100797285636266,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 9,
+      "policy_loss": 2.0363163401683173,
+      "value_loss": 0.8205050130685171,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 10,
+      "policy_loss": 1.9895319888989131,
+      "value_loss": 0.7765261555711428,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 11,
+      "policy_loss": 2.025959442059199,
+      "value_loss": 0.7615777378280958,
+      "aux_loss": 0.0
+    },
+    {
+      "epoch": 12,
+      "policy_loss": 1.9834837317466736,
+      "value_loss": 0.7420046428839365,
+      "aux_loss": 0.0
+    }
+  ],
+  "sampling_counts": {
+    "counterfactual:CYAN": 3771,
+    "win:MAGENTA": 2801,
+    "standard:CYAN": 5372,
+    "standard:MAGENTA": 5575,
+    "counterfactual:MAGENTA": 3629,
+    "win:CYAN": 2782,
+    "retention:CYAN": 1857,
+    "loss:CYAN": 4650,
+    "loss:MAGENTA": 4584,
+    "retention:MAGENTA": 1843
+  },
+  "source_counts": {
+    "win": 135,
+    "loss": 134,
+    "counterfactual": 249,
+    "standard": 327,
+    "retention": 630
+  },
+  "heldout": {
+    "n": 132,
+    "policy_cross_entropy": 2.0677926540374756,
+    "policy_kl": 0.48916181921958923,
+    "value_mae": 0.6587276458740234,
+    "value_sign_accuracy": 0.6969696879386902,
+    "policy_top1_target_agreement": 0.5530303120613098,
+    "calibration": [
+      {
+        "range": [
+          -1.01,
+          -0.5
+        ],
+        "n": 37,
+        "predicted_win_proxy": 0.08825307339429855,
+        "observed_win": 0.21621622145175934
+      },
+      {
+        "range": [
+          -0.5,
+          0
+        ],
+        "n": 24,
+        "predicted_win_proxy": 0.405831903219223,
+        "observed_win": 0.2916666567325592
+      },
+      {
+        "range": [
+          0,
+          0.5
+        ],
+        "n": 33,
+        "predicted_win_proxy": 0.6028985977172852,
+        "observed_win": 0.5151515007019043
+      },
+      {
+        "range": [
+          0.5,
+          1.01
+        ],
+        "n": 38,
+        "predicted_win_proxy": 0.9057884216308594,
+        "observed_win": 0.7631579041481018
+      }
+    ],
+    "top3_teacher_agreement": 0.8181818127632141,
+    "value_mse": 0.7375786304473877,
+    "kernel_danger_calibration": {
+      "n": 0,
+      "mean_value": null,
+      "mean_target": null
+    }
+  },
+  "heldout_rule": "canonical state hash modulo ten, disjoint exact states",
+  "auxiliary_exported": false,
+  "controls": "same initial weights, optimizer, update budget and source mixture; B/C weight dangerous loss samples; C adds 0.2 auxiliary BCE",
+  "sha256": "0765bcb5e067119f906865d9f639527cc57ccf6bb81ee6307e8ec05cc814341a"
+}

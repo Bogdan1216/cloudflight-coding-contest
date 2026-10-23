@@ -8,6 +8,8 @@ __pycache__/
 *.npz
 *.pt
 *.log
+*.jsonl
+*.pickle
 
 # Keep one submission, the evaluation baseline and the supplied random model.
 *.onnx
@@ -18,3 +20,15 @@ __pycache__/
 # Original contest archives and statement (kept locally)
 /level-3/*.zip
 /level-3/*.pdf
+
+# Audit/training artifacts: retain evidence and only the selected model bytes.
+# Directory exceptions allow the report rules below to reach nested reports.
+/artifacts/**
+!/artifacts/**/
+!/artifacts/**/*.json
+!/artifacts/**/*.md
+!/artifacts/**/*.csv
+!/artifacts/**/*.txt
+!/artifacts/champion_v0.onnx
+!/artifacts/champion_before_replay_training.onnx
+!/artifacts/candidate_C.onnx

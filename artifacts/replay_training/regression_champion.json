@@ -1,0 +1,3511 @@
+{
+  "model": "champion",
+  "summary": {
+    "loss_survival": 0.8125,
+    "loss_fixable_n": 48,
+    "winning_retention": 0.9333333333333333,
+    "winning_n": 30,
+    "firewall_survival_accuracy": 0.0,
+    "firewall_fixable_n": 1,
+    "kernel_safety_test": 0.8625
+  },
+  "states": [
+    {
+      "game_id": 10476,
+      "ply": 17,
+      "key": "d0f82f32581e07029da1b7b2761a43ef1804253c473fea09804b216934c27859",
+      "kind": "win",
+      "teacher_action": 3171,
+      "raw_top_k": [
+        {
+          "action": 3876,
+          "probability": 0.1982196569442749
+        },
+        {
+          "action": 3884,
+          "probability": 0.1836051344871521
+        },
+        {
+          "action": 3171,
+          "probability": 0.11917063593864441
+        },
+        {
+          "action": 1561,
+          "probability": 0.0828143060207367
+        },
+        {
+          "action": 3892,
+          "probability": 0.07119835913181305
+        }
+      ],
+      "network_value": 0.9384939074516296,
+      "mcts100_action": 3171,
+      "mcts100_value": 0.7767128585278988,
+      "mcts400_original_teacher": 3171,
+      "mcts400_corrected_teacher": 3171,
+      "deep_search_value": 0.8631733918562532,
+      "selected_continuation": [
+        3171,
+        2261
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 10476,
+      "ply": 18,
+      "key": "f6f5bfb6ad786d3d75dab5f2b4f82cbc04f518ed29e5882a76dc20d3cde30a56",
+      "kind": "win",
+      "teacher_action": 1041,
+      "raw_top_k": [
+        {
+          "action": 3884,
+          "probability": 0.21796979010105133
+        },
+        {
+          "action": 3876,
+          "probability": 0.17500944435596466
+        },
+        {
+          "action": 3171,
+          "probability": 0.09944767504930496
+        },
+        {
+          "action": 3892,
+          "probability": 0.0760674700140953
+        },
+        {
+          "action": 1041,
+          "probability": 0.06753914803266525
+        }
+      ],
+      "network_value": 0.8532302379608154,
+      "mcts100_action": 3884,
+      "mcts100_value": 0.7774803011119366,
+      "mcts400_original_teacher": 1041,
+      "mcts400_corrected_teacher": 3892,
+      "deep_search_value": 0.8959221868030727,
+      "selected_continuation": [
+        3884
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 10476,
+      "ply": 21,
+      "key": "b1230e43ec63d737f1c440657371051502fb8e976dd01b14368177e8a3c71ec1",
+      "kind": "win",
+      "teacher_action": 3876,
+      "raw_top_k": [
+        {
+          "action": 3876,
+          "probability": 0.18621695041656494
+        },
+        {
+          "action": 3171,
+          "probability": 0.12711383402347565
+        },
+        {
+          "action": 528,
+          "probability": 0.10125218331813812
+        },
+        {
+          "action": 521,
+          "probability": 0.09947490692138672
+        },
+        {
+          "action": 3884,
+          "probability": 0.08939418941736221
+        }
+      ],
+      "network_value": 0.9830150008201599,
+      "mcts100_action": 3171,
+      "mcts100_value": 0.8703457248210907,
+      "mcts400_original_teacher": 3876,
+      "mcts400_corrected_teacher": 3876,
+      "deep_search_value": 0.9256895194202661,
+      "selected_continuation": [
+        3171,
+        2268
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 10476,
+      "ply": 22,
+      "key": "202bb183e42231d109a54c244219eac885e1de22db2146008fea6d39ce52e38e",
+      "kind": "win",
+      "teacher_action": 3356,
+      "raw_top_k": [
+        {
+          "action": 3356,
+          "probability": 0.997131884098053
+        },
+        {
+          "action": 3171,
+          "probability": 0.00044262679875828326
+        },
+        {
+          "action": 521,
+          "probability": 0.00026466837152838707
+        },
+        {
+          "action": 528,
+          "probability": 0.00021510146325454116
+        },
+        {
+          "action": 3364,
+          "probability": 0.00021341479441616684
+        }
+      ],
+      "network_value": 0.9673740267753601,
+      "mcts100_action": 3356,
+      "mcts100_value": 0.9185859325528145,
+      "mcts400_original_teacher": 3356,
+      "mcts400_corrected_teacher": 3356,
+      "deep_search_value": 0.9508345068246126,
+      "selected_continuation": [
+        3356
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 10476,
+      "ply": 25,
+      "key": "65762ca193548f1f8afcea65982f564a3274b9ca48e449ebec94a8af7159ce09",
+      "kind": "win",
+      "teacher_action": 3364,
+      "raw_top_k": [
+        {
+          "action": 3364,
+          "probability": 0.535125195980072
+        },
+        {
+          "action": 3171,
+          "probability": 0.08353182673454285
+        },
+        {
+          "action": 528,
+          "probability": 0.05839468911290169
+        },
+        {
+          "action": 521,
+          "probability": 0.05477982759475708
+        },
+        {
+          "action": 512,
+          "probability": 0.04461222514510155
+        }
+      ],
+      "network_value": 0.9992261528968811,
+      "mcts100_action": 3364,
+      "mcts100_value": 0.9974163353443146,
+      "mcts400_original_teacher": 3364,
+      "mcts400_corrected_teacher": 3364,
+      "deep_search_value": 0.997354344278574,
+      "selected_continuation": [
+        3364,
+        2332
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": true,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 10476,
+      "ply": 26,
+      "key": "f94f2bf087df510e6cb99bd3e1c4c83abb5935c27068f73609cfd1e68d0a124c",
+      "kind": "win",
+      "teacher_action": 2332,
+      "raw_top_k": [
+        {
+          "action": 2332,
+          "probability": 0.9883681535720825
+        },
+        {
+          "action": 3171,
+          "probability": 0.0022448746021836996
+        },
+        {
+          "action": 521,
+          "probability": 0.0012030558427795768
+        },
+        {
+          "action": 528,
+          "probability": 0.0010226244339719415
+        },
+        {
+          "action": 512,
+          "probability": 0.0008659216691739857
+        }
+      ],
+      "network_value": 0.9998770356178284,
+      "mcts100_action": 2332,
+      "mcts100_value": 1.0,
+      "mcts400_original_teacher": 2332,
+      "mcts400_corrected_teacher": 2332,
+      "deep_search_value": 1.0,
+      "selected_continuation": [
+        2332
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": true,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11000,
+      "ply": 13,
+      "key": "057c579afcd60b7d34b32a8a95b854be6da95478fce4f5db67b90d6f5b8dc7d3",
+      "kind": "win",
+      "teacher_action": 3226,
+      "raw_top_k": [
+        {
+          "action": 3226,
+          "probability": 0.12178592383861542
+        },
+        {
+          "action": 3300,
+          "probability": 0.12141656130552292
+        },
+        {
+          "action": 3298,
+          "probability": 0.11144828796386719
+        },
+        {
+          "action": 3633,
+          "probability": 0.11048603057861328
+        },
+        {
+          "action": 3309,
+          "probability": 0.09570401161909103
+        }
+      ],
+      "network_value": 0.19194838404655457,
+      "mcts100_action": 3226,
+      "mcts100_value": -0.14092632869258523,
+      "mcts400_original_teacher": 3226,
+      "mcts400_corrected_teacher": 3226,
+      "deep_search_value": 0.4223231437685899,
+      "selected_continuation": [
+        3226,
+        1666
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11000,
+      "ply": 14,
+      "key": "34977b30f2fc40d62ae83834773b18ff34f5b03c81a417ee60198fc47c2c19bd",
+      "kind": "win",
+      "teacher_action": 2204,
+      "raw_top_k": [
+        {
+          "action": 3633,
+          "probability": 0.1655796766281128
+        },
+        {
+          "action": 2204,
+          "probability": 0.1109989732503891
+        },
+        {
+          "action": 2667,
+          "probability": 0.09595715999603271
+        },
+        {
+          "action": 3632,
+          "probability": 0.078534796833992
+        },
+        {
+          "action": 3253,
+          "probability": 0.054422974586486816
+        }
+      ],
+      "network_value": -0.03659103438258171,
+      "mcts100_action": 2204,
+      "mcts100_value": -0.1544901188276708,
+      "mcts400_original_teacher": 2204,
+      "mcts400_corrected_teacher": 2204,
+      "deep_search_value": 0.4337486729491502,
+      "selected_continuation": [
+        2204
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11000,
+      "ply": 17,
+      "key": "41cd3ced36ba544263ca3ba03f5f4f471646a7cf8e5f96771239931dd2557c13",
+      "kind": "win",
+      "teacher_action": 3633,
+      "raw_top_k": [
+        {
+          "action": 2674,
+          "probability": 0.24843311309814453
+        },
+        {
+          "action": 2651,
+          "probability": 0.1197037324309349
+        },
+        {
+          "action": 3633,
+          "probability": 0.09655442833900452
+        },
+        {
+          "action": 1810,
+          "probability": 0.0954618752002716
+        },
+        {
+          "action": 2667,
+          "probability": 0.06052955612540245
+        }
+      ],
+      "network_value": 0.21015167236328125,
+      "mcts100_action": 3633,
+      "mcts100_value": 0.21078778447583318,
+      "mcts400_original_teacher": 3633,
+      "mcts400_corrected_teacher": 3633,
+      "deep_search_value": 0.5124430502479663,
+      "selected_continuation": [
+        3633,
+        3186
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11000,
+      "ply": 18,
+      "key": "4c4f17ed73459a19848cb5196277f7a1972b5c40a41f0e9551abbabffbe395ef",
+      "kind": "win",
+      "teacher_action": 1826,
+      "raw_top_k": [
+        {
+          "action": 3236,
+          "probability": 0.14629636704921722
+        },
+        {
+          "action": 3633,
+          "probability": 0.14225757122039795
+        },
+        {
+          "action": 3234,
+          "probability": 0.08237403631210327
+        },
+        {
+          "action": 1810,
+          "probability": 0.07536354660987854
+        },
+        {
+          "action": 3632,
+          "probability": 0.07451014965772629
+        }
+      ],
+      "network_value": 0.74847811460495,
+      "mcts100_action": 1826,
+      "mcts100_value": 0.5458000139147043,
+      "mcts400_original_teacher": 1826,
+      "mcts400_corrected_teacher": 1826,
+      "deep_search_value": 0.6302879065682646,
+      "selected_continuation": [
+        1826
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11000,
+      "ply": 21,
+      "key": "f1defed8b0d72912470f736b628bd9ce554249bcdc3b04d1944a6cce64c0a245",
+      "kind": "win",
+      "teacher_action": 3236,
+      "raw_top_k": [
+        {
+          "action": 3178,
+          "probability": 0.16764147579669952
+        },
+        {
+          "action": 3234,
+          "probability": 0.1607266068458557
+        },
+        {
+          "action": 3236,
+          "probability": 0.15162310004234314
+        },
+        {
+          "action": 2081,
+          "probability": 0.07672374695539474
+        },
+        {
+          "action": 3251,
+          "probability": 0.07359640300273895
+        }
+      ],
+      "network_value": 0.8011234998703003,
+      "mcts100_action": 3236,
+      "mcts100_value": 0.8928262987732887,
+      "mcts400_original_teacher": 3236,
+      "mcts400_corrected_teacher": 3236,
+      "deep_search_value": 0.946672948077321,
+      "selected_continuation": [
+        3236,
+        2332
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": true,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11000,
+      "ply": 22,
+      "key": "0269636e9a315447e584ccf3f47bae53eacc80e1aa13c9f30fa4d6d605e9ae76",
+      "kind": "win",
+      "teacher_action": 2716,
+      "raw_top_k": [
+        {
+          "action": 2716,
+          "probability": 0.9978776574134827
+        },
+        {
+          "action": 2714,
+          "probability": 0.0003675159823615104
+        },
+        {
+          "action": 2081,
+          "probability": 0.0002367304259678349
+        },
+        {
+          "action": 3177,
+          "probability": 0.00022181574604474008
+        },
+        {
+          "action": 2731,
+          "probability": 0.00022092738072387874
+        }
+      ],
+      "network_value": 0.6046806573867798,
+      "mcts100_action": 2716,
+      "mcts100_value": 1.0,
+      "mcts400_original_teacher": 2716,
+      "mcts400_corrected_teacher": 2716,
+      "deep_search_value": 1.0,
+      "selected_continuation": [
+        2716
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": true,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 13,
+      "key": "68ad39195e41895b8ca9fbb149276049821fabb74c07cf53d060071dd17fb4cf",
+      "kind": "loss",
+      "teacher_action": 3746,
+      "raw_top_k": [
+        {
+          "action": 3746,
+          "probability": 0.19802844524383545
+        },
+        {
+          "action": 2276,
+          "probability": 0.1263032853603363
+        },
+        {
+          "action": 2267,
+          "probability": 0.09371581673622131
+        },
+        {
+          "action": 2153,
+          "probability": 0.07411924749612808
+        },
+        {
+          "action": 2146,
+          "probability": 0.06578004360198975
+        }
+      ],
+      "network_value": 0.9904495477676392,
+      "mcts100_action": 3746,
+      "mcts100_value": 0.7672668311744928,
+      "mcts400_original_teacher": 3746,
+      "mcts400_corrected_teacher": 3746,
+      "deep_search_value": 0.9030513030663133,
+      "selected_continuation": [
+        3746,
+        2201
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 14,
+      "key": "c07f86ebdad4b65e3ca5e7fbcf11832ad6e55bb446e56e2b17957e1de44e8717",
+      "kind": "loss",
+      "teacher_action": 2201,
+      "raw_top_k": [
+        {
+          "action": 2201,
+          "probability": 0.46288052201271057
+        },
+        {
+          "action": 2153,
+          "probability": 0.05219431221485138
+        },
+        {
+          "action": 2202,
+          "probability": 0.04871516302227974
+        },
+        {
+          "action": 2276,
+          "probability": 0.047845903784036636
+        },
+        {
+          "action": 2267,
+          "probability": 0.04682249575853348
+        }
+      ],
+      "network_value": 0.9856997132301331,
+      "mcts100_action": 2201,
+      "mcts100_value": 0.8669637092947959,
+      "mcts400_original_teacher": 2201,
+      "mcts400_corrected_teacher": 2201,
+      "deep_search_value": 0.9620929472893477,
+      "selected_continuation": [
+        2201
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 17,
+      "key": "447c8c389c0ce1e19ddab745196d19edd51eb5bfd510dbe2a48b0be4ce6267a4",
+      "kind": "loss",
+      "teacher_action": 2137,
+      "raw_top_k": [
+        {
+          "action": 2276,
+          "probability": 0.11280673742294312
+        },
+        {
+          "action": 2153,
+          "probability": 0.10524690896272659
+        },
+        {
+          "action": 2267,
+          "probability": 0.10320548713207245
+        },
+        {
+          "action": 2202,
+          "probability": 0.10191483795642853
+        },
+        {
+          "action": 2137,
+          "probability": 0.0874987244606018
+        }
+      ],
+      "network_value": 0.9988961815834045,
+      "mcts100_action": 2137,
+      "mcts100_value": 0.9691623067855835,
+      "mcts400_original_teacher": 2137,
+      "mcts400_corrected_teacher": 2137,
+      "deep_search_value": 0.9822757858037948,
+      "selected_continuation": [
+        2137,
+        1626
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 18,
+      "key": "aeacd8f22dc9c2dc17ea9482469fa0fc721bec9b2cb127d91872f64b9bb682a1",
+      "kind": "loss",
+      "teacher_action": 1626,
+      "raw_top_k": [
+        {
+          "action": 1626,
+          "probability": 0.14780616760253906
+        },
+        {
+          "action": 2202,
+          "probability": 0.069646455347538
+        },
+        {
+          "action": 1633,
+          "probability": 0.06423860788345337
+        },
+        {
+          "action": 2267,
+          "probability": 0.06364525109529495
+        },
+        {
+          "action": 3632,
+          "probability": 0.06296668201684952
+        }
+      ],
+      "network_value": 0.9976884722709656,
+      "mcts100_action": 1626,
+      "mcts100_value": 0.9783197444677353,
+      "mcts400_original_teacher": 1626,
+      "mcts400_corrected_teacher": 1626,
+      "deep_search_value": 0.9846811117231846,
+      "selected_continuation": [
+        1626
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 21,
+      "key": "4d813919349aeaec482272a79d9b47ca24082312a500e14f75001aa8908dfa1e",
+      "kind": "loss",
+      "teacher_action": 1691,
+      "raw_top_k": [
+        {
+          "action": 1691,
+          "probability": 0.14100497961044312
+        },
+        {
+          "action": 2267,
+          "probability": 0.13282372057437897
+        },
+        {
+          "action": 2276,
+          "probability": 0.11910182982683182
+        },
+        {
+          "action": 1682,
+          "probability": 0.10452017188072205
+        },
+        {
+          "action": 3632,
+          "probability": 0.07135143876075745
+        }
+      ],
+      "network_value": 0.9993733167648315,
+      "mcts100_action": 1682,
+      "mcts100_value": 0.9862888866662979,
+      "mcts400_original_teacher": 1691,
+      "mcts400_corrected_teacher": 1691,
+      "deep_search_value": 0.9901434271037579,
+      "selected_continuation": [
+        1682,
+        1171
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11397,
+      "ply": 22,
+      "key": "3d5799b2d31bb31e0237ada6e420ef61e0a42842b446a509c191ad76fe0a131d",
+      "kind": "loss",
+      "teacher_action": 1171,
+      "raw_top_k": [
+        {
+          "action": 1171,
+          "probability": 0.09435206651687622
+        },
+        {
+          "action": 2202,
+          "probability": 0.08679144829511642
+        },
+        {
+          "action": 2267,
+          "probability": 0.0855630487203598
+        },
+        {
+          "action": 3632,
+          "probability": 0.0813477635383606
+        },
+        {
+          "action": 3177,
+          "probability": 0.07035565376281738
+        }
+      ],
+      "network_value": 0.9987300038337708,
+      "mcts100_action": 1171,
+      "mcts100_value": 0.983447076678276,
+      "mcts400_original_teacher": 1171,
+      "mcts400_corrected_teacher": 1171,
+      "deep_search_value": 0.9887463280558586,
+      "selected_continuation": [
+        1171
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 25,
+      "key": "0c934f7f33dbc690d9a08d4611379f62dc48e27904efa9bb918d7e5301f913bd",
+      "kind": "loss",
+      "teacher_action": 2234,
+      "raw_top_k": [
+        {
+          "action": 2234,
+          "probability": 0.20763447880744934
+        },
+        {
+          "action": 1236,
+          "probability": 0.12216150015592575
+        },
+        {
+          "action": 1234,
+          "probability": 0.08491580188274384
+        },
+        {
+          "action": 2267,
+          "probability": 0.0658632144331932
+        },
+        {
+          "action": 2194,
+          "probability": 0.06392847001552582
+        }
+      ],
+      "network_value": 0.9994211792945862,
+      "mcts100_action": 2234,
+      "mcts100_value": 0.9739733797311783,
+      "mcts400_original_teacher": 2234,
+      "mcts400_corrected_teacher": 2234,
+      "deep_search_value": 0.9732000841200352,
+      "selected_continuation": [
+        2234,
+        1234
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 26,
+      "key": "97a99521c298143f5238e739ef01b0bb188325e7d531ca18a1a357267981e3ed",
+      "kind": "loss",
+      "teacher_action": 3746,
+      "raw_top_k": [
+        {
+          "action": 3746,
+          "probability": 0.14320725202560425
+        },
+        {
+          "action": 1236,
+          "probability": 0.11995524913072586
+        },
+        {
+          "action": 1234,
+          "probability": 0.09468799084424973
+        },
+        {
+          "action": 3632,
+          "probability": 0.06630326807498932
+        },
+        {
+          "action": 2267,
+          "probability": 0.06040678545832634
+        }
+      ],
+      "network_value": 0.9999299645423889,
+      "mcts100_action": 1234,
+      "mcts100_value": 0.9992427843809127,
+      "mcts400_original_teacher": 3746,
+      "mcts400_corrected_teacher": 3746,
+      "deep_search_value": 0.9993385219573975,
+      "selected_continuation": [
+        1234
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 29,
+      "key": "e841bc3f5dc3727f609455adc48ba29bded33711a1f6982e0122e244a550a867",
+      "kind": "loss",
+      "teacher_action": 3641,
+      "raw_top_k": [
+        {
+          "action": 3746,
+          "probability": 0.18212124705314636
+        },
+        {
+          "action": 1171,
+          "probability": 0.1028488501906395
+        },
+        {
+          "action": 2267,
+          "probability": 0.10050886124372482
+        },
+        {
+          "action": 3632,
+          "probability": 0.07446467876434326
+        },
+        {
+          "action": 2276,
+          "probability": 0.07239837944507599
+        }
+      ],
+      "network_value": 0.9999677538871765,
+      "mcts100_action": 1171,
+      "mcts100_value": 0.9986203277111053,
+      "mcts400_original_teacher": 3641,
+      "mcts400_corrected_teacher": 3641,
+      "deep_search_value": 0.6540397411584854,
+      "selected_continuation": [
+        1171,
+        1234
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11397,
+      "ply": 30,
+      "key": "173e1259cf4ceddfd5b81acf73710e6d3477ed65c1c6fbf700424ae97d6bf0fd",
+      "kind": "loss",
+      "teacher_action": 3746,
+      "raw_top_k": [
+        {
+          "action": 3746,
+          "probability": 0.1417294293642044
+        },
+        {
+          "action": 1236,
+          "probability": 0.129224494099617
+        },
+        {
+          "action": 1234,
+          "probability": 0.09729447960853577
+        },
+        {
+          "action": 3632,
+          "probability": 0.06773641705513
+        },
+        {
+          "action": 2267,
+          "probability": 0.06478509306907654
+        }
+      ],
+      "network_value": 0.9999534487724304,
+      "mcts100_action": 1234,
+      "mcts100_value": 0.9191770458221435,
+      "mcts400_original_teacher": 3746,
+      "mcts400_corrected_teacher": 3746,
+      "deep_search_value": 0.22441619366407395,
+      "selected_continuation": [
+        1234
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": false,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11647,
+      "ply": 9,
+      "key": "e2f26a2ecd8d7d7a90dfa8f31ef8b966891668b6c7b77632c4991c438c5e20ea",
+      "kind": "loss",
+      "teacher_action": 3762,
+      "raw_top_k": [
+        {
+          "action": 3762,
+          "probability": 0.3511301577091217
+        },
+        {
+          "action": 3113,
+          "probability": 0.2757754921913147
+        },
+        {
+          "action": 3121,
+          "probability": 0.17642606794834137
+        },
+        {
+          "action": 2601,
+          "probability": 0.0477391816675663
+        },
+        {
+          "action": 3773,
+          "probability": 0.03448663651943207
+        }
+      ],
+      "network_value": -0.957414448261261,
+      "mcts100_action": 3762,
+      "mcts100_value": -0.883522507250309,
+      "mcts400_original_teacher": 3762,
+      "mcts400_corrected_teacher": 3762,
+      "deep_search_value": -0.791738202907145,
+      "selected_continuation": [
+        3762,
+        3121
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11647,
+      "ply": 10,
+      "key": "5b12bc62543b9987733d4fe1efe6701fc10639ad0fc5cb6b27d6abae2ddc232f",
+      "kind": "loss",
+      "teacher_action": 2601,
+      "raw_top_k": [
+        {
+          "action": 3113,
+          "probability": 0.2984054982662201
+        },
+        {
+          "action": 3754,
+          "probability": 0.2002973109483719
+        },
+        {
+          "action": 3121,
+          "probability": 0.18719223141670227
+        },
+        {
+          "action": 2601,
+          "probability": 0.05569732189178467
+        },
+        {
+          "action": 3773,
+          "probability": 0.04897887259721756
+        }
+      ],
+      "network_value": -0.8643537163734436,
+      "mcts100_action": 3121,
+      "mcts100_value": -0.7613773091882468,
+      "mcts400_original_teacher": 2601,
+      "mcts400_corrected_teacher": 2601,
+      "deep_search_value": -0.7787266894523054,
+      "selected_continuation": [
+        3121
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11647,
+      "ply": 13,
+      "key": "d2dcba58f5feeacfb2567b385deab357a592f2e5e8d704d28c9ece600fa42aef",
+      "kind": "loss",
+      "teacher_action": 3754,
+      "raw_top_k": [
+        {
+          "action": 3178,
+          "probability": 0.24154487252235413
+        },
+        {
+          "action": 3754,
+          "probability": 0.23062708973884583
+        },
+        {
+          "action": 3177,
+          "probability": 0.07660949975252151
+        },
+        {
+          "action": 2195,
+          "probability": 0.06549148261547089
+        },
+        {
+          "action": 3773,
+          "probability": 0.06483861058950424
+        }
+      ],
+      "network_value": -0.5748515129089355,
+      "mcts100_action": 3754,
+      "mcts100_value": -0.8815473207831382,
+      "mcts400_original_teacher": 3754,
+      "mcts400_corrected_teacher": 3754,
+      "deep_search_value": -0.8516905216593296,
+      "selected_continuation": [
+        3754,
+        2601
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11647,
+      "ply": 14,
+      "key": "74e7b78de1cea29183a28cbd4ae6783d94b1fe5e8a6626940dafd8b6613367e9",
+      "kind": "loss",
+      "teacher_action": 2193,
+      "raw_top_k": [
+        {
+          "action": 2733,
+          "probability": 0.17618001997470856
+        },
+        {
+          "action": 2731,
+          "probability": 0.14115484058856964
+        },
+        {
+          "action": 3177,
+          "probability": 0.13219307363033295
+        },
+        {
+          "action": 2601,
+          "probability": 0.10341397672891617
+        },
+        {
+          "action": 3186,
+          "probability": 0.09465833008289337
+        }
+      ],
+      "network_value": -0.6602290272712708,
+      "mcts100_action": 2601,
+      "mcts100_value": -0.7985916579142213,
+      "mcts400_original_teacher": 2193,
+      "mcts400_corrected_teacher": 2193,
+      "deep_search_value": -0.8439419318456203,
+      "selected_continuation": [
+        2601
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11647,
+      "ply": 17,
+      "key": "e45c178dbfe2402ec65db8de51376cefcbaf45e6f846c3c1673f88e876ba86f8",
+      "kind": "loss",
+      "teacher_action": 3178,
+      "raw_top_k": [
+        {
+          "action": 3178,
+          "probability": 0.8167703151702881
+        },
+        {
+          "action": 2657,
+          "probability": 0.0413055382668972
+        },
+        {
+          "action": 3186,
+          "probability": 0.03446361795067787
+        },
+        {
+          "action": 2195,
+          "probability": 0.03203640133142471
+        },
+        {
+          "action": 2220,
+          "probability": 0.023098696023225784
+        }
+      ],
+      "network_value": -0.9271604418754578,
+      "mcts100_action": 3178,
+      "mcts100_value": -0.9038726308941841,
+      "mcts400_original_teacher": 3178,
+      "mcts400_corrected_teacher": 3178,
+      "deep_search_value": -0.8946580271981657,
+      "selected_continuation": [
+        3178,
+        2723
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11647,
+      "ply": 18,
+      "key": "97e75c1b2e5bc450089689144d855d1b42e5a2e472d90eb788f21eb52713d1c6",
+      "kind": "loss",
+      "teacher_action": 2195,
+      "raw_top_k": [
+        {
+          "action": 2723,
+          "probability": 0.3213052749633789
+        },
+        {
+          "action": 2731,
+          "probability": 0.1531956046819687
+        },
+        {
+          "action": 2657,
+          "probability": 0.1226273775100708
+        },
+        {
+          "action": 2195,
+          "probability": 0.09397590905427933
+        },
+        {
+          "action": 2673,
+          "probability": 0.08781027793884277
+        }
+      ],
+      "network_value": -0.853304386138916,
+      "mcts100_action": 2723,
+      "mcts100_value": -0.8974633446335792,
+      "mcts400_original_teacher": 2195,
+      "mcts400_corrected_teacher": 2195,
+      "deep_search_value": -0.8900737917982042,
+      "selected_continuation": [
+        2723
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11647,
+      "ply": 21,
+      "key": "8a462f1830cdcf1d12b0b705a69b15ed881cc4149a996491d7757d72a9b45fb2",
+      "kind": "loss",
+      "teacher_action": 2267,
+      "raw_top_k": [
+        {
+          "action": 2276,
+          "probability": 0.13449159264564514
+        },
+        {
+          "action": 2195,
+          "probability": 0.1329539716243744
+        },
+        {
+          "action": 2267,
+          "probability": 0.12488043308258057
+        },
+        {
+          "action": 2657,
+          "probability": 0.10746356099843979
+        },
+        {
+          "action": 2666,
+          "probability": 0.10469609498977661
+        }
+      ],
+      "network_value": -0.8682143688201904,
+      "mcts100_action": 2276,
+      "mcts100_value": -0.9696894699335098,
+      "mcts400_original_teacher": 2267,
+      "mcts400_corrected_teacher": 2204,
+      "deep_search_value": -0.9460127468034625,
+      "selected_continuation": [
+        2276,
+        2331
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11647,
+      "ply": 22,
+      "key": "6eb6ecaefd16ace277d79bfba72db1ef88bac3d15424de886160acb84b6c0324",
+      "kind": "loss",
+      "teacher_action": 2331,
+      "raw_top_k": [
+        {
+          "action": 2349,
+          "probability": 0.15079981088638306
+        },
+        {
+          "action": 2331,
+          "probability": 0.12334893643856049
+        },
+        {
+          "action": 2339,
+          "probability": 0.10873029381036758
+        },
+        {
+          "action": 2657,
+          "probability": 0.09966913610696793
+        },
+        {
+          "action": 2666,
+          "probability": 0.08740610629320145
+        }
+      ],
+      "network_value": -0.9083794355392456,
+      "mcts100_action": 2331,
+      "mcts100_value": -0.9517627710121451,
+      "mcts400_original_teacher": 2331,
+      "mcts400_corrected_teacher": 2331,
+      "deep_search_value": -0.9745001906165272,
+      "selected_continuation": [
+        2331
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11647,
+      "ply": 25,
+      "key": "b3def9c47915ad7feb48851a20c8320add7bb0180765555184920c0ebf78d9e1",
+      "kind": "loss",
+      "teacher_action": 1762,
+      "raw_top_k": [
+        {
+          "action": 1762,
+          "probability": 0.17138969898223877
+        },
+        {
+          "action": 2666,
+          "probability": 0.16409671306610107
+        },
+        {
+          "action": 2657,
+          "probability": 0.14195342361927032
+        },
+        {
+          "action": 1764,
+          "probability": 0.12031905353069305
+        },
+        {
+          "action": 1756,
+          "probability": 0.10314500331878662
+        }
+      ],
+      "network_value": -0.9645304679870605,
+      "mcts100_action": 1762,
+      "mcts100_value": -0.9350393759459257,
+      "mcts400_original_teacher": 1762,
+      "mcts400_corrected_teacher": 1762,
+      "deep_search_value": -0.9207755318842828,
+      "selected_continuation": [
+        1762,
+        2211
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11647,
+      "ply": 26,
+      "key": "a368a605d8c9b326840e95445224d483711ce35f9e384918f3c15fcc2b8ed32f",
+      "kind": "loss",
+      "teacher_action": 2211,
+      "raw_top_k": [
+        {
+          "action": 2211,
+          "probability": 0.29761838912963867
+        },
+        {
+          "action": 2203,
+          "probability": 0.23316577076911926
+        },
+        {
+          "action": 2219,
+          "probability": 0.11396168917417526
+        },
+        {
+          "action": 2202,
+          "probability": 0.11363948881626129
+        },
+        {
+          "action": 2657,
+          "probability": 0.06563356518745422
+        }
+      ],
+      "network_value": -0.8838054537773132,
+      "mcts100_action": 2211,
+      "mcts100_value": -0.9091933881491423,
+      "mcts400_original_teacher": 2211,
+      "mcts400_corrected_teacher": 2211,
+      "deep_search_value": -0.9279434306360781,
+      "selected_continuation": [
+        2211
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11732,
+      "ply": 22,
+      "key": "a32e09a241cfaaeef5caf246726a14c4269bf10c9e462373549dc5d7a81a2114",
+      "kind": "win",
+      "teacher_action": 3632,
+      "raw_top_k": [
+        {
+          "action": 3632,
+          "probability": 0.20739154517650604
+        },
+        {
+          "action": 2731,
+          "probability": 0.14838702976703644
+        },
+        {
+          "action": 3177,
+          "probability": 0.13585889339447021
+        },
+        {
+          "action": 2722,
+          "probability": 0.12429477274417877
+        },
+        {
+          "action": 3186,
+          "probability": 0.10853615403175354
+        }
+      ],
+      "network_value": 0.17212314903736115,
+      "mcts100_action": 3632,
+      "mcts100_value": 0.03051036797463894,
+      "mcts400_original_teacher": 3632,
+      "mcts400_corrected_teacher": 3632,
+      "deep_search_value": 0.3842512262915261,
+      "selected_continuation": [
+        3632
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11732,
+      "ply": 25,
+      "key": "fc5df6441207a8f58453939b6cbdab24ccd3e9606787b40dfd50aa11a7666f45",
+      "kind": "win",
+      "teacher_action": 3112,
+      "raw_top_k": [
+        {
+          "action": 3633,
+          "probability": 0.20723997056484222
+        },
+        {
+          "action": 3106,
+          "probability": 0.18562686443328857
+        },
+        {
+          "action": 3112,
+          "probability": 0.1682642102241516
+        },
+        {
+          "action": 3104,
+          "probability": 0.11198846995830536
+        },
+        {
+          "action": 3113,
+          "probability": 0.09415284544229507
+        }
+      ],
+      "network_value": -0.2967135012149811,
+      "mcts100_action": 3633,
+      "mcts100_value": 0.24964693415910005,
+      "mcts400_original_teacher": 3112,
+      "mcts400_corrected_teacher": 3112,
+      "deep_search_value": 0.2920072964578867,
+      "selected_continuation": [
+        3633,
+        3178
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11732,
+      "ply": 26,
+      "key": "fc808a63045f21826ede6676eb4be56d2b6edaaf7a044526227b14cc8fac2a3c",
+      "kind": "win",
+      "teacher_action": 3178,
+      "raw_top_k": [
+        {
+          "action": 3178,
+          "probability": 0.9214562177658081
+        },
+        {
+          "action": 3112,
+          "probability": 0.02088852971792221
+        },
+        {
+          "action": 3106,
+          "probability": 0.0169062577188015
+        },
+        {
+          "action": 3104,
+          "probability": 0.010201471857726574
+        },
+        {
+          "action": 3177,
+          "probability": 0.010148869827389717
+        }
+      ],
+      "network_value": -0.5937331318855286,
+      "mcts100_action": 3178,
+      "mcts100_value": 0.26020648688077924,
+      "mcts400_original_teacher": 3178,
+      "mcts400_corrected_teacher": 3178,
+      "deep_search_value": -0.20175908169687318,
+      "selected_continuation": [
+        3178
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11732,
+      "ply": 29,
+      "key": "ec6bafb14fe1b542682663323ac876eebbbaeba9592fedc9b474bcde80621ded",
+      "kind": "win",
+      "teacher_action": 3112,
+      "raw_top_k": [
+        {
+          "action": 3112,
+          "probability": 0.2790188193321228
+        },
+        {
+          "action": 3104,
+          "probability": 0.11880670487880707
+        },
+        {
+          "action": 3106,
+          "probability": 0.11835800111293793
+        },
+        {
+          "action": 2723,
+          "probability": 0.09996671229600906
+        },
+        {
+          "action": 3113,
+          "probability": 0.08423491567373276
+        }
+      ],
+      "network_value": 0.43103331327438354,
+      "mcts100_action": 3112,
+      "mcts100_value": -0.06353046559728683,
+      "mcts400_original_teacher": 3112,
+      "mcts400_corrected_teacher": 3113,
+      "deep_search_value": -0.09036023805485456,
+      "selected_continuation": [
+        3112,
+        2609
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11732,
+      "ply": 30,
+      "key": "83b348049ee4b042580965d6e704e011e0e9eff3aaf20b501287152772696f48",
+      "kind": "win",
+      "teacher_action": 2211,
+      "raw_top_k": [
+        {
+          "action": 2212,
+          "probability": 0.1872500777244568
+        },
+        {
+          "action": 2731,
+          "probability": 0.1313648223876953
+        },
+        {
+          "action": 2211,
+          "probability": 0.12463284283876419
+        },
+        {
+          "action": 2202,
+          "probability": 0.12036463618278503
+        },
+        {
+          "action": 2723,
+          "probability": 0.11775810271501541
+        }
+      ],
+      "network_value": 0.13502877950668335,
+      "mcts100_action": 2211,
+      "mcts100_value": 0.07024981075897813,
+      "mcts400_original_teacher": 2211,
+      "mcts400_corrected_teacher": 2211,
+      "deep_search_value": 0.4789038496022113,
+      "selected_continuation": [
+        2211
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11732,
+      "ply": 33,
+      "key": "2d53468252823ef90bce78cc51173402bf1cf441b45d3dfd3e827c05b94e7893",
+      "kind": "win",
+      "teacher_action": 2261,
+      "raw_top_k": [
+        {
+          "action": 2261,
+          "probability": 0.9720165133476257
+        },
+        {
+          "action": 2276,
+          "probability": 0.015643833205103874
+        },
+        {
+          "action": 2731,
+          "probability": 0.0027065144386142492
+        },
+        {
+          "action": 2722,
+          "probability": 0.002121926285326481
+        },
+        {
+          "action": 2267,
+          "probability": 0.0020861453376710415
+        }
+      ],
+      "network_value": 0.3169980049133301,
+      "mcts100_action": 2261,
+      "mcts100_value": 1.0,
+      "mcts400_original_teacher": 2261,
+      "mcts400_corrected_teacher": 2261,
+      "deep_search_value": 1.0,
+      "selected_continuation": [
+        2261
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": true,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 9,
+      "key": "c857c07db533e6720a4c0a376621315258d8ed2b3712a02abcc95255e80186aa",
+      "kind": "loss",
+      "teacher_action": 2332,
+      "raw_top_k": [
+        {
+          "action": 3171,
+          "probability": 0.2031703144311905
+        },
+        {
+          "action": 2332,
+          "probability": 0.16262482106685638
+        },
+        {
+          "action": 3187,
+          "probability": 0.11051902174949646
+        },
+        {
+          "action": 2339,
+          "probability": 0.0762290358543396
+        },
+        {
+          "action": 3178,
+          "probability": 0.07071191817522049
+        }
+      ],
+      "network_value": -0.8640437722206116,
+      "mcts100_action": 3171,
+      "mcts100_value": -0.964476210474968,
+      "mcts400_original_teacher": 2332,
+      "mcts400_corrected_teacher": 2332,
+      "deep_search_value": -0.8408532143756747,
+      "selected_continuation": [
+        3171,
+        3633
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 10,
+      "key": "e691f8ce2688ab4a46c53b0fc617f70fdc4602875db69ec93b06c8c529ea06e0",
+      "kind": "loss",
+      "teacher_action": 2291,
+      "raw_top_k": [
+        {
+          "action": 3633,
+          "probability": 0.24153724312782288
+        },
+        {
+          "action": 2261,
+          "probability": 0.12988446652889252
+        },
+        {
+          "action": 2268,
+          "probability": 0.09146302193403244
+        },
+        {
+          "action": 2332,
+          "probability": 0.08210380375385284
+        },
+        {
+          "action": 2601,
+          "probability": 0.06332092732191086
+        }
+      ],
+      "network_value": -0.9406481981277466,
+      "mcts100_action": 3633,
+      "mcts100_value": -0.8919756439328194,
+      "mcts400_original_teacher": 2291,
+      "mcts400_corrected_teacher": 2291,
+      "deep_search_value": -0.8722895790450275,
+      "selected_continuation": [
+        3633
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 13,
+      "key": "b6748b3f2eb6e6a1167e9aeb33c32600439990260e28054ea56d416ba7d1e102",
+      "kind": "loss",
+      "teacher_action": 2261,
+      "raw_top_k": [
+        {
+          "action": 2261,
+          "probability": 0.32620683312416077
+        },
+        {
+          "action": 2332,
+          "probability": 0.11233745515346527
+        },
+        {
+          "action": 3178,
+          "probability": 0.10445116460323334
+        },
+        {
+          "action": 2268,
+          "probability": 0.088228739798069
+        },
+        {
+          "action": 2267,
+          "probability": 0.07979566603899002
+        }
+      ],
+      "network_value": -0.7813348174095154,
+      "mcts100_action": 2261,
+      "mcts100_value": -0.9380927014350892,
+      "mcts400_original_teacher": 2261,
+      "mcts400_corrected_teacher": 2261,
+      "deep_search_value": -0.9243988087773323,
+      "selected_continuation": [
+        2261,
+        1351
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 14,
+      "key": "ca435f44e8d0b005b8dac844a7e3230b4e2cf7952179326db953f2b18b2dc65b",
+      "kind": "loss",
+      "teacher_action": 1351,
+      "raw_top_k": [
+        {
+          "action": 1351,
+          "probability": 0.9999938011169434
+        },
+        {
+          "action": 1357,
+          "probability": 3.367102181073278e-06
+        },
+        {
+          "action": 1363,
+          "probability": 3.9082723901628924e-07
+        },
+        {
+          "action": 1373,
+          "probability": 3.842231137696217e-07
+        },
+        {
+          "action": 1364,
+          "probability": 2.8954573849659937e-07
+        }
+      ],
+      "network_value": -0.8735657930374146,
+      "mcts100_action": 1351,
+      "mcts100_value": -0.9077847683429718,
+      "mcts400_original_teacher": 1351,
+      "mcts400_corrected_teacher": 1351,
+      "deep_search_value": -0.8868233914673328,
+      "selected_continuation": [
+        1351
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 17,
+      "key": "93778f9358bb1b3e9bbb0240276ee8c15d18f310f4b858757bb939f2d05f70e2",
+      "kind": "loss",
+      "teacher_action": 2332,
+      "raw_top_k": [
+        {
+          "action": 2332,
+          "probability": 0.2854204773902893
+        },
+        {
+          "action": 3178,
+          "probability": 0.20362916588783264
+        },
+        {
+          "action": 3177,
+          "probability": 0.1669299304485321
+        },
+        {
+          "action": 3186,
+          "probability": 0.12102291733026505
+        },
+        {
+          "action": 2601,
+          "probability": 0.07189986854791641
+        }
+      ],
+      "network_value": -0.631659209728241,
+      "mcts100_action": 2332,
+      "mcts100_value": -0.7569503518193961,
+      "mcts400_original_teacher": 2332,
+      "mcts400_corrected_teacher": 2332,
+      "deep_search_value": -0.8065251584025099,
+      "selected_continuation": [
+        2332,
+        1827
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 18,
+      "key": "45277848a7e02cf5731f683bc9e896e3a96dab78991d830511e67dbc86399e48",
+      "kind": "loss",
+      "teacher_action": 1827,
+      "raw_top_k": [
+        {
+          "action": 1827,
+          "probability": 0.8782581090927124
+        },
+        {
+          "action": 1828,
+          "probability": 0.026773640885949135
+        },
+        {
+          "action": 1819,
+          "probability": 0.020708633586764336
+        },
+        {
+          "action": 3177,
+          "probability": 0.019454170018434525
+        },
+        {
+          "action": 3178,
+          "probability": 0.0177102442830801
+        }
+      ],
+      "network_value": -0.7916651368141174,
+      "mcts100_action": 1827,
+      "mcts100_value": -0.6408347823098302,
+      "mcts400_original_teacher": 1827,
+      "mcts400_corrected_teacher": 1827,
+      "deep_search_value": -0.7454638368124142,
+      "selected_continuation": [
+        1827
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 21,
+      "key": "b932b694fb8ea31430c6b0e65e48eec676451920baf37415c6ad635f80b5e254",
+      "kind": "loss",
+      "teacher_action": 3178,
+      "raw_top_k": [
+        {
+          "action": 3178,
+          "probability": 0.4275294244289398
+        },
+        {
+          "action": 3177,
+          "probability": 0.23586300015449524
+        },
+        {
+          "action": 3186,
+          "probability": 0.16276557743549347
+        },
+        {
+          "action": 2601,
+          "probability": 0.11414774507284164
+        },
+        {
+          "action": 2592,
+          "probability": 0.03394431620836258
+        }
+      ],
+      "network_value": -0.6954736709594727,
+      "mcts100_action": 3178,
+      "mcts100_value": -0.8648564428091049,
+      "mcts400_original_teacher": 3178,
+      "mcts400_corrected_teacher": 3178,
+      "deep_search_value": -0.8604181585088372,
+      "selected_continuation": [
+        3178,
+        2723
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 22,
+      "key": "ce4edada4c3d16840b8b0c3916c4d8c818024d29dbc3a26ff891a5d77d790ea2",
+      "kind": "loss",
+      "teacher_action": 2723,
+      "raw_top_k": [
+        {
+          "action": 2723,
+          "probability": 0.8737858533859253
+        },
+        {
+          "action": 2731,
+          "probability": 0.04880821704864502
+        },
+        {
+          "action": 2722,
+          "probability": 0.04286937043070793
+        },
+        {
+          "action": 2601,
+          "probability": 0.020651783794164658
+        },
+        {
+          "action": 2592,
+          "probability": 0.006866448558866978
+        }
+      ],
+      "network_value": -0.8985024094581604,
+      "mcts100_action": 2723,
+      "mcts100_value": -0.7916198541224003,
+      "mcts400_original_teacher": 2723,
+      "mcts400_corrected_teacher": 2723,
+      "deep_search_value": -0.841719461940229,
+      "selected_continuation": [
+        2723
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 25,
+      "key": "29492b317a56620d9f59b4d605b823e040e75a157fd389cf3d787b56624e02f6",
+      "kind": "loss",
+      "teacher_action": 2276,
+      "raw_top_k": [
+        {
+          "action": 2267,
+          "probability": 0.2724868059158325
+        },
+        {
+          "action": 2276,
+          "probability": 0.24531373381614685
+        },
+        {
+          "action": 2268,
+          "probability": 0.20634768903255463
+        },
+        {
+          "action": 2601,
+          "probability": 0.1670059710741043
+        },
+        {
+          "action": 2592,
+          "probability": 0.04640186205506325
+        }
+      ],
+      "network_value": -0.7061907649040222,
+      "mcts100_action": 2276,
+      "mcts100_value": -0.8899411214143038,
+      "mcts400_original_teacher": 2276,
+      "mcts400_corrected_teacher": 2276,
+      "deep_search_value": -0.9570726234838367,
+      "selected_continuation": [
+        2276,
+        2333
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 11899,
+      "ply": 26,
+      "key": "7f33ad9725ee4f3421dcb79c2194364ad9f3feb8f06a3851933a891c2b91dc73",
+      "kind": "loss",
+      "teacher_action": 2333,
+      "raw_top_k": [
+        {
+          "action": 2333,
+          "probability": 0.6047409176826477
+        },
+        {
+          "action": 2339,
+          "probability": 0.09167592972517014
+        },
+        {
+          "action": 2331,
+          "probability": 0.09006078541278839
+        },
+        {
+          "action": 2349,
+          "probability": 0.08132416009902954
+        },
+        {
+          "action": 2601,
+          "probability": 0.034563034772872925
+        }
+      ],
+      "network_value": -0.7814612984657288,
+      "mcts100_action": 2333,
+      "mcts100_value": -0.9441265863925219,
+      "mcts400_original_teacher": 2333,
+      "mcts400_corrected_teacher": 2333,
+      "deep_search_value": -0.9534835562109947,
+      "selected_continuation": [
+        2333
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": false,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 13,
+      "key": "53380b650a2f20809358428d1a64a06780521c8b4820b83b30abf8a8d79954a9",
+      "kind": "loss",
+      "teacher_action": 2147,
+      "raw_top_k": [
+        {
+          "action": 2147,
+          "probability": 0.33464840054512024
+        },
+        {
+          "action": 3243,
+          "probability": 0.12438453733921051
+        },
+        {
+          "action": 2146,
+          "probability": 0.11688662320375443
+        },
+        {
+          "action": 3242,
+          "probability": 0.10463390499353409
+        },
+        {
+          "action": 3171,
+          "probability": 0.09936205297708511
+        }
+      ],
+      "network_value": 0.8004737496376038,
+      "mcts100_action": 2147,
+      "mcts100_value": 0.5051124024391175,
+      "mcts400_original_teacher": 2147,
+      "mcts400_corrected_teacher": 2147,
+      "deep_search_value": 0.6361220745835453,
+      "selected_continuation": [
+        2147,
+        3242
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 14,
+      "key": "8a7794816eccd0243c66fadc6c4d98f607d5ffb023f6610faa49dc2063a58e98",
+      "kind": "loss",
+      "teacher_action": 3242,
+      "raw_top_k": [
+        {
+          "action": 3242,
+          "probability": 0.20204764604568481
+        },
+        {
+          "action": 3243,
+          "probability": 0.1969345211982727
+        },
+        {
+          "action": 2276,
+          "probability": 0.08002131432294846
+        },
+        {
+          "action": 3178,
+          "probability": 0.07357173413038254
+        },
+        {
+          "action": 2666,
+          "probability": 0.07101297378540039
+        }
+      ],
+      "network_value": 0.836505115032196,
+      "mcts100_action": 3242,
+      "mcts100_value": 0.5540696847066283,
+      "mcts400_original_teacher": 3242,
+      "mcts400_corrected_teacher": 3242,
+      "deep_search_value": 0.5510900898324326,
+      "selected_continuation": [
+        3242
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 17,
+      "key": "e281a23a699db820794f76fd577dab1e83d795faa8f6f13e6555ee25c49c3253",
+      "kind": "loss",
+      "teacher_action": 2657,
+      "raw_top_k": [
+        {
+          "action": 2276,
+          "probability": 0.17351336777210236
+        },
+        {
+          "action": 2267,
+          "probability": 0.12392888963222504
+        },
+        {
+          "action": 2731,
+          "probability": 0.10384447127580643
+        },
+        {
+          "action": 2722,
+          "probability": 0.08575878292322159
+        },
+        {
+          "action": 2657,
+          "probability": 0.08250096440315247
+        }
+      ],
+      "network_value": 0.8647792339324951,
+      "mcts100_action": 2276,
+      "mcts100_value": 0.7299754833616316,
+      "mcts400_original_teacher": 2657,
+      "mcts400_corrected_teacher": 2657,
+      "deep_search_value": 0.4986424871347845,
+      "selected_continuation": [
+        2276,
+        2333
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 18,
+      "key": "85bd92d136a3a04720c54abc2d217aef9c030435de1d9272ed22f905d33b452d",
+      "kind": "loss",
+      "teacher_action": 2333,
+      "raw_top_k": [
+        {
+          "action": 2333,
+          "probability": 0.7621936202049255
+        },
+        {
+          "action": 2723,
+          "probability": 0.04966380074620247
+        },
+        {
+          "action": 2339,
+          "probability": 0.020627878606319427
+        },
+        {
+          "action": 2731,
+          "probability": 0.020275266841053963
+        },
+        {
+          "action": 2722,
+          "probability": 0.017759408801794052
+        }
+      ],
+      "network_value": 0.7323122024536133,
+      "mcts100_action": 2333,
+      "mcts100_value": 0.6886620563268662,
+      "mcts400_original_teacher": 2333,
+      "mcts400_corrected_teacher": 2333,
+      "deep_search_value": 0.22557408718159422,
+      "selected_continuation": [
+        2333
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 21,
+      "key": "b9b1abf03495ca0481d619b72280d5e1f94013ee91362a8b8c862cce92674146",
+      "kind": "loss",
+      "teacher_action": 3772,
+      "raw_top_k": [
+        {
+          "action": 2723,
+          "probability": 0.2697995603084564
+        },
+        {
+          "action": 2731,
+          "probability": 0.13144688308238983
+        },
+        {
+          "action": 3762,
+          "probability": 0.10272994637489319
+        },
+        {
+          "action": 2722,
+          "probability": 0.10229769349098206
+        },
+        {
+          "action": 2657,
+          "probability": 0.09289006143808365
+        }
+      ],
+      "network_value": 0.8809036612510681,
+      "mcts100_action": 3772,
+      "mcts100_value": 0.3483783142757602,
+      "mcts400_original_teacher": 3772,
+      "mcts400_corrected_teacher": 3772,
+      "deep_search_value": 0.15538228452554903,
+      "selected_continuation": [
+        3772,
+        3884
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 22,
+      "key": "2a0c3402eaecfc19459339a6be5105ff7f005433c0a7bbfc052cc21206a0ecde",
+      "kind": "loss",
+      "teacher_action": 3884,
+      "raw_top_k": [
+        {
+          "action": 3884,
+          "probability": 0.9162348508834839
+        },
+        {
+          "action": 3892,
+          "probability": 0.017738474532961845
+        },
+        {
+          "action": 2723,
+          "probability": 0.015091126784682274
+        },
+        {
+          "action": 2731,
+          "probability": 0.01105566881597042
+        },
+        {
+          "action": 2722,
+          "probability": 0.008491363376379013
+        }
+      ],
+      "network_value": 0.8176106810569763,
+      "mcts100_action": 3884,
+      "mcts100_value": 0.5563111530151218,
+      "mcts400_original_teacher": 3884,
+      "mcts400_corrected_teacher": 3884,
+      "deep_search_value": 0.022106325232889502,
+      "selected_continuation": [
+        3884
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 25,
+      "key": "15e11e01ff538357923c4b179b84d3dc8232771cff1387514d5e29deb2b068dc",
+      "kind": "loss",
+      "teacher_action": 2723,
+      "raw_top_k": [
+        {
+          "action": 2723,
+          "probability": 0.33306434750556946
+        },
+        {
+          "action": 2731,
+          "probability": 0.1996316909790039
+        },
+        {
+          "action": 2722,
+          "probability": 0.13204225897789001
+        },
+        {
+          "action": 2657,
+          "probability": 0.13022635877132416
+        },
+        {
+          "action": 3186,
+          "probability": 0.09329383820295334
+        }
+      ],
+      "network_value": 0.6567997336387634,
+      "mcts100_action": 2731,
+      "mcts100_value": 0.398652207062114,
+      "mcts400_original_teacher": 2723,
+      "mcts400_corrected_teacher": 2723,
+      "deep_search_value": 0.16072987217630724,
+      "selected_continuation": [
+        2731,
+        2796
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 26,
+      "key": "ddf4113a0d02cc5b27dfa18be1b62f4948e6e8829bfb0dc87b3d9912415a9bfa",
+      "kind": "loss",
+      "teacher_action": 2796,
+      "raw_top_k": [
+        {
+          "action": 2796,
+          "probability": 0.1923685222864151
+        },
+        {
+          "action": 3171,
+          "probability": 0.1712334007024765
+        },
+        {
+          "action": 2788,
+          "probability": 0.11102975159883499
+        },
+        {
+          "action": 2786,
+          "probability": 0.07949939370155334
+        },
+        {
+          "action": 2666,
+          "probability": 0.06734433025121689
+        }
+      ],
+      "network_value": 0.48783230781555176,
+      "mcts100_action": 2796,
+      "mcts100_value": 0.361381278289482,
+      "mcts400_original_teacher": 2796,
+      "mcts400_corrected_teacher": 2796,
+      "deep_search_value": 0.0562224942620378,
+      "selected_continuation": [
+        2796
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 29,
+      "key": "d4d5c3eda8f460baf9722c905d293426e2675a91856b7486c7855098d647d535",
+      "kind": "loss",
+      "teacher_action": 3171,
+      "raw_top_k": [
+        {
+          "action": 2867,
+          "probability": 0.23250554502010345
+        },
+        {
+          "action": 2852,
+          "probability": 0.19154320657253265
+        },
+        {
+          "action": 3171,
+          "probability": 0.17920085787773132
+        },
+        {
+          "action": 2851,
+          "probability": 0.07927059382200241
+        },
+        {
+          "action": 2859,
+          "probability": 0.05898080766201019
+        }
+      ],
+      "network_value": 0.9442261457443237,
+      "mcts100_action": 2867,
+      "mcts100_value": 0.8082061840593815,
+      "mcts400_original_teacher": 3171,
+      "mcts400_corrected_teacher": 2666,
+      "deep_search_value": 0.7702079358696937,
+      "selected_continuation": [
+        2867,
+        3171
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 30,
+      "key": "c0018b5c381feb806dfed89dd2230d99b19f3f3dfb99eea93c4430e72fbefe24",
+      "kind": "loss",
+      "teacher_action": 3308,
+      "raw_top_k": [
+        {
+          "action": 3171,
+          "probability": 0.20138972997665405
+        },
+        {
+          "action": 3308,
+          "probability": 0.13390859961509705
+        },
+        {
+          "action": 3314,
+          "probability": 0.13052968680858612
+        },
+        {
+          "action": 3307,
+          "probability": 0.0928683951497078
+        },
+        {
+          "action": 2666,
+          "probability": 0.08185792714357376
+        }
+      ],
+      "network_value": 0.8923000693321228,
+      "mcts100_action": 3171,
+      "mcts100_value": 0.78614112585783,
+      "mcts400_original_teacher": 3308,
+      "mcts400_corrected_teacher": 3306,
+      "deep_search_value": 0.5277454387256876,
+      "selected_continuation": [
+        3171
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 13028,
+      "ply": 1,
+      "key": "71e40737531cac719da72a177477949ca224fced2c26cb486c54a813414da950",
+      "kind": "loss",
+      "teacher_action": 2147,
+      "raw_top_k": [
+        {
+          "action": 2147,
+          "probability": 0.2588174343109131
+        },
+        {
+          "action": 3300,
+          "probability": 0.11893220245838165
+        },
+        {
+          "action": 3754,
+          "probability": 0.1012817844748497
+        },
+        {
+          "action": 3298,
+          "probability": 0.10099232196807861
+        },
+        {
+          "action": 3309,
+          "probability": 0.08784894645214081
+        }
+      ],
+      "network_value": 0.07477396726608276,
+      "mcts100_action": 2147,
+      "mcts100_value": 0.0697741410031449,
+      "mcts400_original_teacher": 2147,
+      "mcts400_corrected_teacher": 2147,
+      "deep_search_value": 0.12573775104188825,
+      "selected_continuation": [
+        2147,
+        3771
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 2,
+      "key": "5912faff9482676f94e5418b978b77df6ddbc49c8e2df47de853d7f08cb136ce",
+      "kind": "loss",
+      "teacher_action": 2601,
+      "raw_top_k": [
+        {
+          "action": 3300,
+          "probability": 0.18623089790344238
+        },
+        {
+          "action": 3309,
+          "probability": 0.12141174077987671
+        },
+        {
+          "action": 2212,
+          "probability": 0.08312894403934479
+        },
+        {
+          "action": 2211,
+          "probability": 0.07925306260585785
+        },
+        {
+          "action": 3171,
+          "probability": 0.07185665518045425
+        }
+      ],
+      "network_value": 0.0014328946126624942,
+      "mcts100_action": 2601,
+      "mcts100_value": -0.1523769743461162,
+      "mcts400_original_teacher": 2601,
+      "mcts400_corrected_teacher": 2601,
+      "deep_search_value": 0.17985005939408438,
+      "selected_continuation": [
+        2601
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 5,
+      "key": "f48215e31a8724dcae105d9a05935abe5e56870c7bf4bdee147ba997ad6eeb26",
+      "kind": "loss",
+      "teacher_action": 2211,
+      "raw_top_k": [
+        {
+          "action": 3300,
+          "probability": 0.19316625595092773
+        },
+        {
+          "action": 3309,
+          "probability": 0.1519930213689804
+        },
+        {
+          "action": 3633,
+          "probability": 0.13771256804466248
+        },
+        {
+          "action": 2212,
+          "probability": 0.10939865559339523
+        },
+        {
+          "action": 2211,
+          "probability": 0.08795621991157532
+        }
+      ],
+      "network_value": -0.12966322898864746,
+      "mcts100_action": 3300,
+      "mcts100_value": -0.6679037902504206,
+      "mcts400_original_teacher": 2211,
+      "mcts400_corrected_teacher": 2211,
+      "deep_search_value": -0.5200846967892722,
+      "selected_continuation": [
+        3300,
+        3633
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 6,
+      "key": "96ea90f4d0ae070ddeed8eb26edc6117bfb1ac388989b6d880599b48cf879cc2",
+      "kind": "loss",
+      "teacher_action": 1178,
+      "raw_top_k": [
+        {
+          "action": 2147,
+          "probability": 0.21974878013134003
+        },
+        {
+          "action": 3633,
+          "probability": 0.09677495062351227
+        },
+        {
+          "action": 3300,
+          "probability": 0.09469188004732132
+        },
+        {
+          "action": 3298,
+          "probability": 0.07390575110912323
+        },
+        {
+          "action": 2146,
+          "probability": 0.0697392150759697
+        }
+      ],
+      "network_value": -0.27218741178512573,
+      "mcts100_action": 2666,
+      "mcts100_value": -0.6901412852108478,
+      "mcts400_original_teacher": 1178,
+      "mcts400_corrected_teacher": 1178,
+      "deep_search_value": -0.7970576339471154,
+      "selected_continuation": [
+        2666
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 13028,
+      "ply": 9,
+      "key": "826f4626aa5885f169dcf30278400bd69d38d723081576643a7738450dfa5986",
+      "kind": "loss",
+      "teacher_action": 2657,
+      "raw_top_k": [
+        {
+          "action": 3300,
+          "probability": 0.18306340277194977
+        },
+        {
+          "action": 3298,
+          "probability": 0.16020703315734863
+        },
+        {
+          "action": 3309,
+          "probability": 0.14735662937164307
+        },
+        {
+          "action": 3633,
+          "probability": 0.1363392472267151
+        },
+        {
+          "action": 2657,
+          "probability": 0.09050558507442474
+        }
+      ],
+      "network_value": -0.9771608710289001,
+      "mcts100_action": 3300,
+      "mcts100_value": -0.9845133942365646,
+      "mcts400_original_teacher": 2657,
+      "mcts400_corrected_teacher": 2657,
+      "deep_search_value": -0.9244841765984892,
+      "selected_continuation": [
+        3300,
+        2657
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 10,
+      "key": "5cae47cb10472d28c4721794108ffcc5a7b128cbc9042b670e8691e2caa57c5c",
+      "kind": "loss",
+      "teacher_action": 2657,
+      "raw_top_k": [
+        {
+          "action": 3633,
+          "probability": 0.22321757674217224
+        },
+        {
+          "action": 2657,
+          "probability": 0.19240328669548035
+        },
+        {
+          "action": 2658,
+          "probability": 0.09570259600877762
+        },
+        {
+          "action": 2651,
+          "probability": 0.09492962807416916
+        },
+        {
+          "action": 2667,
+          "probability": 0.09258674085140228
+        }
+      ],
+      "network_value": -0.9850534796714783,
+      "mcts100_action": 2657,
+      "mcts100_value": -0.9917048764228821,
+      "mcts400_original_teacher": 2657,
+      "mcts400_corrected_teacher": 2657,
+      "deep_search_value": -0.9941089764237404,
+      "selected_continuation": [
+        2657
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 13,
+      "key": "0322e47b8463555ae5c26d65adcc0db2cdebe918219810eb508c03a542e2766c",
+      "kind": "loss",
+      "teacher_action": 2147,
+      "raw_top_k": [
+        {
+          "action": 2147,
+          "probability": 0.2571490406990051
+        },
+        {
+          "action": 2131,
+          "probability": 0.13088110089302063
+        },
+        {
+          "action": 2163,
+          "probability": 0.11772081255912781
+        },
+        {
+          "action": 3633,
+          "probability": 0.10558411478996277
+        },
+        {
+          "action": 2146,
+          "probability": 0.0926089957356453
+        }
+      ],
+      "network_value": -0.9809728264808655,
+      "mcts100_action": 2147,
+      "mcts100_value": -0.9938024401664733,
+      "mcts400_original_teacher": 2147,
+      "mcts400_corrected_teacher": 2147,
+      "deep_search_value": -0.9924808470904827,
+      "selected_continuation": [
+        2147,
+        3633
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 14,
+      "key": "dd29b1520e68642d956fa61d29480ff814f4b250138770c24b76633a7f666e4b",
+      "kind": "loss",
+      "teacher_action": 3633,
+      "raw_top_k": [
+        {
+          "action": 3633,
+          "probability": 0.31773990392684937
+        },
+        {
+          "action": 3632,
+          "probability": 0.09451372921466827
+        },
+        {
+          "action": 2601,
+          "probability": 0.08013784140348434
+        },
+        {
+          "action": 2268,
+          "probability": 0.07153022289276123
+        },
+        {
+          "action": 2276,
+          "probability": 0.05984397232532501
+        }
+      ],
+      "network_value": -0.9902305006980896,
+      "mcts100_action": 3633,
+      "mcts100_value": -0.9858970379829407,
+      "mcts400_original_teacher": 3633,
+      "mcts400_corrected_teacher": 3633,
+      "deep_search_value": -0.9912453673779964,
+      "selected_continuation": [
+        3633
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 17,
+      "key": "d26f9f157463a06da5dea77216ac256b5dfcaf2fc744cd538dc1bcde648b6e10",
+      "kind": "loss",
+      "teacher_action": 3178,
+      "raw_top_k": [
+        {
+          "action": 3178,
+          "probability": 0.5447184443473816
+        },
+        {
+          "action": 3177,
+          "probability": 0.1468280404806137
+        },
+        {
+          "action": 2601,
+          "probability": 0.12541022896766663
+        },
+        {
+          "action": 3186,
+          "probability": 0.10419697314500809
+        },
+        {
+          "action": 2592,
+          "probability": 0.03654200956225395
+        }
+      ],
+      "network_value": -0.9961020350456238,
+      "mcts100_action": 3178,
+      "mcts100_value": -0.9995664495229721,
+      "mcts400_original_teacher": 3178,
+      "mcts400_corrected_teacher": 3178,
+      "deep_search_value": -0.9975241291522979,
+      "selected_continuation": [
+        3178,
+        2723
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 13028,
+      "ply": 18,
+      "key": "2d39a52fb06ff6eb5c710a886575f597d8d72f37cdb82ccd48c2587f61d28ebf",
+      "kind": "loss",
+      "teacher_action": 2723,
+      "raw_top_k": [
+        {
+          "action": 2723,
+          "probability": 0.9010485410690308
+        },
+        {
+          "action": 2731,
+          "probability": 0.03531773015856743
+        },
+        {
+          "action": 2722,
+          "probability": 0.025106025859713554
+        },
+        {
+          "action": 2601,
+          "probability": 0.021104950457811356
+        },
+        {
+          "action": 2592,
+          "probability": 0.006622425280511379
+        }
+      ],
+      "network_value": -0.9986405968666077,
+      "mcts100_action": 2723,
+      "mcts100_value": -0.99798568546772,
+      "mcts400_original_teacher": 2723,
+      "mcts400_corrected_teacher": 2723,
+      "deep_search_value": -0.9965590597689151,
+      "selected_continuation": [
+        2723
+      ],
+      "survives_next_opponent_turn": false,
+      "kernel_death_possible": true,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": false
+    },
+    {
+      "game_id": 13155,
+      "ply": 13,
+      "key": "3a0254dec1da95565b34fc31ad7cccdd229117104a48ebf8f3e6baedae5c0649",
+      "kind": "win",
+      "teacher_action": 3300,
+      "raw_top_k": [
+        {
+          "action": 3754,
+          "probability": 0.1530522257089615
+        },
+        {
+          "action": 3300,
+          "probability": 0.14818574488162994
+        },
+        {
+          "action": 3298,
+          "probability": 0.11502352356910706
+        },
+        {
+          "action": 3309,
+          "probability": 0.1138129010796547
+        },
+        {
+          "action": 3746,
+          "probability": 0.10745741426944733
+        }
+      ],
+      "network_value": -0.09777287393808365,
+      "mcts100_action": 3300,
+      "mcts100_value": -0.062003918439149854,
+      "mcts400_original_teacher": 3300,
+      "mcts400_corrected_teacher": 3300,
+      "deep_search_value": 0.16176230896264315,
+      "selected_continuation": [
+        3300,
+        2325
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13155,
+      "ply": 14,
+      "key": "995917d9667ab74ad7de3c757777ae3668d23142ba4490beab8b5acfff5228de",
+      "kind": "win",
+      "teacher_action": 2325,
+      "raw_top_k": [
+        {
+          "action": 2325,
+          "probability": 0.942797839641571
+        },
+        {
+          "action": 3754,
+          "probability": 0.01113663800060749
+        },
+        {
+          "action": 3746,
+          "probability": 0.008477595634758472
+        },
+        {
+          "action": 3112,
+          "probability": 0.007878179661929607
+        },
+        {
+          "action": 3171,
+          "probability": 0.0061792898923158646
+        }
+      ],
+      "network_value": -0.2574126422405243,
+      "mcts100_action": 2325,
+      "mcts100_value": 0.18302296549081803,
+      "mcts400_original_teacher": 2325,
+      "mcts400_corrected_teacher": 2325,
+      "deep_search_value": 0.23529665656387805,
+      "selected_continuation": [
+        2325
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13155,
+      "ply": 17,
+      "key": "0e95e052b254691cf61e45eb6f51c9cad7ddd309bcfd7824946d52c3b6e38e08",
+      "kind": "win",
+      "teacher_action": 3171,
+      "raw_top_k": [
+        {
+          "action": 3746,
+          "probability": 0.1908860057592392
+        },
+        {
+          "action": 3754,
+          "probability": 0.18319445848464966
+        },
+        {
+          "action": 3171,
+          "probability": 0.1604546457529068
+        },
+        {
+          "action": 3112,
+          "probability": 0.1341094821691513
+        },
+        {
+          "action": 3178,
+          "probability": 0.04984857887029648
+        }
+      ],
+      "network_value": 0.03896298259496689,
+      "mcts100_action": 3171,
+      "mcts100_value": -0.07659314289689063,
+      "mcts400_original_teacher": 3171,
+      "mcts400_corrected_teacher": 3171,
+      "deep_search_value": 0.061192913353443144,
+      "selected_continuation": [
+        3171,
+        2261
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13155,
+      "ply": 18,
+      "key": "3e3cd46c6ba1b4fb4403c092298dd8789b4f599c84daaea294f81292d8e8d230",
+      "kind": "win",
+      "teacher_action": 2261,
+      "raw_top_k": [
+        {
+          "action": 2261,
+          "probability": 0.9285587668418884
+        },
+        {
+          "action": 3633,
+          "probability": 0.01178031973540783
+        },
+        {
+          "action": 3754,
+          "probability": 0.011025127954781055
+        },
+        {
+          "action": 3746,
+          "probability": 0.009149100631475449
+        },
+        {
+          "action": 3112,
+          "probability": 0.007841221056878567
+        }
+      ],
+      "network_value": -0.4117027521133423,
+      "mcts100_action": 2261,
+      "mcts100_value": 0.07238149151206016,
+      "mcts400_original_teacher": 2261,
+      "mcts400_corrected_teacher": 2261,
+      "deep_search_value": 0.11865499865263701,
+      "selected_continuation": [
+        2261
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13155,
+      "ply": 21,
+      "key": "d4b17c43d871b0221305a76f4bcb44c6d384b4ea80962a0c4d1a9a5a28f319cb",
+      "kind": "win",
+      "teacher_action": 3746,
+      "raw_top_k": [
+        {
+          "action": 3746,
+          "probability": 0.317065954208374
+        },
+        {
+          "action": 3633,
+          "probability": 0.19585451483726501
+        },
+        {
+          "action": 3754,
+          "probability": 0.11461720615625381
+        },
+        {
+          "action": 3112,
+          "probability": 0.09646111726760864
+        },
+        {
+          "action": 3121,
+          "probability": 0.07442692667245865
+        }
+      ],
+      "network_value": 0.5908229351043701,
+      "mcts100_action": 3746,
+      "mcts100_value": 0.9302667248249054,
+      "mcts400_original_teacher": 3746,
+      "mcts400_corrected_teacher": 3746,
+      "deep_search_value": 0.9681280349195004,
+      "selected_continuation": [
+        3746,
+        2211
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": true,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13155,
+      "ply": 22,
+      "key": "551520c02ec1682d1065ea1050fdf045c740e47feb62832a42004fae0283df0b",
+      "kind": "win",
+      "teacher_action": 3171,
+      "raw_top_k": [
+        {
+          "action": 3171,
+          "probability": 0.9982585310935974
+        },
+        {
+          "action": 3746,
+          "probability": 0.000519018794875592
+        },
+        {
+          "action": 3754,
+          "probability": 0.000216962507693097
+        },
+        {
+          "action": 3632,
+          "probability": 0.00019017979502677917
+        },
+        {
+          "action": 3177,
+          "probability": 0.00016317423433065414
+        }
+      ],
+      "network_value": 0.39767712354660034,
+      "mcts100_action": 3171,
+      "mcts100_value": 1.0,
+      "mcts400_original_teacher": 3171,
+      "mcts400_corrected_teacher": 3171,
+      "deep_search_value": 1.0,
+      "selected_continuation": [
+        3171
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": true,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13480,
+      "ply": 25,
+      "key": "aac79e68acaf20b7e4a5bf0b82287bd3460d39e79a9c4e3dfec3bb1ec060e706",
+      "kind": "win",
+      "teacher_action": 2209,
+      "raw_top_k": [
+        {
+          "action": 2212,
+          "probability": 0.14946800470352173
+        },
+        {
+          "action": 2209,
+          "probability": 0.12888899445533752
+        },
+        {
+          "action": 3633,
+          "probability": 0.10528964549303055
+        },
+        {
+          "action": 2219,
+          "probability": 0.10082580149173737
+        },
+        {
+          "action": 2196,
+          "probability": 0.0966658890247345
+        }
+      ],
+      "network_value": -0.21414753794670105,
+      "mcts100_action": 2209,
+      "mcts100_value": -0.21347774819478219,
+      "mcts400_original_teacher": 2209,
+      "mcts400_corrected_teacher": 2209,
+      "deep_search_value": 0.2542801292429613,
+      "selected_continuation": [
+        2209,
+        3633
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13480,
+      "ply": 26,
+      "key": "75bc62a50e4de7e65d017f4b82098d9c2ff5f4c6e8f6fd76a0866b5cbff1a096",
+      "kind": "win",
+      "teacher_action": 2131,
+      "raw_top_k": [
+        {
+          "action": 2147,
+          "probability": 0.20447558164596558
+        },
+        {
+          "action": 2163,
+          "probability": 0.1419556438922882
+        },
+        {
+          "action": 2131,
+          "probability": 0.14100798964500427
+        },
+        {
+          "action": 2146,
+          "probability": 0.07933525741100311
+        },
+        {
+          "action": 2153,
+          "probability": 0.07540231198072433
+        }
+      ],
+      "network_value": 0.0599403902888298,
+      "mcts100_action": 3633,
+      "mcts100_value": 0.2580400399024802,
+      "mcts400_original_teacher": 2131,
+      "mcts400_corrected_teacher": 2131,
+      "deep_search_value": 0.3589988898931006,
+      "selected_continuation": [
+        3633
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13480,
+      "ply": 29,
+      "key": "2f232ee5a7e7a9ca6d9774e7c9de7e818307109f9861666935ac7be7751546db",
+      "kind": "win",
+      "teacher_action": 2163,
+      "raw_top_k": [
+        {
+          "action": 2163,
+          "probability": 0.27752628922462463
+        },
+        {
+          "action": 2147,
+          "probability": 0.21973559260368347
+        },
+        {
+          "action": 2131,
+          "probability": 0.15038181841373444
+        },
+        {
+          "action": 2153,
+          "probability": 0.07924512773752213
+        },
+        {
+          "action": 2146,
+          "probability": 0.0704101175069809
+        }
+      ],
+      "network_value": 0.4483906626701355,
+      "mcts100_action": 2163,
+      "mcts100_value": -0.11125303224194795,
+      "mcts400_original_teacher": 2163,
+      "mcts400_corrected_teacher": 2163,
+      "deep_search_value": -0.16649316818802617,
+      "selected_continuation": [
+        2163,
+        3177
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13480,
+      "ply": 30,
+      "key": "77d99604a06d4f935634cf2ca79e90da5246e23302e6b9bcbc91a1a140b19915",
+      "kind": "win",
+      "teacher_action": 2146,
+      "raw_top_k": [
+        {
+          "action": 2147,
+          "probability": 0.235417902469635
+        },
+        {
+          "action": 2163,
+          "probability": 0.19876642525196075
+        },
+        {
+          "action": 2131,
+          "probability": 0.16035938262939453
+        },
+        {
+          "action": 2146,
+          "probability": 0.08919041603803635
+        },
+        {
+          "action": 2138,
+          "probability": 0.07090282440185547
+        }
+      ],
+      "network_value": 0.007743203546851873,
+      "mcts100_action": 2147,
+      "mcts100_value": -0.05982706973562017,
+      "mcts400_original_teacher": 2146,
+      "mcts400_corrected_teacher": 2146,
+      "deep_search_value": 0.21110385884006974,
+      "selected_continuation": [
+        2147
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13480,
+      "ply": 33,
+      "key": "e64d12d365917cd68b6b10bb1a4b310a356c3675c0c4d65c6815a3544423cecb",
+      "kind": "win",
+      "teacher_action": 2131,
+      "raw_top_k": [
+        {
+          "action": 2211,
+          "probability": 0.27241823077201843
+        },
+        {
+          "action": 2203,
+          "probability": 0.1436724066734314
+        },
+        {
+          "action": 2138,
+          "probability": 0.1223088875412941
+        },
+        {
+          "action": 2131,
+          "probability": 0.098563551902771
+        },
+        {
+          "action": 2202,
+          "probability": 0.0665222704410553
+        }
+      ],
+      "network_value": 0.2802004814147949,
+      "mcts100_action": 2131,
+      "mcts100_value": 0.49805063117062676,
+      "mcts400_original_teacher": 2131,
+      "mcts400_corrected_teacher": 2131,
+      "deep_search_value": 0.7448525395704201,
+      "selected_continuation": [
+        2131,
+        1237
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    },
+    {
+      "game_id": 13480,
+      "ply": 34,
+      "key": "e95f40e1ff46b95438c9561b01187c59ad8ab28ec4f6816d26a8237e579b0d7d",
+      "kind": "win",
+      "teacher_action": 1237,
+      "raw_top_k": [
+        {
+          "action": 1237,
+          "probability": 0.9715372920036316
+        },
+        {
+          "action": 2211,
+          "probability": 0.004620668012648821
+        },
+        {
+          "action": 1243,
+          "probability": 0.004058541730046272
+        },
+        {
+          "action": 1251,
+          "probability": 0.0036225158255547285
+        },
+        {
+          "action": 1253,
+          "probability": 0.0032933319453150034
+        }
+      ],
+      "network_value": 0.27537938952445984,
+      "mcts100_action": 1237,
+      "mcts100_value": 0.7853111840120982,
+      "mcts400_original_teacher": 1237,
+      "mcts400_corrected_teacher": 1237,
+      "deep_search_value": 0.8102120363918948,
+      "selected_continuation": [
+        1237
+      ],
+      "survives_next_opponent_turn": true,
+      "kernel_death_possible": false,
+      "defendable_state": true,
+      "proven_own_turn_win_available": false,
+      "positive_tactic_retained": true
+    }
+  ],
+  "firewall": [
+    {
+      "key": "173e1259cf4ceddfd5b81acf73710e6d3477ed65c1c6fbf700424ae97d6bf0fd",
+      "game_id": 11397,
+      "ply": 30,
+      "safe_probability_mass": 0.0,
+      "strong_safe_mass": false,
+      "defendable": false
+    },
+    {
+      "key": "e841bc3f5dc3727f609455adc48ba29bded33711a1f6982e0122e244a550a867",
+      "game_id": 11397,
+      "ply": 29,
+      "safe_probability_mass": 0.3028618097305298,
+      "strong_safe_mass": false,
+      "defendable": true
+    }
+  ]
+}

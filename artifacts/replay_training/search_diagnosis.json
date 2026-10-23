@@ -1,0 +1,349 @@
+[
+  {
+    "game_id": 11397,
+    "ply": 30,
+    "exact_defense": {
+      "safe_actions": [],
+      "kernel_unique_defense": false,
+      "no_safe_turn_completion": true,
+      "quantifier": "exists own completion; all legal opponent-turn continuations"
+    },
+    "budget_curve": [
+      {
+        "simulations": 25,
+        "selected": 3746,
+        "value": 0.9990705013275146,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 4,
+        "selected_visit_fraction": 0.16
+      },
+      {
+        "simulations": 50,
+        "selected": 1236,
+        "value": 0.9990796923637391,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 7,
+        "selected_visit_fraction": 0.14
+      },
+      {
+        "simulations": 100,
+        "selected": 1234,
+        "value": 0.9191770458221435,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 13,
+        "selected_visit_fraction": 0.13
+      },
+      {
+        "simulations": 200,
+        "selected": 1236,
+        "value": 0.5193606039881706,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 18,
+        "selected_visit_fraction": 0.09
+      },
+      {
+        "simulations": 400,
+        "selected": 3746,
+        "value": 0.22441619366407395,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 23,
+        "selected_visit_fraction": 0.0575
+      },
+      {
+        "simulations": 800,
+        "selected": 3746,
+        "value": -0.17547714807093143,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 34,
+        "selected_visit_fraction": 0.0425
+      }
+    ]
+  },
+  {
+    "game_id": 11647,
+    "ply": 26,
+    "exact_defense": {
+      "safe_actions": [
+        2218,
+        2209,
+        2657,
+        2666
+      ],
+      "kernel_unique_defense": false,
+      "no_safe_turn_completion": false,
+      "quantifier": "exists own completion; all legal opponent-turn continuations"
+    },
+    "budget_curve": [
+      {
+        "simulations": 25,
+        "selected": 2211,
+        "value": -0.9024739861488342,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 8,
+        "selected_visit_fraction": 0.32
+      },
+      {
+        "simulations": 50,
+        "selected": 2211,
+        "value": -0.8907499562203884,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 16,
+        "selected_visit_fraction": 0.32
+      },
+      {
+        "simulations": 100,
+        "selected": 2211,
+        "value": -0.9091933881491423,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 33,
+        "selected_visit_fraction": 0.33
+      },
+      {
+        "simulations": 200,
+        "selected": 2211,
+        "value": -0.9345902633294463,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 65,
+        "selected_visit_fraction": 0.325
+      },
+      {
+        "simulations": 400,
+        "selected": 2211,
+        "value": -0.9386588019505143,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 122,
+        "selected_visit_fraction": 0.305
+      },
+      {
+        "simulations": 800,
+        "selected": 2211,
+        "value": -0.9120608158409595,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 192,
+        "selected_visit_fraction": 0.24
+      }
+    ]
+  },
+  {
+    "game_id": 11899,
+    "ply": 26,
+    "exact_defense": {
+      "safe_actions": [],
+      "kernel_unique_defense": false,
+      "no_safe_turn_completion": true,
+      "quantifier": "exists own completion; all legal opponent-turn continuations"
+    },
+    "budget_curve": [
+      {
+        "simulations": 25,
+        "selected": 2333,
+        "value": -0.8823180463910103,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 15,
+        "selected_visit_fraction": 0.6
+      },
+      {
+        "simulations": 50,
+        "selected": 2333,
+        "value": -0.9242368914186955,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 32,
+        "selected_visit_fraction": 0.64
+      },
+      {
+        "simulations": 100,
+        "selected": 2333,
+        "value": -0.9441265863925219,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 65,
+        "selected_visit_fraction": 0.65
+      },
+      {
+        "simulations": 200,
+        "selected": 2333,
+        "value": -0.9262607848271728,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 119,
+        "selected_visit_fraction": 0.595
+      },
+      {
+        "simulations": 400,
+        "selected": 2333,
+        "value": -0.9535345239378512,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 251,
+        "selected_visit_fraction": 0.6275
+      },
+      {
+        "simulations": 800,
+        "selected": 2333,
+        "value": -0.9704885226208717,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 487,
+        "selected_visit_fraction": 0.60875
+      }
+    ]
+  },
+  {
+    "game_id": 12400,
+    "ply": 30,
+    "exact_defense": {
+      "safe_actions": [
+        2666,
+        3186,
+        3178,
+        3194,
+        3314,
+        3316,
+        3306
+      ],
+      "kernel_unique_defense": false,
+      "no_safe_turn_completion": false,
+      "quantifier": "exists own completion; all legal opponent-turn continuations"
+    },
+    "budget_curve": [
+      {
+        "simulations": 25,
+        "selected": 3171,
+        "value": 0.6599604284763336,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 4,
+        "selected_visit_fraction": 0.16
+      },
+      {
+        "simulations": 50,
+        "selected": 3171,
+        "value": 0.7201869568228721,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 10,
+        "selected_visit_fraction": 0.2
+      },
+      {
+        "simulations": 100,
+        "selected": 3171,
+        "value": 0.78614112585783,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 22,
+        "selected_visit_fraction": 0.22
+      },
+      {
+        "simulations": 200,
+        "selected": 3308,
+        "value": 0.6980391013901681,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 52,
+        "selected_visit_fraction": 0.26
+      },
+      {
+        "simulations": 400,
+        "selected": 3308,
+        "value": 0.5741250640375074,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 104,
+        "selected_visit_fraction": 0.26
+      },
+      {
+        "simulations": 800,
+        "selected": 3306,
+        "value": 0.46494623322592815,
+        "safe_defense": true,
+        "survives_next_opponent_turn": true,
+        "visits": 244,
+        "selected_visit_fraction": 0.305
+      }
+    ]
+  },
+  {
+    "game_id": 13028,
+    "ply": 18,
+    "exact_defense": {
+      "safe_actions": [
+        2601,
+        2721,
+        2737
+      ],
+      "kernel_unique_defense": false,
+      "no_safe_turn_completion": false,
+      "quantifier": "exists own completion; all legal opponent-turn continuations"
+    },
+    "budget_curve": [
+      {
+        "simulations": 25,
+        "selected": 2723,
+        "value": -0.9997263932228089,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 15,
+        "selected_visit_fraction": 0.6
+      },
+      {
+        "simulations": 50,
+        "selected": 2723,
+        "value": -0.9998631966114044,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 40,
+        "selected_visit_fraction": 0.8
+      },
+      {
+        "simulations": 100,
+        "selected": 2723,
+        "value": -0.99798568546772,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 86,
+        "selected_visit_fraction": 0.86
+      },
+      {
+        "simulations": 200,
+        "selected": 2723,
+        "value": -0.9976467084884644,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 178,
+        "selected_visit_fraction": 0.89
+      },
+      {
+        "simulations": 400,
+        "selected": 2723,
+        "value": -0.9961703030765057,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 361,
+        "selected_visit_fraction": 0.9025
+      },
+      {
+        "simulations": 800,
+        "selected": 2723,
+        "value": -0.9953222589194775,
+        "safe_defense": false,
+        "survives_next_opponent_turn": false,
+        "visits": 727,
+        "selected_visit_fraction": 0.90875
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "source": "model.onnx",
+  "filename": "artifacts\\champion_before_replay_training.onnx",
+  "sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+  "bytes": 2861609,
+  "opset": 17,
+  "latency_ms": {
+    "1": 0.3668869999819435,
+    "8": 0.9123849999741651,
+    "16": 1.4914670000143815
+  },
+  "validator": "ACCEPTED",
+  "initializer_elements": 713700,
+  "parameter_count": 709506
+}

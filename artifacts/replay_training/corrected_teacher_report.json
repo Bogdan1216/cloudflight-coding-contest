@@ -1,0 +1,7 @@
+{
+  "states": 597,
+  "winning_leaf_value_corrections": 13599,
+  "engine_proven_winning_states": 58,
+  "exact_own_kernel_danger_states": 15,
+  "inference": "Unchanged neural evaluator. Oracle exists only in dataset generation."
+}

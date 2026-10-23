@@ -1,0 +1,21 @@
+{
+  "opponent_sha256": {
+    "historical": "6430c7d23a580631b390d158a3289457b5a34c72171c317c5b9a91aa51c597a8",
+    "previous_B": "30e9913e8dd03bea635d11b961371728f7e66465d26bcb27826c081246dc08bf",
+    "exploiter_C": "33182253171401276cccf5c2088ec1a3c6e3787e4248a2a818b13987f2d2cf2a",
+    "distinct_rejected": "e5ceb2db69a6e054fdf7080e3aa2a63a4ce50b01f4943b3bb64b1f4610804028",
+    "second_adversary": "8e8d3861afacc0bb799e14dc810396830102673d53f725f077df4979e7d40679",
+    "level3": "b0d1079e0226b84d8b94b11d703b0746d85ddfc0e7b3e199e29c906efc47ea2a"
+  },
+  "source_sha256": {
+    "level-3/colony_one/mcts.py": "1374b55952f08fcbe411307fd96ec62832d2712362b2b649a2307948ffbf355e",
+    "level-3/colony_one/env.py": "0bef52825302c38d8c84e6ed02b0502ef1295ab50c1543d0bdda8936fc0044f5",
+    "level-3/colony_one/rules.py": "77ecc7877e8f82de4c1b7215ca141901778ee8e4e4fe333d5375fc1d59deaa66",
+    "level-3/colony_one/encoding.py": "42098cdbcc686269d1e897cfc7b6083390deb972098b7d5ab11cbc5b17310b58",
+    "level-3/colony_one/scene.json": "5489fce67399e60fa5d291d249cb4e524dd90705da5221cb9e2f1a690338270f",
+    "kernel_safety_oracle.py": "262f0d4eb9c47bc854fe981b443ff341de3b2ea046128532d1292ae355ee1739",
+    "replay_train.py": "489017c44c59ed040cd75f3cd745eef3705151c73f732479c16c5c584e042cfb",
+    "replay_arena.py": "9dcdad2bf11d7b8aa3f1ca83b3a7bda60e43237edbb98d7c2e2d09e099289cf0",
+    "league_arena.py": "8d13ca5ff59b72fedf9373a05f40183556d6850dde2ed305419a63c0d638b1dd"
+  }
+}

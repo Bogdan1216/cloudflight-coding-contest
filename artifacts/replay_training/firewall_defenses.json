@@ -1,0 +1,25 @@
+{
+  "173e1259cf4ceddfd5b81acf73710e6d3477ed65c1c6fbf700424ae97d6bf0fd": {
+    "safe_actions": [],
+    "kernel_unique_defense": false,
+    "no_safe_turn_completion": true,
+    "quantifier": "exists own completion; all legal opponent-turn continuations"
+  },
+  "e841bc3f5dc3727f609455adc48ba29bded33711a1f6982e0122e244a550a867": {
+    "safe_actions": [
+      3177,
+      3169,
+      3193,
+      3184,
+      3186,
+      3187,
+      3176,
+      3178,
+      3632,
+      3641
+    ],
+    "kernel_unique_defense": false,
+    "no_safe_turn_completion": false,
+    "quantifier": "exists own completion; all legal opponent-turn continuations"
+  }
+}

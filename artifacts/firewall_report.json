@@ -1,0 +1,220 @@
+{
+  "curriculum_states": [
+    {
+      "game_id": 11397,
+      "ply": 27,
+      "key": "1f24c04d13270e193028cb6ca2ef460f0c496c2ffa176eb5f3ae572f66d83700",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11397,
+      "ply": 28,
+      "key": "0f52d044dea8143ba51c676283c69df2526b7d872037f5afc220f8cef62af106",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11397,
+      "ply": 29,
+      "key": "e841bc3f5dc3727f609455adc48ba29bded33711a1f6982e0122e244a550a867",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 30,
+      "key": "173e1259cf4ceddfd5b81acf73710e6d3477ed65c1c6fbf700424ae97d6bf0fd",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": true
+    },
+    {
+      "game_id": 11397,
+      "ply": 31,
+      "key": "3b221b6f0854c9a2cca4cd4e3ae41d03b35b81825f357d49b0b38f4342a9f5d0",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11397,
+      "ply": 32,
+      "key": "c0297e783b16045b78a634c4813ed1b6160e2e7e4dfce1e31f7b222bd0d85c34",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11647,
+      "ply": 27,
+      "key": "0f270327fcc954e4c7e870e909c4712296a633bc81061e0521f562b5fcee0d8a",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11647,
+      "ply": 28,
+      "key": "3ad02f657190eb70b815c3cd0e7cc0b5c8fb9cf84799afa1a822c7ad4a705929",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11732,
+      "ply": 27,
+      "key": "24fc9f9f8f3b9f5258f7b139f4196064e30e12c695ba6fec24ca62feffbccbd5",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11732,
+      "ply": 28,
+      "key": "e4aae72482ae1ca0458bb77c81e7f628cddcc05ca8ec18f08ba94218de87e70d",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11732,
+      "ply": 29,
+      "key": "ec6bafb14fe1b542682663323ac876eebbbaeba9592fedc9b474bcde80621ded",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11732,
+      "ply": 30,
+      "key": "83b348049ee4b042580965d6e704e011e0e9eff3aaf20b501287152772696f48",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11732,
+      "ply": 31,
+      "key": "8a72ddbfe93a88974864abe10fcdbaee0f28dc925080ceb8628a378932a92ad5",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11732,
+      "ply": 32,
+      "key": "25811e53cbe0a9dafb4ec5345649b4298dcc4bccbfd578e54b42632ef6ccff38",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11899,
+      "ply": 27,
+      "key": "51c80f993cedd3825d5ac094eb3f67aaca89418693219b4f5786e849cb88eaaf",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 11899,
+      "ply": 28,
+      "key": "9b39facdbd994f8e9cdddda906a9431b239b4b86df34d0e1c149c1de194259d0",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 27,
+      "key": "8485fb9173b52c8b874b4887316ee34d93670164983c7cfd355d9b1358ccd7a4",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 28,
+      "key": "622e0566ebfd96d799a85dbf8dc7e361af2c82216f275aa65dbd941fe42f4bbb",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 29,
+      "key": "d4d5c3eda8f460baf9722c905d293426e2675a91856b7486c7855098d647d535",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 30,
+      "key": "c0018b5c381feb806dfed89dd2230d99b19f3f3dfb99eea93c4430e72fbefe24",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 31,
+      "key": "2195216cb6c6f37c5f55b94ed25040882031538a9d77e8776e7886d352679319",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 12400,
+      "ply": 32,
+      "key": "ff213f8bfd484773e504fe55e45bc7e11425e3d9ff444adf21b610247e0d30c6",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 13480,
+      "ply": 27,
+      "key": "d3f44fb67c7a7ba228d29e5ea19302e21ca358ca6cc64f3ca2721405d0199ba9",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 13480,
+      "ply": 28,
+      "key": "9c6630b0dd89a27438c3bc00c258c00d8c7e30270e51fa317942f02fee4a22e7",
+      "turns_until_firewall": 3,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 13480,
+      "ply": 29,
+      "key": "2f232ee5a7e7a9ca6d9774e7c9de7e818307109f9861666935ac7be7751546db",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 13480,
+      "ply": 30,
+      "key": "77d99604a06d4f935634cf2ca79e90da5246e23302e6b9bcbc91a1a140b19915",
+      "turns_until_firewall": 2,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 13480,
+      "ply": 31,
+      "key": "114f2cea572f4c51e0823bd0d5ebb3f7f50335185fda9e3e9d3fc9f281ca2b78",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    },
+    {
+      "game_id": 13480,
+      "ply": 32,
+      "key": "c6e9054507c269c95dc420b324bdf990ae275bc8523adb2ce05b163d53955f8d",
+      "turns_until_firewall": 1,
+      "kernel_on_next_ring": false
+    }
+  ],
+  "definition": "Turns until next firewall includes current turn. Ring danger is stationary projection, not proof of unavoidable death.",
+  "evaluation": {
+    "champion": {
+      "accuracy": 0.0,
+      "fixable_states": 1
+    },
+    "A": {
+      "accuracy": 0.0,
+      "fixable_states": 1
+    },
+    "B": {
+      "accuracy": 0.0,
+      "fixable_states": 1
+    },
+    "C": {
+      "accuracy": 0.0,
+      "fixable_states": 1
+    }
+  },
+  "score_definition": "On defendable critical pre-firewall real positions, at least 0.5 raw legal policy mass on exact safe turn-completion actions. Singleton defendable exposure: no broad generalization claim."
+}

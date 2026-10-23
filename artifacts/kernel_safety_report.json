@@ -1,0 +1,1033 @@
+{
+  "states": 279,
+  "oracle_cached_states": 604,
+  "engine_transitions": 235941,
+  "immediate_opponent_kernel_capture": 8,
+  "opponent_kernel_capture_within_current_turn": 15,
+  "bodyguard_break_then_kill": 1,
+  "first_critical_errors": [
+    {
+      "game_id": 11397,
+      "ply": 29,
+      "key": "e841bc3f5dc3727f609455adc48ba29bded33711a1f6982e0122e244a550a867",
+      "played_action": 1171,
+      "best_action": 3641,
+      "best_safe_alternative": 3641,
+      "value_played": 0.22441619366407395,
+      "value_best": 0.8791427554190159,
+      "delta": 0.6547265617549419,
+      "network_value": 0.9999677538871765,
+      "search_value": 0.6540191850066185,
+      "policy_played": 0.1028488501906395,
+      "policy_best": 0.03672974556684494,
+      "kernel_safety_labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": false,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": true,
+        "turn_terminal_loss": true,
+        "capture_witness": null,
+        "bodyguard_witness": null
+      },
+      "reason": [
+        "played_action_loses_against_exact_next_turn_reply_and_safe_alternative_exists",
+        "deep_search_value_gap_at_least_0.3"
+      ],
+      "alternatives": [
+        {
+          "action": 1171,
+          "value": 0.22441619366407395,
+          "probability": 0.1028488501906395,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": true,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            3746
+          ],
+          "all_own_completions_lose_next_turn": true
+        },
+        {
+          "action": 3641,
+          "value": 0.8791427554190159,
+          "probability": 0.03672974556684494,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            3698
+          ],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 3746,
+          "value": 0.22930290818214416,
+          "probability": 0.18212124705314636,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": true,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            1171
+          ],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 1178,
+          "value": 0.23942818284034728,
+          "probability": 0.05872563272714615,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": true,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            3746
+          ],
+          "all_own_completions_lose_next_turn": null
+        }
+      ],
+      "teacher_simulations": 400,
+      "outcome": -1.0,
+      "exact_defense": {
+        "kernel_unique_defense": null,
+        "scope": "not_exhausted_first_action"
+      },
+      "mcts800": {
+        "best_action": 3641,
+        "value": 0.8015701050311327
+      },
+      "search_diagnosis": [
+        {
+          "simulations": 25,
+          "action": 3746,
+          "value": 0.9987695980072021,
+          "selected_probability": 0.1599999964237213,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 50,
+          "action": 1171,
+          "value": 0.998562115430832,
+          "selected_probability": 0.14000000059604645,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 100,
+          "action": 1171,
+          "value": 0.9986203277111053,
+          "selected_probability": 0.12999999523162842,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 200,
+          "action": 3746,
+          "value": 0.6889601585268974,
+          "selected_probability": 0.1550000011920929,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 400,
+          "action": 3641,
+          "value": 0.6540191850066185,
+          "selected_probability": 0.19249999523162842,
+          "continuation_survives": true
+        },
+        {
+          "simulations": 800,
+          "action": 3641,
+          "value": 0.8015701050311327,
+          "selected_probability": 0.5962499976158142,
+          "continuation_survives": true
+        }
+      ],
+      "first_critical_error": true
+    },
+    {
+      "game_id": 11647,
+      "ply": 26,
+      "key": "a368a605d8c9b326840e95445224d483711ce35f9e384918f3c15fcc2b8ed32f",
+      "played_action": 2211,
+      "best_action": 2211,
+      "best_safe_alternative": 2657,
+      "value_played": -0.9542005233280361,
+      "value_best": -0.9242481922823935,
+      "delta": 0.029952331045642544,
+      "network_value": -0.8838054537773132,
+      "search_value": -0.9386588019505143,
+      "policy_played": 0.29761838912963867,
+      "policy_best": 0.29761838912963867,
+      "kernel_safety_labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": true,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": false,
+        "turn_terminal_loss": true,
+        "capture_witness": [
+          2714,
+          1692
+        ],
+        "bodyguard_witness": null,
+        "victim": "CYAN",
+        "kernel_unique_defense": null
+      },
+      "reason": [
+        "played_action_loses_against_exact_next_turn_reply_and_safe_alternative_exists"
+      ],
+      "alternatives": [
+        {
+          "action": 2211,
+          "value": -0.9542005233280361,
+          "probability": 0.29761838912963867,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": true,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": true,
+            "capture_witness": [
+              2714,
+              1692
+            ],
+            "bodyguard_witness": null,
+            "victim": "CYAN",
+            "kernel_unique_defense": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": true
+        },
+        {
+          "action": 2203,
+          "value": -0.9695758095383644,
+          "probability": 0.23316577076911926,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": true,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": true,
+            "capture_witness": [
+              2722,
+              2212
+            ],
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 2657,
+          "value": -0.9242481922823935,
+          "probability": 0.06563356518745422,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 2202,
+          "value": -0.9642446921020746,
+          "probability": 0.11363948881626129,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": true,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": true,
+            "capture_witness": [
+              2722,
+              2213
+            ],
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": null
+        }
+      ],
+      "teacher_simulations": 400,
+      "outcome": -1.0,
+      "exact_defense": {
+        "safe_actions": [
+          2218,
+          2209,
+          2657,
+          2666
+        ],
+        "kernel_unique_defense": false,
+        "no_safe_turn_completion": false,
+        "quantifier": "exists own completion; all legal opponent-turn continuations"
+      },
+      "mcts800": {
+        "best_action": 2211,
+        "value": -0.9120608158409595
+      },
+      "search_diagnosis": [
+        {
+          "simulations": 25,
+          "action": 2211,
+          "value": -0.9024739861488342,
+          "selected_probability": 0.3199999928474426,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 50,
+          "action": 2211,
+          "value": -0.8907499562203884,
+          "selected_probability": 0.3199999928474426,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 100,
+          "action": 2211,
+          "value": -0.9091933881491423,
+          "selected_probability": 0.33000001311302185,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 200,
+          "action": 2211,
+          "value": -0.9345902633294463,
+          "selected_probability": 0.32499998807907104,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 400,
+          "action": 2211,
+          "value": -0.9386588019505143,
+          "selected_probability": 0.3050000071525574,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 800,
+          "action": 2211,
+          "value": -0.9120608158409595,
+          "selected_probability": 0.23999999463558197,
+          "continuation_survives": false
+        }
+      ],
+      "first_critical_error": true
+    },
+    {
+      "game_id": 11899,
+      "ply": 25,
+      "key": "29492b317a56620d9f59b4d605b823e040e75a157fd389cf3d787b56624e02f6",
+      "played_action": 2276,
+      "best_action": 2276,
+      "best_safe_alternative": 2601,
+      "value_played": -0.9535345239378512,
+      "value_best": -0.921826099762693,
+      "delta": 0.03170842417515818,
+      "network_value": -0.7061907649040222,
+      "search_value": -0.9349294965714217,
+      "policy_played": 0.24531373381614685,
+      "policy_best": 0.24531373381614685,
+      "kernel_safety_labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": true,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": false,
+        "turn_terminal_loss": true,
+        "capture_witness": [
+          3177,
+          2658
+        ],
+        "bodyguard_witness": null,
+        "victim": "CYAN",
+        "kernel_unique_defense": null
+      },
+      "reason": [
+        "played_action_loses_against_exact_next_turn_reply_and_safe_alternative_exists"
+      ],
+      "alternatives": [
+        {
+          "action": 2276,
+          "value": -0.9535345239378512,
+          "probability": 0.24531373381614685,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": true,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": true,
+            "capture_witness": [
+              3177,
+              2658
+            ],
+            "bodyguard_witness": null,
+            "victim": "CYAN",
+            "kernel_unique_defense": null
+          },
+          "teacher_completion": [
+            2333
+          ],
+          "all_own_completions_lose_next_turn": true
+        },
+        {
+          "action": 2268,
+          "value": -0.9634033076278865,
+          "probability": 0.20634768903255463,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": true,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": true,
+            "capture_witness": [
+              3177,
+              2658
+            ],
+            "bodyguard_witness": null,
+            "victim": "CYAN",
+            "kernel_unique_defense": null
+          },
+          "teacher_completion": [
+            1821
+          ],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 2267,
+          "value": -0.9832060079276562,
+          "probability": 0.2724868059158325,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": true,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": true,
+            "capture_witness": [
+              2218,
+              2733
+            ],
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            1746
+          ],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 2601,
+          "value": -0.921826099762693,
+          "probability": 0.1670059710741043,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            2666
+          ],
+          "all_own_completions_lose_next_turn": null
+        }
+      ],
+      "teacher_simulations": 400,
+      "outcome": -1.0,
+      "exact_defense": {
+        "kernel_unique_defense": null,
+        "scope": "not_exhausted_first_action"
+      },
+      "mcts800": {
+        "best_action": 2601,
+        "value": -0.9351567238615826
+      },
+      "search_diagnosis": [
+        {
+          "simulations": 25,
+          "action": 2276,
+          "value": -0.7976606285572052,
+          "selected_probability": 0.23999999463558197,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 50,
+          "action": 2276,
+          "value": -0.8500186789035797,
+          "selected_probability": 0.25999999046325684,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 100,
+          "action": 2276,
+          "value": -0.8899411214143038,
+          "selected_probability": 0.23999999463558197,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 200,
+          "action": 2276,
+          "value": -0.9282365063577891,
+          "selected_probability": 0.23999999463558197,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 400,
+          "action": 2276,
+          "value": -0.9349294965714217,
+          "selected_probability": 0.2874999940395355,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 800,
+          "action": 2601,
+          "value": -0.9351567238615826,
+          "selected_probability": 0.29750001430511475,
+          "continuation_survives": true
+        }
+      ],
+      "first_critical_error": true
+    },
+    {
+      "game_id": 12400,
+      "ply": 29,
+      "key": "d4d5c3eda8f460baf9722c905d293426e2675a91856b7486c7855098d647d535",
+      "played_action": 2867,
+      "best_action": 3171,
+      "best_safe_alternative": 3186,
+      "value_played": 0.5741250640375074,
+      "value_best": 0.8815333281090716,
+      "delta": 0.3074082640715642,
+      "network_value": 0.9442261457443237,
+      "search_value": 0.8140478237485513,
+      "policy_played": 0.23250554502010345,
+      "policy_best": 0.17920085787773132,
+      "kernel_safety_labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": true,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": false,
+        "turn_terminal_loss": true,
+        "capture_witness": [
+          2209,
+          2131
+        ],
+        "bodyguard_witness": null
+      },
+      "reason": [
+        "deep_search_value_gap_at_least_0.3"
+      ],
+      "alternatives": [
+        {
+          "action": 2867,
+          "value": 0.5741250640375074,
+          "probability": 0.23250554502010345,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": true,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": true,
+            "capture_witness": [
+              2209,
+              2131
+            ],
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            3308
+          ],
+          "all_own_completions_lose_next_turn": false
+        },
+        {
+          "action": 3171,
+          "value": 0.7056863596732729,
+          "probability": 0.17920085787773132,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            2852
+          ],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 2852,
+          "value": 0.850374927627854,
+          "probability": 0.19154320657253265,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            2349
+          ],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 3186,
+          "value": 0.8815333281090716,
+          "probability": 0.045118942856788635,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            2852
+          ],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 2657,
+          "value": 0.8227138842036947,
+          "probability": 0.05404341593384743,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": false,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [
+            2852
+          ],
+          "all_own_completions_lose_next_turn": null
+        }
+      ],
+      "teacher_simulations": 400,
+      "outcome": -1.0,
+      "exact_defense": {
+        "kernel_unique_defense": null,
+        "scope": "not_exhausted_first_action"
+      },
+      "mcts800": {
+        "best_action": 2852,
+        "value": 0.82372185455024
+      },
+      "search_diagnosis": [
+        {
+          "simulations": 25,
+          "action": 2867,
+          "value": 0.7055123507976532,
+          "selected_probability": 0.1599999964237213,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 50,
+          "action": 2867,
+          "value": 0.7734081250429153,
+          "selected_probability": 0.20000000298023224,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 100,
+          "action": 2867,
+          "value": 0.8082061840593815,
+          "selected_probability": 0.2199999988079071,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 200,
+          "action": 2867,
+          "value": 0.8283703552186489,
+          "selected_probability": 0.20000000298023224,
+          "continuation_survives": false
+        },
+        {
+          "simulations": 400,
+          "action": 3171,
+          "value": 0.8140478237485513,
+          "selected_probability": 0.16249999403953552,
+          "continuation_survives": true
+        },
+        {
+          "simulations": 800,
+          "action": 2852,
+          "value": 0.82372185455024,
+          "selected_probability": 0.19374999403953552,
+          "continuation_survives": true
+        }
+      ],
+      "first_critical_error": true
+    },
+    {
+      "game_id": 13028,
+      "ply": 2,
+      "key": "5912faff9482676f94e5418b978b77df6ddbc49c8e2df47de853d7f08cb136ce",
+      "played_action": 3177,
+      "best_action": 2601,
+      "best_safe_alternative": 2601,
+      "value_played": -0.29540273108519616,
+      "value_best": 0.15799318220175337,
+      "delta": 0.4533959132869495,
+      "network_value": 0.0014328946126624942,
+      "search_value": 0.17245121490646853,
+      "policy_played": 0.02341832034289837,
+      "policy_best": 0.05396005138754845,
+      "kernel_safety_labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": false,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": true,
+        "turn_terminal_loss": false,
+        "capture_witness": null,
+        "bodyguard_witness": null,
+        "victim": "CYAN",
+        "kernel_unique_defense": null
+      },
+      "reason": [
+        "deep_search_value_gap_at_least_0.3"
+      ],
+      "alternatives": [
+        {
+          "action": 3177,
+          "value": -0.29540273108519616,
+          "probability": 0.02341832034289837,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null,
+            "victim": "CYAN",
+            "kernel_unique_defense": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": false
+        },
+        {
+          "action": 2601,
+          "value": 0.15799318220175337,
+          "probability": 0.05396005138754845,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 2153,
+          "value": -0.027774828247202094,
+          "probability": 0.02793699875473976,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 3632,
+          "value": -0.24347221885778708,
+          "probability": 0.023676393553614616,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": null
+        },
+        {
+          "action": 3300,
+          "value": -0.8107468266086653,
+          "probability": 0.18623089790344238,
+          "safety": {
+            "kernel_dead_now": false,
+            "kernel_dead_within_opponent_turn": false,
+            "kernel_bodyguard_break_then_dead": false,
+            "kernel_firewall_danger": true,
+            "turn_terminal_loss": false,
+            "capture_witness": null,
+            "bodyguard_witness": null
+          },
+          "teacher_completion": [],
+          "all_own_completions_lose_next_turn": null
+        }
+      ],
+      "teacher_simulations": 400,
+      "outcome": -1.0,
+      "exact_defense": {
+        "safe_actions": [
+          2137,
+          2129,
+          2153,
+          2144,
+          2202,
+          2194,
+          2186,
+          2218,
+          2226,
+          2234,
+          2211,
+          2212,
+          2213,
+          2592,
+          2608,
+          2601,
+          3177,
+          3193,
+          3184,
+          3186,
+          3178,
+          3171,
+          3194,
+          3300,
+          3305,
+          3309,
+          3321,
+          3325,
+          3632,
+          3641
+        ],
+        "kernel_unique_defense": false,
+        "no_safe_turn_completion": false,
+        "quantifier": "exists own completion; all legal opponent-turn continuations"
+      },
+      "mcts800": {
+        "best_action": 2601,
+        "value": -0.004553960127959726
+      },
+      "search_diagnosis": [
+        {
+          "simulations": 25,
+          "action": 3300,
+          "value": -0.44514150798320773,
+          "selected_probability": 0.07999999821186066,
+          "continuation_survives": true
+        },
+        {
+          "simulations": 50,
+          "action": 3300,
+          "value": -0.3905118460953236,
+          "selected_probability": 0.10000000149011612,
+          "continuation_survives": true
+        },
+        {
+          "simulations": 100,
+          "action": 2601,
+          "value": -0.16193366199731826,
+          "selected_probability": 0.17000000178813934,
+          "continuation_survives": true
+        },
+        {
+          "simulations": 200,
+          "action": 2601,
+          "value": 0.09434905839676504,
+          "selected_probability": 0.46000000834465027,
+          "continuation_survives": true
+        },
+        {
+          "simulations": 400,
+          "action": 2601,
+          "value": 0.17466782810137374,
+          "selected_probability": 0.7300000190734863,
+          "continuation_survives": true
+        },
+        {
+          "simulations": 800,
+          "action": 2601,
+          "value": -0.015308151554054348,
+          "selected_probability": 0.731249988079071,
+          "continuation_survives": true
+        }
+      ],
+      "first_critical_error": true
+    }
+  ],
+  "scope": "Attack labels refer to the nonmoving victim, with no skipped actions. For our turn, candidate completions and exact safe-completion predicates are evaluated separately. Unique defense is exact only where explicitly enumerated; null is unknown.",
+  "observed_loss_hypothesis": [
+    {
+      "game_id": 11397,
+      "last_cyan_ply": 30,
+      "labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": false,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": true,
+        "turn_terminal_loss": true,
+        "turn_kernel_death": true,
+        "capture_witness": null,
+        "bodyguard_witness": null
+      },
+      "terminal": "firewall",
+      "witness_engine_verified": false
+    },
+    {
+      "game_id": 11647,
+      "last_cyan_ply": 26,
+      "labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": true,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": false,
+        "turn_terminal_loss": true,
+        "turn_kernel_death": true,
+        "capture_witness": [
+          2714,
+          1692
+        ],
+        "bodyguard_witness": null
+      },
+      "terminal": "kernel_capture",
+      "witness_engine_verified": true
+    },
+    {
+      "game_id": 11899,
+      "last_cyan_ply": 26,
+      "labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": true,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": false,
+        "turn_terminal_loss": true,
+        "turn_kernel_death": true,
+        "capture_witness": [
+          3177,
+          2658
+        ],
+        "bodyguard_witness": null
+      },
+      "terminal": "kernel_capture",
+      "witness_engine_verified": true
+    },
+    {
+      "game_id": 12400,
+      "last_cyan_ply": 30,
+      "labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": true,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": false,
+        "turn_terminal_loss": true,
+        "turn_kernel_death": true,
+        "capture_witness": [
+          2202,
+          1676
+        ],
+        "bodyguard_witness": null
+      },
+      "terminal": "kernel_capture",
+      "witness_engine_verified": true
+    },
+    {
+      "game_id": 13028,
+      "last_cyan_ply": 18,
+      "labels": {
+        "kernel_dead_now": false,
+        "kernel_dead_within_opponent_turn": true,
+        "kernel_bodyguard_break_then_dead": false,
+        "kernel_firewall_danger": false,
+        "turn_terminal_loss": true,
+        "turn_kernel_death": true,
+        "capture_witness": [
+          3226,
+          1692
+        ],
+        "bodyguard_witness": null
+      },
+      "terminal": "kernel_capture",
+      "witness_engine_verified": true
+    }
+  ],
+  "hypothesis_summary": {
+    "losses": 5,
+    "next_turn_capture_proven": 4,
+    "firewall_loss": 1,
+    "bodyguard_break_then_kill_proven": 0,
+    "limitations": "Small selected corpus; witnesses prove capture existence, not the earliest global cause of defeat."
+  },
+  "complete_defense_enumeration": {
+    "unique_replay_positions": 269,
+    "unique_defense_states": 1,
+    "no_safe_current_turn_completion": 6,
+    "cache": "replay_training/exact_replay_defenses.json",
+    "definition": "Exists own legal remaining-turn completion that avoids every opponent remaining-turn terminal win. Captures, bare-Kernel adjudication and firewall use official env.step."
+  },
+  "bodyguard_break_label_definition": "Either directly capturing the final guard or a redirected Kernel attack can remove the bodyguard before the second-action Kernel capture.",
+  "kernel_danger_value_calibration": {
+    "champion": {
+      "states": 4,
+      "mean_value": -0.009753860533237457,
+      "value_mae_against_exact_minus_one": 0.9902461767196655,
+      "incorrect_positive_fraction": 0.5,
+      "scope": "full replay analysis/training states, not independent hold-out"
+    },
+    "A": {
+      "states": 4,
+      "mean_value": -0.10281114280223846,
+      "value_mae_against_exact_minus_one": 0.8971888422966003,
+      "incorrect_positive_fraction": 0.5,
+      "scope": "full replay analysis/training states, not independent hold-out"
+    },
+    "B": {
+      "states": 4,
+      "mean_value": -0.10554680228233337,
+      "value_mae_against_exact_minus_one": 0.8944531679153442,
+      "incorrect_positive_fraction": 0.5,
+      "scope": "full replay analysis/training states, not independent hold-out"
+    },
+    "C": {
+      "states": 4,
+      "mean_value": -0.1079370379447937,
+      "value_mae_against_exact_minus_one": 0.8920630216598511,
+      "incorrect_positive_fraction": 0.5,
+      "scope": "full replay analysis/training states, not independent hold-out"
+    }
+  }
+}

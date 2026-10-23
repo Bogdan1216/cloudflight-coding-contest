@@ -1,0 +1,76 @@
+{
+  "games": [
+    {
+      "game_id": 10476,
+      "winner": "CYAN",
+      "actions": 26,
+      "sha256": "ced2716a5b89212ad6dd00aa96f6810df35fb5f202e08bfd48b1ee22f8459d61",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 11000,
+      "winner": "CYAN",
+      "actions": 22,
+      "sha256": "af67cbb701d4bc9edcc9ac15f733374f4b814a97726e92542344fa61e1f43eb9",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 11397,
+      "winner": "MAGENTA",
+      "actions": 32,
+      "sha256": "16ee7feb0de25b7ede9d3fcc70ac5e83ba89765928dcd3002dbf3850bb2e8a8d",
+      "terminal": "firewall"
+    },
+    {
+      "game_id": 11647,
+      "winner": "MAGENTA",
+      "actions": 28,
+      "sha256": "81cfb9af57dd2972396c50a174922cd4652bd9223b93769260fea7febafb42a7",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 11732,
+      "winner": "CYAN",
+      "actions": 33,
+      "sha256": "06a7dfcf2584beb38ca1253a9602d599d88a091e3dd0b8dfc21f29b16f7e89d1",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 11899,
+      "winner": "MAGENTA",
+      "actions": 28,
+      "sha256": "fbb69cf34641c7ca2a9497005f93b3f2c3db4e79a74f78607015b063c44a2d3c",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 12400,
+      "winner": "MAGENTA",
+      "actions": 32,
+      "sha256": "d318d6ccb66f283f8cb0ce42322317ff642c3160a7a7e826ecaaa62eef66303d",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 13028,
+      "winner": "MAGENTA",
+      "actions": 20,
+      "sha256": "77a5f56086f10bc2bf31fd5ce436f29fe2689a72d7c7651831301439f5edd1fd",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 13155,
+      "winner": "CYAN",
+      "actions": 22,
+      "sha256": "b1fbb1d10250bc572e973b7592474b96f6921c2197006c7d88fa8a1bb4612452",
+      "terminal": "kernel_capture"
+    },
+    {
+      "game_id": 13480,
+      "winner": "CYAN",
+      "actions": 36,
+      "sha256": "25926ec4a761327f6e6e724908be68e79fb9c95c7e70fdac493586015d4ddcd2",
+      "terminal": "bare_kernel"
+    }
+  ],
+  "states": 279,
+  "verified": true
+}

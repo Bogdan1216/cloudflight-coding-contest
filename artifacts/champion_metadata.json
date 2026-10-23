@@ -1,0 +1,34 @@
+{
+  "sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+  "bytes": 2861609,
+  "parameter_count": 709506,
+  "parameter_count_definition": "ONNX named .weight/.bias tensors, excluding fixed priors and literals",
+  "latency": [
+    {
+      "batch": 1,
+      "median_ms": 0.1467,
+      "p95_ms": 0.17551499999999995,
+      "mean_ms": 0.15155849999999998,
+      "calls": 200
+    },
+    {
+      "batch": 8,
+      "median_ms": 0.3549,
+      "p95_ms": 0.4358799999999999,
+      "mean_ms": 0.37088499999999996,
+      "calls": 200
+    },
+    {
+      "batch": 16,
+      "median_ms": 0.5870500000000001,
+      "p95_ms": 0.705465,
+      "mean_ms": 0.606803,
+      "calls": 200
+    }
+  ],
+  "latency_method": "CPU one intra/inter-op thread, real rollout corpus, 20 warmups then 200 calls per batch; no concurrent matches",
+  "validator": "ACCEPTED",
+  "validator_log": "artifacts/champion_v0_validation.txt",
+  "validation_scope": "Official validator includes a 60-simulation match; Level 4 100-simulation play is measured separately.",
+  "read_only_attribute": true
+}

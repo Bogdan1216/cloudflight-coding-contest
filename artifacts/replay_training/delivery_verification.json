@@ -1,0 +1,24 @@
+{
+  "required_artifacts": [
+    "tournament_replay_dataset.npz",
+    "tournament_replay_analysis.md",
+    "critical_error_table.csv",
+    "tactical_regression.json",
+    "kernel_safety_report.json",
+    "firewall_report.json",
+    "candidate_A.onnx",
+    "candidate_B.onnx",
+    "candidate_C.onnx",
+    "arena_payoff_matrix.csv",
+    "final_candidate_report.md"
+  ],
+  "replay_states": 279,
+  "fresh_strength_games": 3140,
+  "all_masks_and_actions_reconstructed": true,
+  "all_teacher_targets_legal_normalized": true,
+  "paired_seeds_verified": true,
+  "champion_hashes_unchanged": true,
+  "all_candidates_accepted": true,
+  "upload_performed": false,
+  "verification": "PASS"
+}

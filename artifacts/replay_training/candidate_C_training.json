@@ -1,0 +1,156 @@
+{
+  "candidate": "C",
+  "initial_sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+  "parameters": 709506,
+  "architecture": "unchanged TournamentNet",
+  "epochs": [
+    {
+      "epoch": 1,
+      "policy_loss": 2.1360357900460563,
+      "value_loss": 0.9017919475833575,
+      "aux_loss": 0.45323949058850604
+    },
+    {
+      "epoch": 2,
+      "policy_loss": 2.1076535681883493,
+      "value_loss": 0.8779301395018896,
+      "aux_loss": 0.2393538492421309
+    },
+    {
+      "epoch": 3,
+      "policy_loss": 2.062913790345192,
+      "value_loss": 0.9170928100744883,
+      "aux_loss": 0.17382464899371067
+    },
+    {
+      "epoch": 4,
+      "policy_loss": 2.078697090347608,
+      "value_loss": 0.851184661189715,
+      "aux_loss": 0.1459673186764121
+    },
+    {
+      "epoch": 5,
+      "policy_loss": 2.0655454297860465,
+      "value_loss": 0.8797881603240967,
+      "aux_loss": 0.1480115152274569
+    },
+    {
+      "epoch": 6,
+      "policy_loss": 2.0551222562789917,
+      "value_loss": 0.82814388970534,
+      "aux_loss": 0.1613292070105672
+    },
+    {
+      "epoch": 7,
+      "policy_loss": 2.0132898837327957,
+      "value_loss": 0.8290201177199682,
+      "aux_loss": 0.12891420861706138
+    },
+    {
+      "epoch": 8,
+      "policy_loss": 2.052111263076464,
+      "value_loss": 0.8345963036020597,
+      "aux_loss": 0.13336909795179963
+    },
+    {
+      "epoch": 9,
+      "policy_loss": 2.0416447122891745,
+      "value_loss": 0.8454529916246732,
+      "aux_loss": 0.1264538069566091
+    },
+    {
+      "epoch": 10,
+      "policy_loss": 1.994380493958791,
+      "value_loss": 0.820482924580574,
+      "aux_loss": 0.11065425180519621
+    },
+    {
+      "epoch": 11,
+      "policy_loss": 2.028965344031652,
+      "value_loss": 0.7855428283413252,
+      "aux_loss": 0.11238687516500552
+    },
+    {
+      "epoch": 12,
+      "policy_loss": 1.9939867655436199,
+      "value_loss": 0.7687347829341888,
+      "aux_loss": 0.11395679965304832
+    }
+  ],
+  "sampling_counts": {
+    "counterfactual:CYAN": 3771,
+    "win:MAGENTA": 2801,
+    "standard:CYAN": 5372,
+    "standard:MAGENTA": 5575,
+    "counterfactual:MAGENTA": 3629,
+    "win:CYAN": 2782,
+    "retention:CYAN": 1857,
+    "loss:CYAN": 4650,
+    "loss:MAGENTA": 4584,
+    "retention:MAGENTA": 1843
+  },
+  "source_counts": {
+    "win": 135,
+    "loss": 134,
+    "counterfactual": 249,
+    "standard": 327,
+    "retention": 630
+  },
+  "heldout": {
+    "n": 132,
+    "policy_cross_entropy": 2.0673561096191406,
+    "policy_kl": 0.4887251555919647,
+    "value_mae": 0.6655155420303345,
+    "value_sign_accuracy": 0.6818181872367859,
+    "policy_top1_target_agreement": 0.560606062412262,
+    "calibration": [
+      {
+        "range": [
+          -1.01,
+          -0.5
+        ],
+        "n": 37,
+        "predicted_win_proxy": 0.09360416978597641,
+        "observed_win": 0.21621622145175934
+      },
+      {
+        "range": [
+          -0.5,
+          0
+        ],
+        "n": 24,
+        "predicted_win_proxy": 0.40441271662712097,
+        "observed_win": 0.3333333432674408
+      },
+      {
+        "range": [
+          0,
+          0.5
+        ],
+        "n": 32,
+        "predicted_win_proxy": 0.6153796315193176,
+        "observed_win": 0.46875
+      },
+      {
+        "range": [
+          0.5,
+          1.01
+        ],
+        "n": 39,
+        "predicted_win_proxy": 0.9097939729690552,
+        "observed_win": 0.7692307829856873
+      }
+    ],
+    "top3_teacher_agreement": 0.810606062412262,
+    "value_mse": 0.7558255791664124,
+    "kernel_danger_calibration": {
+      "n": 0,
+      "mean_value": null,
+      "mean_target": null
+    }
+  },
+  "heldout_rule": "canonical state hash modulo ten, disjoint exact states",
+  "auxiliary_exported": false,
+  "controls": "same initial weights, optimizer, update budget and source mixture; B/C weight dangerous loss samples; C adds 0.2 auxiliary BCE",
+  "sha256": "a8886f552db6c6c795521e0d0b904333c8e851f969e820a9888df5fa52275c81"
+}

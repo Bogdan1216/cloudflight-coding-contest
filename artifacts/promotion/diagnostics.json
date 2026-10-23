@@ -1,0 +1,3158 @@
+{
+  "candidates": {
+    "A": {
+      "sha256": "68c7ec717737f1868014fbdf5d6328bdc4276764c3ddc8b1efe94f8afb4eed4f",
+      "inputs": [
+        {
+          "name": "observation",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch",
+            16,
+            8,
+            8
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "policy",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch",
+            4096
+          ]
+        },
+        {
+          "name": "value",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch"
+          ]
+        }
+      ],
+      "embedded_weights": true,
+      "operators": [
+        "Add",
+        "Conv",
+        "Flatten",
+        "Gather",
+        "Gemm",
+        "Mul",
+        "ReduceSum",
+        "Relu",
+        "Reshape",
+        "Slice",
+        "Squeeze",
+        "Sub",
+        "Tanh",
+        "Unsqueeze"
+      ],
+      "v0": {
+        "sides": {
+          "CYAN": {
+            "wins": 45,
+            "games": 100,
+            "rate": 0.45,
+            "wilson95": [
+              0.3561437510640346,
+              0.5475557296835656
+            ]
+          },
+          "MAGENTA": {
+            "wins": 42,
+            "games": 100,
+            "rate": 0.42,
+            "wilson95": [
+              0.327982249185113,
+              0.5179369200110473
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.368156071588974,
+          0.5042939091804078
+        ],
+        "paired_seed_bootstrap95": [
+          0.36,
+          0.51
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 11000000,
+            "last_seed": 11000024,
+            "games": 50,
+            "rate": 0.44
+          },
+          {
+            "first_seed": 11000025,
+            "last_seed": 11000049,
+            "games": 50,
+            "rate": 0.4
+          },
+          {
+            "first_seed": 11000050,
+            "last_seed": 11000074,
+            "games": 50,
+            "rate": 0.48
+          },
+          {
+            "first_seed": 11000075,
+            "last_seed": 11000099,
+            "games": 50,
+            "rate": 0.42
+          }
+        ],
+        "unique_openings": 193,
+        "largest_opening_share": 0.015,
+        "repeated_openings": [
+          {
+            "hash": "fcbd444d2b0885fd22a3782b1ebc0101fd7cae1839805d460093195d879e3def",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 3,
+            "wins": 1
+          },
+          {
+            "hash": "72e44426965f66922e003dfce86974caabbf1a50919ca044112a36a1dc26f541",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "4b52b945574d3d13b883762860a85b7718d90fd4b9d528420b9ed6f8204f5f53",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316",
+            "games": 3,
+            "wins": 3
+          }
+        ]
+      }
+    },
+    "B": {
+      "sha256": "30e9913e8dd03bea635d11b961371728f7e66465d26bcb27826c081246dc08bf",
+      "inputs": [
+        {
+          "name": "observation",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch",
+            16,
+            8,
+            8
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "policy",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch",
+            4096
+          ]
+        },
+        {
+          "name": "value",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch"
+          ]
+        }
+      ],
+      "embedded_weights": true,
+      "operators": [
+        "Add",
+        "Conv",
+        "Flatten",
+        "Gather",
+        "Gemm",
+        "Mul",
+        "ReduceSum",
+        "Relu",
+        "Reshape",
+        "Slice",
+        "Squeeze",
+        "Sub",
+        "Tanh",
+        "Unsqueeze"
+      ],
+      "v0": {
+        "sides": {
+          "CYAN": {
+            "wins": 64,
+            "games": 100,
+            "rate": 0.64,
+            "wilson95": [
+              0.542352199811621,
+              0.7272892540950986
+            ]
+          },
+          "MAGENTA": {
+            "wins": 49,
+            "games": 100,
+            "rate": 0.49,
+            "wilson95": [
+              0.3942183009238615,
+              0.5865215952256586
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4957060908195922,
+          0.631843928411026
+        ],
+        "paired_seed_bootstrap95": [
+          0.495,
+          0.635
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 11000000,
+            "last_seed": 11000024,
+            "games": 50,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 11000025,
+            "last_seed": 11000049,
+            "games": 50,
+            "rate": 0.56
+          },
+          {
+            "first_seed": 11000050,
+            "last_seed": 11000074,
+            "games": 50,
+            "rate": 0.5
+          },
+          {
+            "first_seed": 11000075,
+            "last_seed": 11000099,
+            "games": 50,
+            "rate": 0.6
+          }
+        ],
+        "unique_openings": 196,
+        "largest_opening_share": 0.015,
+        "repeated_openings": [
+          {
+            "hash": "b0090e03cd792448442fa24f10a571b7bdbdc9c8eb93243027d02dd44939de1f",
+            "games": 3,
+            "wins": 3
+          },
+          {
+            "hash": "b5e5d924053100e57b7703016f257ada421349cfcb0dc8818c4315743a9b0fc3",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "final_holdout": {
+        "sides": {
+          "CYAN": {
+            "wins": 36,
+            "games": 50,
+            "rate": 0.72,
+            "wilson95": [
+              0.5833461285401034,
+              0.8252598564231963
+            ]
+          },
+          "MAGENTA": {
+            "wins": 23,
+            "games": 50,
+            "rate": 0.46,
+            "wilson95": [
+              0.3296943460178263,
+              0.5960136567161192
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4920125056109662,
+          0.6813284290433533
+        ],
+        "paired_seed_bootstrap95": [
+          0.51,
+          0.67
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 13000000,
+            "last_seed": 13000012,
+            "games": 26,
+            "rate": 0.6153846153846154
+          },
+          {
+            "first_seed": 13000013,
+            "last_seed": 13000025,
+            "games": 26,
+            "rate": 0.5
+          },
+          {
+            "first_seed": 13000026,
+            "last_seed": 13000037,
+            "games": 24,
+            "rate": 0.625
+          },
+          {
+            "first_seed": 13000038,
+            "last_seed": 13000049,
+            "games": 24,
+            "rate": 0.625
+          }
+        ],
+        "unique_openings": 95,
+        "largest_opening_share": 0.03,
+        "repeated_openings": [
+          {
+            "hash": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "b5e5d924053100e57b7703016f257ada421349cfcb0dc8818c4315743a9b0fc3",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "fa31b0071a4a07689b6f8abe3143a8466b3866655b3b5675428218cc75f42266",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 3,
+            "wins": 3
+          }
+        ]
+      },
+      "extension": {
+        "sides": {
+          "CYAN": {
+            "wins": 67,
+            "games": 100,
+            "rate": 0.67,
+            "wilson95": [
+              0.5730516033971139,
+              0.7543701620610456
+            ]
+          },
+          "MAGENTA": {
+            "wins": 47,
+            "games": 100,
+            "rate": 0.47,
+            "wilson95": [
+              0.3751065198210374,
+              0.5671131686275227
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.500703604055383,
+          0.636657955116052
+        ],
+        "paired_seed_bootstrap95": [
+          0.505,
+          0.635
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 14000000,
+            "last_seed": 14000024,
+            "games": 50,
+            "rate": 0.56
+          },
+          {
+            "first_seed": 14000025,
+            "last_seed": 14000049,
+            "games": 50,
+            "rate": 0.62
+          },
+          {
+            "first_seed": 14000050,
+            "last_seed": 14000074,
+            "games": 50,
+            "rate": 0.48
+          },
+          {
+            "first_seed": 14000075,
+            "last_seed": 14000099,
+            "games": 50,
+            "rate": 0.62
+          }
+        ],
+        "unique_openings": 185,
+        "largest_opening_share": 0.035,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 7,
+            "wins": 7
+          },
+          {
+            "hash": "6861491bd147ddff35a13b53a024f3beb211bf277d0105cd1404f65303642ee0",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1b50c2130d546c37bbc87ec14be14171273ac3199481ee03bded3b159d280c90",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "b0090e03cd792448442fa24f10a571b7bdbdc9c8eb93243027d02dd44939de1f",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "72e44426965f66922e003dfce86974caabbf1a50919ca044112a36a1dc26f541",
+            "games": 3,
+            "wins": 3
+          },
+          {
+            "hash": "acfb9cfd55b37dc353b0cfb09fee078268116bd6a09527cbd927df509b795bc1",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "combined_v0": {
+        "sides": {
+          "CYAN": {
+            "wins": 131,
+            "games": 200,
+            "rate": 0.655,
+            "wilson95": [
+              0.5867546071792236,
+              0.7174031309860971
+            ]
+          },
+          "MAGENTA": {
+            "wins": 96,
+            "games": 200,
+            "rate": 0.48,
+            "wilson95": [
+              0.4117904407948983,
+              0.5489633994418346
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.5185336742850802,
+          0.6151821192339629
+        ],
+        "paired_seed_bootstrap95": [
+          0.52,
+          0.615
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 11000000,
+            "last_seed": 11000049,
+            "games": 100,
+            "rate": 0.58
+          },
+          {
+            "first_seed": 11000050,
+            "last_seed": 11000099,
+            "games": 100,
+            "rate": 0.55
+          },
+          {
+            "first_seed": 14000000,
+            "last_seed": 14000049,
+            "games": 100,
+            "rate": 0.59
+          },
+          {
+            "first_seed": 14000050,
+            "last_seed": 14000099,
+            "games": 100,
+            "rate": 0.55
+          }
+        ],
+        "unique_openings": 372,
+        "largest_opening_share": 0.02,
+        "repeated_openings": [
+          {
+            "hash": "b0090e03cd792448442fa24f10a571b7bdbdc9c8eb93243027d02dd44939de1f",
+            "games": 5,
+            "wins": 5
+          },
+          {
+            "hash": "b5e5d924053100e57b7703016f257ada421349cfcb0dc8818c4315743a9b0fc3",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "9eec86f140a9dd47dc8fdc6898604e914b9a225f58788874828770a9555721f7",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 4,
+            "wins": 4
+          },
+          {
+            "hash": "4882d6c3bef836b6ea98d162ed8b459679f12c9458a82bca98fa2556bb46e65b",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "72e44426965f66922e003dfce86974caabbf1a50919ca044112a36a1dc26f541",
+            "games": 4,
+            "wins": 4
+          },
+          {
+            "hash": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316",
+            "games": 3,
+            "wins": 2
+          },
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 8,
+            "wins": 8
+          },
+          {
+            "hash": "668ef5995dd9e7d84f4d9658bc33534802442ac45d283f611c04c4aad897575d",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "6861491bd147ddff35a13b53a024f3beb211bf277d0105cd1404f65303642ee0",
+            "games": 3,
+            "wins": 3
+          },
+          {
+            "hash": "1b50c2130d546c37bbc87ec14be14171273ac3199481ee03bded3b159d280c90",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "acfb9cfd55b37dc353b0cfb09fee078268116bd6a09527cbd927df509b795bc1",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      },
+      "all_v0_including_holdout": {
+        "sides": {
+          "CYAN": {
+            "wins": 167,
+            "games": 250,
+            "rate": 0.668,
+            "wilson95": [
+              0.6074679599095894,
+              0.7234470674145372
+            ]
+          },
+          "MAGENTA": {
+            "wins": 119,
+            "games": 250,
+            "rate": 0.476,
+            "wilson95": [
+              0.4149231875977522,
+              0.5378032370702297
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.5282430423113503,
+          0.6146590126201995
+        ],
+        "paired_seed_bootstrap95": [
+          0.53,
+          0.614
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 11000000,
+            "last_seed": 11000062,
+            "games": 126,
+            "rate": 0.5873015873015873
+          },
+          {
+            "first_seed": 11000063,
+            "last_seed": 13000025,
+            "games": 126,
+            "rate": 0.5396825396825397
+          },
+          {
+            "first_seed": 13000026,
+            "last_seed": 14000037,
+            "games": 124,
+            "rate": 0.6129032258064516
+          },
+          {
+            "first_seed": 14000038,
+            "last_seed": 14000099,
+            "games": 124,
+            "rate": 0.5483870967741935
+          }
+        ],
+        "unique_openings": 458,
+        "largest_opening_share": 0.016,
+        "repeated_openings": [
+          {
+            "hash": "b0090e03cd792448442fa24f10a571b7bdbdc9c8eb93243027d02dd44939de1f",
+            "games": 5,
+            "wins": 5
+          },
+          {
+            "hash": "b5e5d924053100e57b7703016f257ada421349cfcb0dc8818c4315743a9b0fc3",
+            "games": 4,
+            "wins": 3
+          },
+          {
+            "hash": "9eec86f140a9dd47dc8fdc6898604e914b9a225f58788874828770a9555721f7",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "aa23572c40059ad701f51dc182682741a91577b104c1824b259a1bb60dc88dd8",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 7,
+            "wins": 7
+          },
+          {
+            "hash": "4882d6c3bef836b6ea98d162ed8b459679f12c9458a82bca98fa2556bb46e65b",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "72e44426965f66922e003dfce86974caabbf1a50919ca044112a36a1dc26f541",
+            "games": 4,
+            "wins": 4
+          },
+          {
+            "hash": "31e76cde7b9ed143c7df2d3270a599107896be4a7624b231e0ed0a078cf3dace",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "61c7445f7fe4e39290ce32c4b61f330ba6eed7983555aec1ef925e7ac1df3fd4",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316",
+            "games": 5,
+            "wins": 2
+          },
+          {
+            "hash": "22d693ffff1ca4cb1561b3780328dc398ed1fe0d17d2124a8a58253496f56742",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 8,
+            "wins": 8
+          },
+          {
+            "hash": "668ef5995dd9e7d84f4d9658bc33534802442ac45d283f611c04c4aad897575d",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "6861491bd147ddff35a13b53a024f3beb211bf277d0105cd1404f65303642ee0",
+            "games": 3,
+            "wins": 3
+          },
+          {
+            "hash": "a9ba9dc96def4877e9255b6a420c8a6ad282ffbf32c163cb44c9bdc820bbcdd7",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "fd2ef0d438f3ba08f986d7e823c4577d0fd04c2cc9ae2fe9bc25fe7bbbdadfbf",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "fa31b0071a4a07689b6f8abe3143a8466b3866655b3b5675428218cc75f42266",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1b50c2130d546c37bbc87ec14be14171273ac3199481ee03bded3b159d280c90",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "acfb9cfd55b37dc353b0cfb09fee078268116bd6a09527cbd927df509b795bc1",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      }
+    },
+    "C": {
+      "sha256": "157097134ac67dd4380461517e512775cccb312930038edc9863365733f37fda",
+      "inputs": [
+        {
+          "name": "observation",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch",
+            16,
+            8,
+            8
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "policy",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch",
+            4096
+          ]
+        },
+        {
+          "name": "value",
+          "dtype": "FLOAT",
+          "shape": [
+            "batch"
+          ]
+        }
+      ],
+      "embedded_weights": true,
+      "operators": [
+        "Add",
+        "Conv",
+        "Flatten",
+        "Gather",
+        "Gemm",
+        "Mul",
+        "ReduceSum",
+        "Relu",
+        "Reshape",
+        "Slice",
+        "Squeeze",
+        "Sub",
+        "Tanh",
+        "Unsqueeze"
+      ],
+      "v0": {
+        "sides": {
+          "CYAN": {
+            "wins": 43,
+            "games": 100,
+            "rate": 0.43,
+            "wilson95": [
+              0.3373313900052838,
+              0.5278478830413564
+            ]
+          },
+          "MAGENTA": {
+            "wins": 58,
+            "games": 100,
+            "rate": 0.58,
+            "wilson95": [
+              0.4820630799889527,
+              0.672017750814887
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4362687594824017,
+          0.5735427804584151
+        ],
+        "paired_seed_bootstrap95": [
+          0.435,
+          0.575
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 11000000,
+            "last_seed": 11000024,
+            "games": 50,
+            "rate": 0.54
+          },
+          {
+            "first_seed": 11000025,
+            "last_seed": 11000049,
+            "games": 50,
+            "rate": 0.56
+          },
+          {
+            "first_seed": 11000050,
+            "last_seed": 11000074,
+            "games": 50,
+            "rate": 0.44
+          },
+          {
+            "first_seed": 11000075,
+            "last_seed": 11000099,
+            "games": 50,
+            "rate": 0.48
+          }
+        ],
+        "unique_openings": 192,
+        "largest_opening_share": 0.015,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 3,
+            "wins": 0
+          },
+          {
+            "hash": "fcbd444d2b0885fd22a3782b1ebc0101fd7cae1839805d460093195d879e3def",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "72e44426965f66922e003dfce86974caabbf1a50919ca044112a36a1dc26f541",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "4b52b945574d3d13b883762860a85b7718d90fd4b9d528420b9ed6f8204f5f53",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316",
+            "games": 3,
+            "wins": 0
+          }
+        ]
+      },
+      "extension": {
+        "sides": {
+          "CYAN": {
+            "wins": 52,
+            "games": 100,
+            "rate": 0.52,
+            "wilson95": [
+              0.4231640509017654,
+              0.6153561567991945
+            ]
+          },
+          "MAGENTA": {
+            "wins": 42,
+            "games": 100,
+            "rate": 0.42,
+            "wilson95": [
+              0.327982249185113,
+              0.5179369200110473
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4020463337087108,
+          0.5390844266463886
+        ],
+        "paired_seed_bootstrap95": [
+          0.405,
+          0.535
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 14000000,
+            "last_seed": 14000024,
+            "games": 50,
+            "rate": 0.52
+          },
+          {
+            "first_seed": 14000025,
+            "last_seed": 14000049,
+            "games": 50,
+            "rate": 0.54
+          },
+          {
+            "first_seed": 14000050,
+            "last_seed": 14000074,
+            "games": 50,
+            "rate": 0.38
+          },
+          {
+            "first_seed": 14000075,
+            "last_seed": 14000099,
+            "games": 50,
+            "rate": 0.44
+          }
+        ],
+        "unique_openings": 184,
+        "largest_opening_share": 0.045,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 9,
+            "wins": 0
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 3,
+            "wins": 0
+          },
+          {
+            "hash": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954",
+            "games": 5,
+            "wins": 1
+          },
+          {
+            "hash": "b0090e03cd792448442fa24f10a571b7bdbdc9c8eb93243027d02dd44939de1f",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "acfb9cfd55b37dc353b0cfb09fee078268116bd6a09527cbd927df509b795bc1",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      },
+      "combined_v0": {
+        "sides": {
+          "CYAN": {
+            "wins": 95,
+            "games": 200,
+            "rate": 0.475,
+            "wilson95": [
+              0.4069150074009861,
+              0.54402729289493
+            ]
+          },
+          "MAGENTA": {
+            "wins": 100,
+            "games": 200,
+            "rate": 0.5,
+            "wilson95": [
+              0.43135962209034523,
+              0.5686403779096547
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4388676214712341,
+          0.536370194543758
+        ],
+        "paired_seed_bootstrap95": [
+          0.44,
+          0.535
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 11000000,
+            "last_seed": 11000049,
+            "games": 100,
+            "rate": 0.55
+          },
+          {
+            "first_seed": 11000050,
+            "last_seed": 11000099,
+            "games": 100,
+            "rate": 0.46
+          },
+          {
+            "first_seed": 14000000,
+            "last_seed": 14000049,
+            "games": 100,
+            "rate": 0.53
+          },
+          {
+            "first_seed": 14000050,
+            "last_seed": 14000099,
+            "games": 100,
+            "rate": 0.41
+          }
+        ],
+        "unique_openings": 369,
+        "largest_opening_share": 0.03,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 12,
+            "wins": 0
+          },
+          {
+            "hash": "fcbd444d2b0885fd22a3782b1ebc0101fd7cae1839805d460093195d879e3def",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86",
+            "games": 5,
+            "wins": 0
+          },
+          {
+            "hash": "72e44426965f66922e003dfce86974caabbf1a50919ca044112a36a1dc26f541",
+            "games": 3,
+            "wins": 3
+          },
+          {
+            "hash": "4b52b945574d3d13b883762860a85b7718d90fd4b9d528420b9ed6f8204f5f53",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316",
+            "games": 4,
+            "wins": 1
+          },
+          {
+            "hash": "1b50c2130d546c37bbc87ec14be14171273ac3199481ee03bded3b159d280c90",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "b0090e03cd792448442fa24f10a571b7bdbdc9c8eb93243027d02dd44939de1f",
+            "games": 3,
+            "wins": 0
+          },
+          {
+            "hash": "7dfc0b358049e1da28f47e7900ba126cd0185424750d83b199a7dc3bab186f73",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954",
+            "games": 5,
+            "wins": 1
+          },
+          {
+            "hash": "acfb9cfd55b37dc353b0cfb09fee078268116bd6a09527cbd927df509b795bc1",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      }
+    }
+  },
+  "league": {
+    "v0": {
+      "historical": {
+        "sides": {
+          "CYAN": {
+            "wins": 28,
+            "games": 40,
+            "rate": 0.7,
+            "wilson95": [
+              0.545696893456796,
+              0.8192532908430471
+            ]
+          },
+          "MAGENTA": {
+            "wins": 35,
+            "games": 40,
+            "rate": 0.875,
+            "wilson95": [
+              0.7388757932976187,
+              0.9454058022645873
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.6857763938182242,
+          0.8628772578296451
+        ],
+        "paired_seed_bootstrap95": [
+          0.6875,
+          0.875
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.85
+          }
+        ],
+        "unique_openings": 79,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "255fbda205852bcd47d1ea4b01546823df88a73c324fa46602aaf3f235b6e20d",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      },
+      "retained_exploiter": {
+        "sides": {
+          "CYAN": {
+            "wins": 14,
+            "games": 40,
+            "rate": 0.35,
+            "wilson95": [
+              0.2213433317104915,
+              0.5049440300646263
+            ]
+          },
+          "MAGENTA": {
+            "wins": 20,
+            "games": 40,
+            "rate": 0.5,
+            "wilson95": [
+              0.35199278797099753,
+              0.6480072120290025
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.32256388014807325,
+          0.534309080291613
+        ],
+        "paired_seed_bootstrap95": [
+          0.325,
+          0.525
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.4
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.25
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.45
+          }
+        ],
+        "unique_openings": 78,
+        "largest_opening_share": 0.0375,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 3,
+            "wins": 1
+          }
+        ]
+      },
+      "distinct_rejected": {
+        "sides": {
+          "CYAN": {
+            "wins": 15,
+            "games": 40,
+            "rate": 0.375,
+            "wilson95": [
+              0.2422277353579172,
+              0.529678399454681
+            ]
+          },
+          "MAGENTA": {
+            "wins": 26,
+            "games": 40,
+            "rate": 0.65,
+            "wilson95": [
+              0.4950559699353738,
+              0.7786566682895086
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4049314460370689,
+          0.6189230605563166
+        ],
+        "paired_seed_bootstrap95": [
+          0.4,
+          0.625
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.55
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.45
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.45
+          }
+        ],
+        "unique_openings": 74,
+        "largest_opening_share": 0.0625,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 5,
+            "wins": 1
+          },
+          {
+            "hash": "14368010d43006dd86c71b7a7f188beebd9b90e3c0dbd459bd23e4640b4a7bfd",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "7c0393f4aba65510da513887b5fedf17b7dd3c686ce2aa161158c2e444e71585",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "second_adversary": {
+        "sides": {
+          "CYAN": {
+            "wins": 10,
+            "games": 40,
+            "rate": 0.25,
+            "wilson95": [
+              0.14186967895549518,
+              0.40194259066970106
+            ]
+          },
+          "MAGENTA": {
+            "wins": 19,
+            "games": 40,
+            "rate": 0.475,
+            "wilson95": [
+              0.32935229550181694,
+              0.6250289314607027
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.26570633724259446,
+          0.47189409023016365
+        ],
+        "paired_seed_bootstrap95": [
+          0.2625,
+          0.4625
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.4
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.4
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.35
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.3
+          }
+        ],
+        "unique_openings": 74,
+        "largest_opening_share": 0.05,
+        "repeated_openings": [
+          {
+            "hash": "f4dcab590d00017b9e8bfc3d84aa8356c54d496f3ae71224e0b07d4b3d57fd78",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "36eb3b5f867baff21925a7a9ae2705512cfbfb9ab8ec4a0b9393b8f3d581397a",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "14368010d43006dd86c71b7a7f188beebd9b90e3c0dbd459bd23e4640b4a7bfd",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 4,
+            "wins": 0
+          }
+        ]
+      },
+      "level3": {
+        "sides": {
+          "CYAN": {
+            "wins": 37,
+            "games": 40,
+            "rate": 0.925,
+            "wilson95": [
+              0.8013546984090248,
+              0.9741644432281419
+            ]
+          },
+          "MAGENTA": {
+            "wins": 35,
+            "games": 40,
+            "rate": 0.875,
+            "wilson95": [
+              0.7388757932976187,
+              0.9454058022645873
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.8148912101660255,
+          0.9484530008223144
+        ],
+        "paired_seed_bootstrap95": [
+          0.8375,
+          0.9625
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.95
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.95
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.9
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.8
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      },
+      "greedy": {
+        "sides": {
+          "CYAN": {
+            "wins": 39,
+            "games": 40,
+            "rate": 0.975,
+            "wilson95": [
+              0.8711834051199223,
+              0.9955732825922052
+            ]
+          },
+          "MAGENTA": {
+            "wins": 40,
+            "games": 40,
+            "rate": 1.0,
+            "wilson95": [
+              0.9123754607496077,
+              1.0
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.9325356757603457,
+          0.9977900813816939
+        ],
+        "paired_seed_bootstrap95": [
+          0.9625,
+          1.0
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.95
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      }
+    },
+    "A": {
+      "historical": {
+        "sides": {
+          "CYAN": {
+            "wins": 29,
+            "games": 40,
+            "rate": 0.725,
+            "wilson95": [
+              0.5716474916687543,
+              0.8389214656685692
+            ]
+          },
+          "MAGENTA": {
+            "wins": 32,
+            "games": 40,
+            "rate": 0.8,
+            "wilson95": [
+              0.6524239261814333,
+              0.8950013502683314
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.6585901502919855,
+          0.8423544881691125
+        ],
+        "paired_seed_bootstrap95": [
+          0.6625,
+          0.85
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.9
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.75
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.55
+          }
+        ],
+        "unique_openings": 79,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "eb73dd7ec0766b0481d7977eed138de70ab9f47963ace601909b725101fc0d3a",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "retained_exploiter": {
+        "sides": {
+          "CYAN": {
+            "wins": 18,
+            "games": 40,
+            "rate": 0.45,
+            "wilson95": [
+              0.30705075280944694,
+              0.6017117011155924
+            ]
+          },
+          "MAGENTA": {
+            "wins": 15,
+            "games": 40,
+            "rate": 0.375,
+            "wilson95": [
+              0.2422277353579172,
+              0.529678399454681
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.31105686511513087,
+          0.5219615887311697
+        ],
+        "paired_seed_bootstrap95": [
+          0.3125,
+          0.5125
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.55
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.55
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.2
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.35
+          }
+        ],
+        "unique_openings": 79,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      },
+      "distinct_rejected": {
+        "sides": {
+          "CYAN": {
+            "wins": 28,
+            "games": 40,
+            "rate": 0.7,
+            "wilson95": [
+              0.545696893456796,
+              0.8192532908430471
+            ]
+          },
+          "MAGENTA": {
+            "wins": 25,
+            "games": 40,
+            "rate": 0.625,
+            "wilson95": [
+              0.47032160054531913,
+              0.7577722646420829
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.5535631838362329,
+          0.7565454018777802
+        ],
+        "paired_seed_bootstrap95": [
+          0.5375,
+          0.775
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.75
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.45
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.6
+          }
+        ],
+        "unique_openings": 77,
+        "largest_opening_share": 0.0375,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 3,
+            "wins": 3
+          },
+          {
+            "hash": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "second_adversary": {
+        "sides": {
+          "CYAN": {
+            "wins": 24,
+            "games": 40,
+            "rate": 0.6,
+            "wilson95": [
+              0.445956198273935,
+              0.7365188938759863
+            ]
+          },
+          "MAGENTA": {
+            "wins": 27,
+            "games": 40,
+            "rate": 0.675,
+            "wilson95": [
+              0.52017458088898,
+              0.7991568303733828
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.5281059097698362,
+          0.7342936627574055
+        ],
+        "paired_seed_bootstrap95": [
+          0.5375,
+          0.7375
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.45
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.8
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.7
+          }
+        ],
+        "unique_openings": 76,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "36eb3b5f867baff21925a7a9ae2705512cfbfb9ab8ec4a0b9393b8f3d581397a",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "288a5e024ad050b4ad278d89ca19c6c414f2821714d7111f5986d17e16b2a19d",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "level3": {
+        "sides": {
+          "CYAN": {
+            "wins": 37,
+            "games": 40,
+            "rate": 0.925,
+            "wilson95": [
+              0.8013546984090248,
+              0.9741644432281419
+            ]
+          },
+          "MAGENTA": {
+            "wins": 38,
+            "games": 40,
+            "rate": 0.95,
+            "wilson95": [
+              0.834958291820748,
+              0.9861796228538989
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.8618967084664824,
+          0.9730110223020145
+        ],
+        "paired_seed_bootstrap95": [
+          0.8875,
+          0.9875
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.95
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.9
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.9
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      },
+      "greedy": {
+        "sides": {
+          "CYAN": {
+            "wins": 37,
+            "games": 40,
+            "rate": 0.925,
+            "wilson95": [
+              0.8013546984090248,
+              0.9741644432281419
+            ]
+          },
+          "MAGENTA": {
+            "wins": 39,
+            "games": 40,
+            "rate": 0.975,
+            "wilson95": [
+              0.8711834051199223,
+              0.9955732825922052
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.878375474489178,
+          0.9803867628727044
+        ],
+        "paired_seed_bootstrap95": [
+          0.9,
+          0.9875
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.95
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.9
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.95
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      }
+    },
+    "B": {
+      "historical": {
+        "sides": {
+          "CYAN": {
+            "wins": 27,
+            "games": 40,
+            "rate": 0.675,
+            "wilson95": [
+              0.52017458088898,
+              0.7991568303733828
+            ]
+          },
+          "MAGENTA": {
+            "wins": 26,
+            "games": 40,
+            "rate": 0.65,
+            "wilson95": [
+              0.4950559699353738,
+              0.7786566682895086
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.5535631838362329,
+          0.7565454018777802
+        ],
+        "paired_seed_bootstrap95": [
+          0.5375,
+          0.775
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.7
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.7
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.75
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.5
+          }
+        ],
+        "unique_openings": 79,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "eb73dd7ec0766b0481d7977eed138de70ab9f47963ace601909b725101fc0d3a",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "retained_exploiter": {
+        "sides": {
+          "CYAN": {
+            "wins": 25,
+            "games": 40,
+            "rate": 0.625,
+            "wilson95": [
+              0.47032160054531913,
+              0.7577722646420829
+            ]
+          },
+          "MAGENTA": {
+            "wins": 18,
+            "games": 40,
+            "rate": 0.45,
+            "wilson95": [
+              0.30705075280944694,
+              0.6017117011155924
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4290416436680269,
+          0.6425218761121299
+        ],
+        "paired_seed_bootstrap95": [
+          0.4375,
+          0.6375
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.4
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.75
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.4
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.6
+          }
+        ],
+        "unique_openings": 79,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "distinct_rejected": {
+        "sides": {
+          "CYAN": {
+            "wins": 25,
+            "games": 40,
+            "rate": 0.625,
+            "wilson95": [
+              0.47032160054531913,
+              0.7577722646420829
+            ]
+          },
+          "MAGENTA": {
+            "wins": 24,
+            "games": 40,
+            "rate": 0.6,
+            "wilson95": [
+              0.445956198273935,
+              0.7365188938759863
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.5029345562232477,
+          0.711756003117223
+        ],
+        "paired_seed_bootstrap95": [
+          0.5,
+          0.725
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.55
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.75
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.55
+          }
+        ],
+        "unique_openings": 78,
+        "largest_opening_share": 0.0375,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 3,
+            "wins": 2
+          }
+        ]
+      },
+      "second_adversary": {
+        "sides": {
+          "CYAN": {
+            "wins": 25,
+            "games": 40,
+            "rate": 0.625,
+            "wilson95": [
+              0.47032160054531913,
+              0.7577722646420829
+            ]
+          },
+          "MAGENTA": {
+            "wins": 29,
+            "games": 40,
+            "rate": 0.725,
+            "wilson95": [
+              0.5716474916687543,
+              0.8389214656685692
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.5664032172496735,
+          0.7675598750577254
+        ],
+        "paired_seed_bootstrap95": [
+          0.575,
+          0.775
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.7
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.65
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.65
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.7
+          }
+        ],
+        "unique_openings": 77,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "36eb3b5f867baff21925a7a9ae2705512cfbfb9ab8ec4a0b9393b8f3d581397a",
+            "games": 2,
+            "wins": 2
+          },
+          {
+            "hash": "288a5e024ad050b4ad278d89ca19c6c414f2821714d7111f5986d17e16b2a19d",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      },
+      "level3": {
+        "sides": {
+          "CYAN": {
+            "wins": 34,
+            "games": 40,
+            "rate": 0.85,
+            "wilson95": [
+              0.7092737396097997,
+              0.9293890829149256
+            ]
+          },
+          "MAGENTA": {
+            "wins": 36,
+            "games": 40,
+            "rate": 0.9,
+            "wilson95": [
+              0.7694792561952611,
+              0.9604211124044252
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.7849700281693438,
+          0.9306651696322249
+        ],
+        "paired_seed_bootstrap95": [
+          0.8,
+          0.9375
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.9
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.95
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.8
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      },
+      "greedy": {
+        "sides": {
+          "CYAN": {
+            "wins": 37,
+            "games": 40,
+            "rate": 0.925,
+            "wilson95": [
+              0.8013546984090248,
+              0.9741644432281419
+            ]
+          },
+          "MAGENTA": {
+            "wins": 40,
+            "games": 40,
+            "rate": 1.0,
+            "wilson95": [
+              0.9123754607496077,
+              1.0
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.8954510802560568,
+          0.9871656636992113
+        ],
+        "paired_seed_bootstrap95": [
+          0.9125,
+          1.0
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.9
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.95
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      }
+    },
+    "C": {
+      "historical": {
+        "sides": {
+          "CYAN": {
+            "wins": 27,
+            "games": 40,
+            "rate": 0.675,
+            "wilson95": [
+              0.52017458088898,
+              0.7991568303733828
+            ]
+          },
+          "MAGENTA": {
+            "wins": 30,
+            "games": 40,
+            "rate": 0.75,
+            "wilson95": [
+              0.598057409330299,
+              0.8581303210445048
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.6053944721715182,
+          0.8001321399160374
+        ],
+        "paired_seed_bootstrap95": [
+          0.6125,
+          0.8125
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.8
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.8
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.7
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.55
+          }
+        ],
+        "unique_openings": 79,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "eb73dd7ec0766b0481d7977eed138de70ab9f47963ace601909b725101fc0d3a",
+            "games": 2,
+            "wins": 2
+          }
+        ]
+      },
+      "retained_exploiter": {
+        "sides": {
+          "CYAN": {
+            "wins": 19,
+            "games": 40,
+            "rate": 0.475,
+            "wilson95": [
+              0.32935229550181694,
+              0.6250289314607027
+            ]
+          },
+          "MAGENTA": {
+            "wins": 15,
+            "games": 40,
+            "rate": 0.375,
+            "wilson95": [
+              0.2422277353579172,
+              0.529678399454681
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.32256388014807325,
+          0.534309080291613
+        ],
+        "paired_seed_bootstrap95": [
+          0.3125,
+          0.5375
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.35
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.65
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.2
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.5
+          }
+        ],
+        "unique_openings": 79,
+        "largest_opening_share": 0.025,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 2,
+            "wins": 0
+          }
+        ]
+      },
+      "distinct_rejected": {
+        "sides": {
+          "CYAN": {
+            "wins": 18,
+            "games": 40,
+            "rate": 0.45,
+            "wilson95": [
+              0.30705075280944694,
+              0.6017117011155924
+            ]
+          },
+          "MAGENTA": {
+            "wins": 27,
+            "games": 40,
+            "rate": 0.675,
+            "wilson95": [
+              0.52017458088898,
+              0.7991568303733828
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4534093786865696,
+          0.6658631542803586
+        ],
+        "paired_seed_bootstrap95": [
+          0.45,
+          0.675
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.75
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.4
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.45
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.65
+          }
+        ],
+        "unique_openings": 76,
+        "largest_opening_share": 0.0375,
+        "repeated_openings": [
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 3,
+            "wins": 1
+          },
+          {
+            "hash": "6861491bd147ddff35a13b53a024f3beb211bf277d0105cd1404f65303642ee0",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "36eb3b5f867baff21925a7a9ae2705512cfbfb9ab8ec4a0b9393b8f3d581397a",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      },
+      "second_adversary": {
+        "sides": {
+          "CYAN": {
+            "wins": 20,
+            "games": 40,
+            "rate": 0.5,
+            "wilson95": [
+              0.35199278797099753,
+              0.6480072120290025
+            ]
+          },
+          "MAGENTA": {
+            "wins": 25,
+            "games": 40,
+            "rate": 0.625,
+            "wilson95": [
+              0.47032160054531913,
+              0.7577722646420829
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.4534093786865696,
+          0.6658631542803586
+        ],
+        "paired_seed_bootstrap95": [
+          0.45,
+          0.675
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.6
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.5
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.55
+          }
+        ],
+        "unique_openings": 75,
+        "largest_opening_share": 0.0375,
+        "repeated_openings": [
+          {
+            "hash": "36eb3b5f867baff21925a7a9ae2705512cfbfb9ab8ec4a0b9393b8f3d581397a",
+            "games": 3,
+            "wins": 2
+          },
+          {
+            "hash": "288a5e024ad050b4ad278d89ca19c6c414f2821714d7111f5986d17e16b2a19d",
+            "games": 2,
+            "wins": 1
+          },
+          {
+            "hash": "6861491bd147ddff35a13b53a024f3beb211bf277d0105cd1404f65303642ee0",
+            "games": 2,
+            "wins": 0
+          },
+          {
+            "hash": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00",
+            "games": 2,
+            "wins": 1
+          }
+        ]
+      },
+      "level3": {
+        "sides": {
+          "CYAN": {
+            "wins": 32,
+            "games": 40,
+            "rate": 0.8,
+            "wilson95": [
+              0.6524239261814333,
+              0.8950013502683314
+            ]
+          },
+          "MAGENTA": {
+            "wins": 36,
+            "games": 40,
+            "rate": 0.9,
+            "wilson95": [
+              0.7694792561952611,
+              0.9604211124044252
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.7558657249889396,
+          0.9120604596258579
+        ],
+        "paired_seed_bootstrap95": [
+          0.7625,
+          0.925
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 0.8
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 0.9
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      },
+      "greedy": {
+        "sides": {
+          "CYAN": {
+            "wins": 37,
+            "games": 40,
+            "rate": 0.925,
+            "wilson95": [
+              0.8013546984090248,
+              0.9741644432281419
+            ]
+          },
+          "MAGENTA": {
+            "wins": 39,
+            "games": 40,
+            "rate": 0.975,
+            "wilson95": [
+              0.8711834051199223,
+              0.9955732825922052
+            ]
+          }
+        },
+        "overall_wilson95": [
+          0.878375474489178,
+          0.9803867628727044
+        ],
+        "paired_seed_bootstrap95": [
+          0.8875,
+          1.0
+        ],
+        "seed_blocks": [
+          {
+            "first_seed": 12000000,
+            "last_seed": 12000009,
+            "games": 20,
+            "rate": 1.0
+          },
+          {
+            "first_seed": 12000010,
+            "last_seed": 12000019,
+            "games": 20,
+            "rate": 0.95
+          },
+          {
+            "first_seed": 12000020,
+            "last_seed": 12000029,
+            "games": 20,
+            "rate": 0.85
+          },
+          {
+            "first_seed": 12000030,
+            "last_seed": 12000039,
+            "games": 20,
+            "rate": 1.0
+          }
+        ],
+        "unique_openings": 80,
+        "largest_opening_share": 0.0125,
+        "repeated_openings": []
+      }
+    }
+  },
+  "search_config": {
+    "simulations": 100,
+    "c_puct": 1.5,
+    "add_root_noise": true,
+    "dirichlet_alpha": 0.3,
+    "dirichlet_eps": 0.15,
+    "warmup_temperatures": [
+      1.0,
+      0.5
+    ],
+    "warmup_step_actions": 4,
+    "batch_size": 8,
+    "virtual_loss": 1.0,
+    "adaptive_simulations": false,
+    "sim_multiplier": 15.0,
+    "sim_floor": 150
+  },
+  "source_sha256": {
+    "level-3/colony_one/scene.json": "5489fce67399e60fa5d291d249cb4e524dd90705da5221cb9e2f1a690338270f",
+    "level-3/colony_one/mcts.py": "1374b55952f08fcbe411307fd96ec62832d2712362b2b649a2307948ffbf355e",
+    "level-3/colony_one/env.py": "0bef52825302c38d8c84e6ed02b0502ef1295ab50c1543d0bdda8936fc0044f5",
+    "level-3/colony_one/rules.py": "77ecc7877e8f82de4c1b7215ca141901778ee8e4e4fe333d5375fc1d59deaa66",
+    "level-3/colony_one/encoding.py": "42098cdbcc686269d1e897cfc7b6083390deb972098b7d5ab11cbc5b17310b58",
+    "league_arena.py": "8d13ca5ff59b72fedf9373a05f40183556d6850dde2ed305419a63c0d638b1dd",
+    "promotion_arena.py": "0fe3eda2a89a69e01b12bbe54813c09031219080cba1e646fc575edd177c2258",
+    "promotion_extension.py": "5db85d37845c20a4961c35d963776152ae49a2f765633d9ff8f0b45ff0aed192"
+  },
+  "seed_schedule": {
+    "discovery": [
+      11000000,
+      11000099
+    ],
+    "league": [
+      12000000,
+      12000039
+    ],
+    "holdout": [
+      13000000,
+      13000049
+    ],
+    "extension": [
+      14000000,
+      14000099
+    ]
+  },
+  "role_rng": "SeedSequence([seed, candidate_role_0_or_opponent_role_1, 2026])",
+  "confidence_note": "Wilson intervals are nominal binomial intervals. Paired-seed bootstrap resamples whole two-game pairs to account for within-seed dependence.",
+  "training_seed_overlap_check": {
+    "parsed_game_seeds": [
+      0,
+      1,
+      4,
+      6,
+      7,
+      10,
+      11,
+      13,
+      15,
+      20,
+      21,
+      28,
+      29,
+      33,
+      39,
+      42,
+      43,
+      46,
+      47,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      59,
+      61,
+      62,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      73,
+      75,
+      79,
+      81,
+      87,
+      89,
+      90,
+      96,
+      101,
+      106,
+      107,
+      108,
+      114,
+      120,
+      122,
+      124,
+      126,
+      133,
+      142,
+      144,
+      145,
+      149,
+      151,
+      155,
+      156,
+      160,
+      164,
+      165,
+      168,
+      173,
+      176,
+      182,
+      183,
+      187,
+      190,
+      191,
+      192,
+      197,
+      198,
+      202,
+      208,
+      212,
+      225,
+      226,
+      227,
+      231,
+      233,
+      235,
+      236,
+      239,
+      283,
+      285,
+      291,
+      293,
+      294,
+      298,
+      313,
+      315,
+      324,
+      325,
+      353,
+      354,
+      377,
+      388,
+      393,
+      401,
+      404,
+      406,
+      423,
+      427,
+      428,
+      430,
+      443,
+      463,
+      486,
+      490,
+      512,
+      514,
+      518,
+      574,
+      581,
+      582,
+      599,
+      605,
+      610,
+      622,
+      640,
+      713,
+      714,
+      726,
+      733,
+      761,
+      766,
+      769,
+      783,
+      789,
+      823,
+      824,
+      826,
+      847,
+      873,
+      878,
+      893,
+      928,
+      931,
+      942,
+      965,
+      978,
+      1023,
+      1026,
+      1027,
+      1028,
+      1034,
+      1059,
+      1070,
+      1080,
+      1202,
+      1213,
+      1222,
+      1227,
+      1248,
+      1265,
+      1299,
+      1382,
+      1417,
+      1423,
+      1439,
+      1482,
+      1491,
+      1523,
+      1542,
+      1546,
+      1574,
+      1616,
+      1647,
+      1662,
+      1665,
+      1673,
+      1686,
+      1704,
+      1734,
+      1740,
+      1775,
+      1799,
+      1828,
+      1830,
+      1845,
+      1848,
+      1857,
+      1859,
+      1904,
+      1915,
+      1926,
+      1937,
+      1956,
+      1984,
+      1993,
+      2086,
+      2096,
+      2119,
+      2202,
+      2258,
+      2345,
+      2383,
+      2395,
+      2399,
+      2408,
+      2412,
+      2458,
+      2464,
+      2465,
+      2466,
+      2543,
+      2545,
+      2553,
+      2569,
+      2599,
+      2613,
+      2625,
+      2626,
+      2643,
+      2659,
+      2702,
+      2717,
+      2723,
+      2731,
+      61001,
+      61002,
+      61003,
+      61004,
+      61005,
+      61006,
+      61007,
+      61008,
+      61009,
+      61010,
+      61011,
+      61012,
+      61013,
+      61014,
+      61015,
+      61016,
+      61017,
+      61018,
+      61019,
+      61020,
+      61021,
+      61022,
+      61023,
+      61024,
+      61025,
+      61026,
+      61027,
+      61028,
+      61029,
+      61030,
+      61031,
+      61032,
+      62001,
+      62002,
+      62003,
+      62004,
+      62005,
+      62006,
+      62007,
+      62008,
+      62009,
+      62010,
+      62011,
+      62012,
+      62013,
+      62014,
+      62015,
+      62016,
+      62017,
+      62018,
+      62019,
+      62020,
+      62021,
+      62022,
+      62023,
+      62024,
+      62025,
+      62026,
+      62027,
+      62028,
+      62029,
+      62030,
+      62031,
+      62032,
+      62033,
+      62034,
+      63003,
+      63004,
+      63005,
+      63006,
+      63007,
+      63008,
+      63009,
+      63010,
+      63011,
+      63012,
+      63013,
+      63014,
+      63015,
+      63016,
+      63017,
+      63018,
+      63019,
+      63020,
+      63021,
+      63022,
+      63023,
+      63024,
+      63025,
+      63026,
+      63027,
+      63028,
+      63029,
+      63030,
+      63031,
+      63032,
+      63033,
+      63034,
+      63035,
+      63036,
+      63038,
+      64007,
+      64008,
+      64010,
+      64011,
+      64012,
+      64013,
+      64014,
+      64016,
+      64018,
+      64019,
+      64020,
+      64021,
+      64022,
+      64023,
+      64024,
+      64025,
+      64026,
+      64027,
+      64028,
+      64030,
+      64032,
+      64033,
+      64034,
+      64035,
+      64036,
+      64038,
+      8100224,
+      8100254,
+      8100271,
+      8100278,
+      8100307,
+      8100333,
+      8100360,
+      8100380,
+      8100399,
+      8100418,
+      8100435,
+      8100456,
+      8100477,
+      8100496,
+      8100521,
+      8100528,
+      8100552,
+      8100579,
+      8100597,
+      8100616,
+      8100638,
+      8100657,
+      8100682,
+      8100709,
+      8100747,
+      8100768,
+      8100789,
+      8100820,
+      8100845,
+      8100869,
+      8100870,
+      8100887,
+      8100905,
+      8100931,
+      8100948,
+      8100983,
+      8101014,
+      8101057,
+      8101088,
+      8101127,
+      8101146,
+      8101173,
+      8101194,
+      8101224,
+      8101253,
+      8101288,
+      8101311,
+      8101340,
+      8101368,
+      8101393,
+      8101408,
+      8101441,
+      8101459,
+      8101485,
+      8101504,
+      8101510,
+      8101529,
+      8101546,
+      8101579,
+      8101606,
+      8101639,
+      8101666,
+      8101681,
+      8101708,
+      8101733,
+      8101764,
+      8101785,
+      8101808,
+      8101835,
+      8101868,
+      8101907,
+      8101922,
+      8101943,
+      8101957,
+      8101990,
+      8101995,
+      8102022,
+      8102037,
+      8102066,
+      8102083,
+      8102096,
+      8102114,
+      8102137,
+      8102154,
+      8102171
+    ],
+    "overlap": [],
+    "non_numeric_hard_state_game_ids": []
+  }
+}

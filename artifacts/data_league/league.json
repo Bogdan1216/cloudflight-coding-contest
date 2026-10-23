@@ -1,0 +1,26 @@
+{
+  "champion": "artifacts\\champion_v0.onnx",
+  "historical": [
+    {
+      "path": "level-3\\level4\\candidate_0.onnx",
+      "sha256": "6430c7d23a580631b390d158a3289457b5a34c72171c317c5b9a91aa51c597a8"
+    },
+    {
+      "path": "level-3\\level4\\candidate_2.onnx",
+      "sha256": "c864b25e29c72496e9fe4adfbfe9aee4edc30f8b1e650503cd2bedf00125af37"
+    },
+    {
+      "path": "level-3\\level4_resnet\\calibrated_0_3.onnx",
+      "sha256": "e5ceb2db69a6e054fdf7080e3aa2a63a4ce50b01f4943b3bb64b1f4610804028"
+    },
+    {
+      "path": "level-3\\level4_resnet\\best_challenger.onnx",
+      "sha256": "8e8d3861afacc0bb799e14dc810396830102673d53f725f077df4979e7d40679"
+    }
+  ],
+  "basic": [
+    "level3_baseline",
+    "GreedyAgent"
+  ],
+  "selection": "Two prior compact strategies plus two calibrated CNNs with strong audit matchups; SHA deduplicated, no random weak checkpoint flood."
+}

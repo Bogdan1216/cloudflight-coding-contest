@@ -1,0 +1,562 @@
+[
+  {
+    "game_id": 10476,
+    "ply": 17,
+    "key": "d0f82f32581e07029da1b7b2761a43ef1804253c473fea09804b216934c27859",
+    "kind": "win",
+    "teacher_action": 3171
+  },
+  {
+    "game_id": 10476,
+    "ply": 18,
+    "key": "f6f5bfb6ad786d3d75dab5f2b4f82cbc04f518ed29e5882a76dc20d3cde30a56",
+    "kind": "win",
+    "teacher_action": 1041
+  },
+  {
+    "game_id": 10476,
+    "ply": 21,
+    "key": "b1230e43ec63d737f1c440657371051502fb8e976dd01b14368177e8a3c71ec1",
+    "kind": "win",
+    "teacher_action": 3876
+  },
+  {
+    "game_id": 10476,
+    "ply": 22,
+    "key": "202bb183e42231d109a54c244219eac885e1de22db2146008fea6d39ce52e38e",
+    "kind": "win",
+    "teacher_action": 3356
+  },
+  {
+    "game_id": 10476,
+    "ply": 25,
+    "key": "65762ca193548f1f8afcea65982f564a3274b9ca48e449ebec94a8af7159ce09",
+    "kind": "win",
+    "teacher_action": 3364
+  },
+  {
+    "game_id": 10476,
+    "ply": 26,
+    "key": "f94f2bf087df510e6cb99bd3e1c4c83abb5935c27068f73609cfd1e68d0a124c",
+    "kind": "win",
+    "teacher_action": 2332
+  },
+  {
+    "game_id": 11000,
+    "ply": 13,
+    "key": "057c579afcd60b7d34b32a8a95b854be6da95478fce4f5db67b90d6f5b8dc7d3",
+    "kind": "win",
+    "teacher_action": 3226
+  },
+  {
+    "game_id": 11000,
+    "ply": 14,
+    "key": "34977b30f2fc40d62ae83834773b18ff34f5b03c81a417ee60198fc47c2c19bd",
+    "kind": "win",
+    "teacher_action": 2204
+  },
+  {
+    "game_id": 11000,
+    "ply": 17,
+    "key": "41cd3ced36ba544263ca3ba03f5f4f471646a7cf8e5f96771239931dd2557c13",
+    "kind": "win",
+    "teacher_action": 3633
+  },
+  {
+    "game_id": 11000,
+    "ply": 18,
+    "key": "4c4f17ed73459a19848cb5196277f7a1972b5c40a41f0e9551abbabffbe395ef",
+    "kind": "win",
+    "teacher_action": 1826
+  },
+  {
+    "game_id": 11000,
+    "ply": 21,
+    "key": "f1defed8b0d72912470f736b628bd9ce554249bcdc3b04d1944a6cce64c0a245",
+    "kind": "win",
+    "teacher_action": 3236
+  },
+  {
+    "game_id": 11000,
+    "ply": 22,
+    "key": "0269636e9a315447e584ccf3f47bae53eacc80e1aa13c9f30fa4d6d605e9ae76",
+    "kind": "win",
+    "teacher_action": 2716
+  },
+  {
+    "game_id": 11397,
+    "ply": 13,
+    "key": "68ad39195e41895b8ca9fbb149276049821fabb74c07cf53d060071dd17fb4cf",
+    "kind": "loss",
+    "teacher_action": 3746
+  },
+  {
+    "game_id": 11397,
+    "ply": 14,
+    "key": "c07f86ebdad4b65e3ca5e7fbcf11832ad6e55bb446e56e2b17957e1de44e8717",
+    "kind": "loss",
+    "teacher_action": 2201
+  },
+  {
+    "game_id": 11397,
+    "ply": 17,
+    "key": "447c8c389c0ce1e19ddab745196d19edd51eb5bfd510dbe2a48b0be4ce6267a4",
+    "kind": "loss",
+    "teacher_action": 2137
+  },
+  {
+    "game_id": 11397,
+    "ply": 18,
+    "key": "aeacd8f22dc9c2dc17ea9482469fa0fc721bec9b2cb127d91872f64b9bb682a1",
+    "kind": "loss",
+    "teacher_action": 1626
+  },
+  {
+    "game_id": 11397,
+    "ply": 21,
+    "key": "4d813919349aeaec482272a79d9b47ca24082312a500e14f75001aa8908dfa1e",
+    "kind": "loss",
+    "teacher_action": 1691
+  },
+  {
+    "game_id": 11397,
+    "ply": 22,
+    "key": "3d5799b2d31bb31e0237ada6e420ef61e0a42842b446a509c191ad76fe0a131d",
+    "kind": "loss",
+    "teacher_action": 1171
+  },
+  {
+    "game_id": 11397,
+    "ply": 25,
+    "key": "0c934f7f33dbc690d9a08d4611379f62dc48e27904efa9bb918d7e5301f913bd",
+    "kind": "loss",
+    "teacher_action": 2234
+  },
+  {
+    "game_id": 11397,
+    "ply": 26,
+    "key": "97a99521c298143f5238e739ef01b0bb188325e7d531ca18a1a357267981e3ed",
+    "kind": "loss",
+    "teacher_action": 3746
+  },
+  {
+    "game_id": 11397,
+    "ply": 29,
+    "key": "e841bc3f5dc3727f609455adc48ba29bded33711a1f6982e0122e244a550a867",
+    "kind": "loss",
+    "teacher_action": 3641
+  },
+  {
+    "game_id": 11397,
+    "ply": 30,
+    "key": "173e1259cf4ceddfd5b81acf73710e6d3477ed65c1c6fbf700424ae97d6bf0fd",
+    "kind": "loss",
+    "teacher_action": 3746
+  },
+  {
+    "game_id": 11647,
+    "ply": 9,
+    "key": "e2f26a2ecd8d7d7a90dfa8f31ef8b966891668b6c7b77632c4991c438c5e20ea",
+    "kind": "loss",
+    "teacher_action": 3762
+  },
+  {
+    "game_id": 11647,
+    "ply": 10,
+    "key": "5b12bc62543b9987733d4fe1efe6701fc10639ad0fc5cb6b27d6abae2ddc232f",
+    "kind": "loss",
+    "teacher_action": 2601
+  },
+  {
+    "game_id": 11647,
+    "ply": 13,
+    "key": "d2dcba58f5feeacfb2567b385deab357a592f2e5e8d704d28c9ece600fa42aef",
+    "kind": "loss",
+    "teacher_action": 3754
+  },
+  {
+    "game_id": 11647,
+    "ply": 14,
+    "key": "74e7b78de1cea29183a28cbd4ae6783d94b1fe5e8a6626940dafd8b6613367e9",
+    "kind": "loss",
+    "teacher_action": 2193
+  },
+  {
+    "game_id": 11647,
+    "ply": 17,
+    "key": "e45c178dbfe2402ec65db8de51376cefcbaf45e6f846c3c1673f88e876ba86f8",
+    "kind": "loss",
+    "teacher_action": 3178
+  },
+  {
+    "game_id": 11647,
+    "ply": 18,
+    "key": "97e75c1b2e5bc450089689144d855d1b42e5a2e472d90eb788f21eb52713d1c6",
+    "kind": "loss",
+    "teacher_action": 2195
+  },
+  {
+    "game_id": 11647,
+    "ply": 21,
+    "key": "8a462f1830cdcf1d12b0b705a69b15ed881cc4149a996491d7757d72a9b45fb2",
+    "kind": "loss",
+    "teacher_action": 2267
+  },
+  {
+    "game_id": 11647,
+    "ply": 22,
+    "key": "6eb6ecaefd16ace277d79bfba72db1ef88bac3d15424de886160acb84b6c0324",
+    "kind": "loss",
+    "teacher_action": 2331
+  },
+  {
+    "game_id": 11647,
+    "ply": 25,
+    "key": "b3def9c47915ad7feb48851a20c8320add7bb0180765555184920c0ebf78d9e1",
+    "kind": "loss",
+    "teacher_action": 1762
+  },
+  {
+    "game_id": 11647,
+    "ply": 26,
+    "key": "a368a605d8c9b326840e95445224d483711ce35f9e384918f3c15fcc2b8ed32f",
+    "kind": "loss",
+    "teacher_action": 2211
+  },
+  {
+    "game_id": 11732,
+    "ply": 22,
+    "key": "a32e09a241cfaaeef5caf246726a14c4269bf10c9e462373549dc5d7a81a2114",
+    "kind": "win",
+    "teacher_action": 3632
+  },
+  {
+    "game_id": 11732,
+    "ply": 25,
+    "key": "fc5df6441207a8f58453939b6cbdab24ccd3e9606787b40dfd50aa11a7666f45",
+    "kind": "win",
+    "teacher_action": 3112
+  },
+  {
+    "game_id": 11732,
+    "ply": 26,
+    "key": "fc808a63045f21826ede6676eb4be56d2b6edaaf7a044526227b14cc8fac2a3c",
+    "kind": "win",
+    "teacher_action": 3178
+  },
+  {
+    "game_id": 11732,
+    "ply": 29,
+    "key": "ec6bafb14fe1b542682663323ac876eebbbaeba9592fedc9b474bcde80621ded",
+    "kind": "win",
+    "teacher_action": 3112
+  },
+  {
+    "game_id": 11732,
+    "ply": 30,
+    "key": "83b348049ee4b042580965d6e704e011e0e9eff3aaf20b501287152772696f48",
+    "kind": "win",
+    "teacher_action": 2211
+  },
+  {
+    "game_id": 11732,
+    "ply": 33,
+    "key": "2d53468252823ef90bce78cc51173402bf1cf441b45d3dfd3e827c05b94e7893",
+    "kind": "win",
+    "teacher_action": 2261
+  },
+  {
+    "game_id": 11899,
+    "ply": 9,
+    "key": "c857c07db533e6720a4c0a376621315258d8ed2b3712a02abcc95255e80186aa",
+    "kind": "loss",
+    "teacher_action": 2332
+  },
+  {
+    "game_id": 11899,
+    "ply": 10,
+    "key": "e691f8ce2688ab4a46c53b0fc617f70fdc4602875db69ec93b06c8c529ea06e0",
+    "kind": "loss",
+    "teacher_action": 2291
+  },
+  {
+    "game_id": 11899,
+    "ply": 13,
+    "key": "b6748b3f2eb6e6a1167e9aeb33c32600439990260e28054ea56d416ba7d1e102",
+    "kind": "loss",
+    "teacher_action": 2261
+  },
+  {
+    "game_id": 11899,
+    "ply": 14,
+    "key": "ca435f44e8d0b005b8dac844a7e3230b4e2cf7952179326db953f2b18b2dc65b",
+    "kind": "loss",
+    "teacher_action": 1351
+  },
+  {
+    "game_id": 11899,
+    "ply": 17,
+    "key": "93778f9358bb1b3e9bbb0240276ee8c15d18f310f4b858757bb939f2d05f70e2",
+    "kind": "loss",
+    "teacher_action": 2332
+  },
+  {
+    "game_id": 11899,
+    "ply": 18,
+    "key": "45277848a7e02cf5731f683bc9e896e3a96dab78991d830511e67dbc86399e48",
+    "kind": "loss",
+    "teacher_action": 1827
+  },
+  {
+    "game_id": 11899,
+    "ply": 21,
+    "key": "b932b694fb8ea31430c6b0e65e48eec676451920baf37415c6ad635f80b5e254",
+    "kind": "loss",
+    "teacher_action": 3178
+  },
+  {
+    "game_id": 11899,
+    "ply": 22,
+    "key": "ce4edada4c3d16840b8b0c3916c4d8c818024d29dbc3a26ff891a5d77d790ea2",
+    "kind": "loss",
+    "teacher_action": 2723
+  },
+  {
+    "game_id": 11899,
+    "ply": 25,
+    "key": "29492b317a56620d9f59b4d605b823e040e75a157fd389cf3d787b56624e02f6",
+    "kind": "loss",
+    "teacher_action": 2276
+  },
+  {
+    "game_id": 11899,
+    "ply": 26,
+    "key": "7f33ad9725ee4f3421dcb79c2194364ad9f3feb8f06a3851933a891c2b91dc73",
+    "kind": "loss",
+    "teacher_action": 2333
+  },
+  {
+    "game_id": 12400,
+    "ply": 13,
+    "key": "53380b650a2f20809358428d1a64a06780521c8b4820b83b30abf8a8d79954a9",
+    "kind": "loss",
+    "teacher_action": 2147
+  },
+  {
+    "game_id": 12400,
+    "ply": 14,
+    "key": "8a7794816eccd0243c66fadc6c4d98f607d5ffb023f6610faa49dc2063a58e98",
+    "kind": "loss",
+    "teacher_action": 3242
+  },
+  {
+    "game_id": 12400,
+    "ply": 17,
+    "key": "e281a23a699db820794f76fd577dab1e83d795faa8f6f13e6555ee25c49c3253",
+    "kind": "loss",
+    "teacher_action": 2657
+  },
+  {
+    "game_id": 12400,
+    "ply": 18,
+    "key": "85bd92d136a3a04720c54abc2d217aef9c030435de1d9272ed22f905d33b452d",
+    "kind": "loss",
+    "teacher_action": 2333
+  },
+  {
+    "game_id": 12400,
+    "ply": 21,
+    "key": "b9b1abf03495ca0481d619b72280d5e1f94013ee91362a8b8c862cce92674146",
+    "kind": "loss",
+    "teacher_action": 3772
+  },
+  {
+    "game_id": 12400,
+    "ply": 22,
+    "key": "2a0c3402eaecfc19459339a6be5105ff7f005433c0a7bbfc052cc21206a0ecde",
+    "kind": "loss",
+    "teacher_action": 3884
+  },
+  {
+    "game_id": 12400,
+    "ply": 25,
+    "key": "15e11e01ff538357923c4b179b84d3dc8232771cff1387514d5e29deb2b068dc",
+    "kind": "loss",
+    "teacher_action": 2723
+  },
+  {
+    "game_id": 12400,
+    "ply": 26,
+    "key": "ddf4113a0d02cc5b27dfa18be1b62f4948e6e8829bfb0dc87b3d9912415a9bfa",
+    "kind": "loss",
+    "teacher_action": 2796
+  },
+  {
+    "game_id": 12400,
+    "ply": 29,
+    "key": "d4d5c3eda8f460baf9722c905d293426e2675a91856b7486c7855098d647d535",
+    "kind": "loss",
+    "teacher_action": 3171
+  },
+  {
+    "game_id": 12400,
+    "ply": 30,
+    "key": "c0018b5c381feb806dfed89dd2230d99b19f3f3dfb99eea93c4430e72fbefe24",
+    "kind": "loss",
+    "teacher_action": 3308
+  },
+  {
+    "game_id": 13028,
+    "ply": 1,
+    "key": "71e40737531cac719da72a177477949ca224fced2c26cb486c54a813414da950",
+    "kind": "loss",
+    "teacher_action": 2147
+  },
+  {
+    "game_id": 13028,
+    "ply": 2,
+    "key": "5912faff9482676f94e5418b978b77df6ddbc49c8e2df47de853d7f08cb136ce",
+    "kind": "loss",
+    "teacher_action": 2601
+  },
+  {
+    "game_id": 13028,
+    "ply": 5,
+    "key": "f48215e31a8724dcae105d9a05935abe5e56870c7bf4bdee147ba997ad6eeb26",
+    "kind": "loss",
+    "teacher_action": 2211
+  },
+  {
+    "game_id": 13028,
+    "ply": 6,
+    "key": "96ea90f4d0ae070ddeed8eb26edc6117bfb1ac388989b6d880599b48cf879cc2",
+    "kind": "loss",
+    "teacher_action": 1178
+  },
+  {
+    "game_id": 13028,
+    "ply": 9,
+    "key": "826f4626aa5885f169dcf30278400bd69d38d723081576643a7738450dfa5986",
+    "kind": "loss",
+    "teacher_action": 2657
+  },
+  {
+    "game_id": 13028,
+    "ply": 10,
+    "key": "5cae47cb10472d28c4721794108ffcc5a7b128cbc9042b670e8691e2caa57c5c",
+    "kind": "loss",
+    "teacher_action": 2657
+  },
+  {
+    "game_id": 13028,
+    "ply": 13,
+    "key": "0322e47b8463555ae5c26d65adcc0db2cdebe918219810eb508c03a542e2766c",
+    "kind": "loss",
+    "teacher_action": 2147
+  },
+  {
+    "game_id": 13028,
+    "ply": 14,
+    "key": "dd29b1520e68642d956fa61d29480ff814f4b250138770c24b76633a7f666e4b",
+    "kind": "loss",
+    "teacher_action": 3633
+  },
+  {
+    "game_id": 13028,
+    "ply": 17,
+    "key": "d26f9f157463a06da5dea77216ac256b5dfcaf2fc744cd538dc1bcde648b6e10",
+    "kind": "loss",
+    "teacher_action": 3178
+  },
+  {
+    "game_id": 13028,
+    "ply": 18,
+    "key": "2d39a52fb06ff6eb5c710a886575f597d8d72f37cdb82ccd48c2587f61d28ebf",
+    "kind": "loss",
+    "teacher_action": 2723
+  },
+  {
+    "game_id": 13155,
+    "ply": 13,
+    "key": "3a0254dec1da95565b34fc31ad7cccdd229117104a48ebf8f3e6baedae5c0649",
+    "kind": "win",
+    "teacher_action": 3300
+  },
+  {
+    "game_id": 13155,
+    "ply": 14,
+    "key": "995917d9667ab74ad7de3c757777ae3668d23142ba4490beab8b5acfff5228de",
+    "kind": "win",
+    "teacher_action": 2325
+  },
+  {
+    "game_id": 13155,
+    "ply": 17,
+    "key": "0e95e052b254691cf61e45eb6f51c9cad7ddd309bcfd7824946d52c3b6e38e08",
+    "kind": "win",
+    "teacher_action": 3171
+  },
+  {
+    "game_id": 13155,
+    "ply": 18,
+    "key": "3e3cd46c6ba1b4fb4403c092298dd8789b4f599c84daaea294f81292d8e8d230",
+    "kind": "win",
+    "teacher_action": 2261
+  },
+  {
+    "game_id": 13155,
+    "ply": 21,
+    "key": "d4b17c43d871b0221305a76f4bcb44c6d384b4ea80962a0c4d1a9a5a28f319cb",
+    "kind": "win",
+    "teacher_action": 3746
+  },
+  {
+    "game_id": 13155,
+    "ply": 22,
+    "key": "551520c02ec1682d1065ea1050fdf045c740e47feb62832a42004fae0283df0b",
+    "kind": "win",
+    "teacher_action": 3171
+  },
+  {
+    "game_id": 13480,
+    "ply": 25,
+    "key": "aac79e68acaf20b7e4a5bf0b82287bd3460d39e79a9c4e3dfec3bb1ec060e706",
+    "kind": "win",
+    "teacher_action": 2209
+  },
+  {
+    "game_id": 13480,
+    "ply": 26,
+    "key": "75bc62a50e4de7e65d017f4b82098d9c2ff5f4c6e8f6fd76a0866b5cbff1a096",
+    "kind": "win",
+    "teacher_action": 2131
+  },
+  {
+    "game_id": 13480,
+    "ply": 29,
+    "key": "2f232ee5a7e7a9ca6d9774e7c9de7e818307109f9861666935ac7be7751546db",
+    "kind": "win",
+    "teacher_action": 2163
+  },
+  {
+    "game_id": 13480,
+    "ply": 30,
+    "key": "77d99604a06d4f935634cf2ca79e90da5246e23302e6b9bcbc91a1a140b19915",
+    "kind": "win",
+    "teacher_action": 2146
+  },
+  {
+    "game_id": 13480,
+    "ply": 33,
+    "key": "e64d12d365917cd68b6b10bb1a4b310a356c3675c0c4d65c6815a3544423cecb",
+    "kind": "win",
+    "teacher_action": 2131
+  },
+  {
+    "game_id": 13480,
+    "ply": 34,
+    "key": "e95f40e1ff46b95438c9561b01187c59ad8ab28ec4f6816d26a8237e579b0d7d",
+    "kind": "win",
+    "teacher_action": 1237
+  }
+]

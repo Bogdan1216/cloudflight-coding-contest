@@ -1,0 +1,13 @@
+{
+  "observed": {
+    "states_restored": 2756,
+    "observations_exact": true,
+    "legal_masks_exact": true
+  },
+  "exact_tactical_": {
+    "states_restored": 242,
+    "observations_exact": true,
+    "legal_masks_exact": true
+  },
+  "champion_sha256_unchanged": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817"
+}

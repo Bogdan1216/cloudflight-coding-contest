@@ -1,0 +1,49 @@
+{
+  "mcts": {
+    "simulations": 100,
+    "c_puct": 1.5,
+    "add_root_noise": true,
+    "dirichlet_alpha": 0.3,
+    "dirichlet_eps": 0.15,
+    "warmup_temperatures": [
+      1.0,
+      0.5
+    ],
+    "warmup_step_actions": 4,
+    "batch_size": 8,
+    "virtual_loss": 1.0,
+    "adaptive_simulations": false,
+    "sim_multiplier": 15.0,
+    "sim_floor": 150
+  },
+  "pairs_per_opponent": 40,
+  "seed_start": 3100000,
+  "rng": "NumPy SeedSequence([pair_seed, player_role, 2026]); champion role 0, rival role 1; swapped with colours",
+  "workers": 4,
+  "scene_sha256": "5489fce67399e60fa5d291d249cb4e524dd90705da5221cb9e2f1a690338270f",
+  "source_hashes": {
+    "level-3\\colony_one\\__init__.py": "6e91a9c40b595b1b6116154365bb052590cd9d6df9ec6fdfc36cfcedcffb7e27",
+    "level-3\\colony_one\\action.py": "12ef52844501e36d6faf4975212db74c2977783a111b3d60063e28604a02930e",
+    "level-3\\colony_one\\baselines.py": "19c3126f1e5668df031917fef1a52fa7d0cc4b587fd026d99f6e4c2e794fabe8",
+    "level-3\\colony_one\\board.py": "a1b23455c22047db17f835c2fad2004754ecf9e5479b17afb1a9bce3281c8f5d",
+    "level-3\\colony_one\\constants.py": "ba4bcfe9d23ff16e6c9f4828da69945700e94dfd2069a0adc809719d7e73c0ad",
+    "level-3\\colony_one\\encoding.py": "42098cdbcc686269d1e897cfc7b6083390deb972098b7d5ab11cbc5b17310b58",
+    "level-3\\colony_one\\env.py": "0bef52825302c38d8c84e6ed02b0502ef1295ab50c1543d0bdda8936fc0044f5",
+    "level-3\\colony_one\\mcts.py": "1374b55952f08fcbe411307fd96ec62832d2712362b2b649a2307948ffbf355e",
+    "level-3\\colony_one\\onnx_runner.py": "1df1c257a42ae68b88f2b134b6618ab82dffb180a4576bbd40569d95fe376e08",
+    "level-3\\colony_one\\pieces.py": "71bcd84583ff2f22fd30d8d340da43385630f3f4872fb500ee36f6b57e6b3588",
+    "level-3\\colony_one\\renderer.py": "99321cab82df2594272cd32c8db1a8e246f7351a925ae136ee9367ee6a5c4fcc",
+    "level-3\\colony_one\\rules.py": "77ecc7877e8f82de4c1b7215ca141901778ee8e4e4fe333d5375fc1d59deaa66",
+    "level-3\\colony_one\\submission_check.py": "1970edac6bc4bf270b9942291b1a2b9b4fc10d2486fc362ea42f039e6ed3bc2a",
+    "level-3\\colony_one\\submission_policy.py": "0acd6824e388389d2cdfb4276a6dbcbe59eb6f776e7acc1dca10539543514616"
+  },
+  "versions": {
+    "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.4",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.31.0",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "raw_games_completed": 1120,
+  "functional_duplicate_games_excluded": 80
+}

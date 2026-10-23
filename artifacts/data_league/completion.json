@@ -1,0 +1,10 @@
+{
+  "champion_sha256_unchanged": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+  "promoted": false,
+  "architecture_changed": false,
+  "candidates": [
+    "artifacts/candidate_A.onnx",
+    "artifacts/candidate_B.onnx",
+    "artifacts/candidate_C.onnx"
+  ]
+}

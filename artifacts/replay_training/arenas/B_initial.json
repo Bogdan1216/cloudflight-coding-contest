@@ -1,0 +1,1431 @@
+{
+  "wins": 110,
+  "games": 200,
+  "rate": 0.55,
+  "sides": {
+    "CYAN": {
+      "wins": 56,
+      "games": 100,
+      "rate": 0.56,
+      "wilson95": [
+        0.4622792771125631,
+        0.6532813459903167
+      ]
+    },
+    "MAGENTA": {
+      "wins": 54,
+      "games": 100,
+      "rate": 0.54,
+      "wilson95": [
+        0.44264685393523856,
+        0.6343935614666815
+      ]
+    }
+  },
+  "results": [
+    {
+      "seed": 31000000,
+      "side": "CYAN",
+      "win": false,
+      "actions": 40,
+      "opening": "33e10aa6520aaddc401f4738161d8c27f3b2bc702d8ccf999daea451a8f93a0b"
+    },
+    {
+      "seed": 31000000,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 32,
+      "opening": "1fd201018dbc4f484010f8706e9d413828dfad263db33c17c3d0483988cf588a"
+    },
+    {
+      "seed": 31000001,
+      "side": "CYAN",
+      "win": true,
+      "actions": 14,
+      "opening": "096d6b5955efdd6336d5790a3adb03c860cce2bb8b9ec3f9aaa1b03444edbe7e"
+    },
+    {
+      "seed": 31000001,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 25,
+      "opening": "a3e30b2f62bc8d8b17bb97d6d451e616c0902509aedc0d504e4f893bc8122de7"
+    },
+    {
+      "seed": 31000002,
+      "side": "CYAN",
+      "win": false,
+      "actions": 40,
+      "opening": "34b0592d66916e336867d2376fd19cd3fd77f53b9a5df15f279d63708b39297c"
+    },
+    {
+      "seed": 31000002,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "ecfa4d82c443a102610682089de5ea70b71a063dfda173ab502b382949055420"
+    },
+    {
+      "seed": 31000003,
+      "side": "CYAN",
+      "win": false,
+      "actions": 30,
+      "opening": "154957a2530841ba169e532d0cad2122bd4956e4713a5d1850e62480fc3b1979"
+    },
+    {
+      "seed": 31000003,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 38,
+      "opening": "876e78dbc378918929de3de4553ace0970d1604079a19ada0bca9c429c0f71b4"
+    },
+    {
+      "seed": 31000004,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "5b87ae71a48b61b0e44fe3ba0a7a7aaff75e4b759971b70df66f647982252278"
+    },
+    {
+      "seed": 31000004,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "40f5f667657013e109e064edcab58c8c35913aa58e5b1721176b890a8c539cd6"
+    },
+    {
+      "seed": 31000005,
+      "side": "CYAN",
+      "win": false,
+      "actions": 24,
+      "opening": "273063e85218610c12079b92b006a94a11cf4f8ef42737af11d495a42a1bf99b"
+    },
+    {
+      "seed": 31000005,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "b5e5d924053100e57b7703016f257ada421349cfcb0dc8818c4315743a9b0fc3"
+    },
+    {
+      "seed": 31000006,
+      "side": "CYAN",
+      "win": true,
+      "actions": 17,
+      "opening": "8bcc757d6fe6576a8d211c60764af912136ae6ca19205b611624db11a93d6a97"
+    },
+    {
+      "seed": 31000006,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 33,
+      "opening": "8177cd3ddab14b5e037776aad91b4214b1d3912df884b1f08b340d39d167d1db"
+    },
+    {
+      "seed": 31000007,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "b33ed561fa272d0a209174990e2b076888f66f8a5f3c4b51b218279e738c96bc"
+    },
+    {
+      "seed": 31000007,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "892f774c71b12317b5247f3ff6aa34086e696d75d2ebbb60c0042fe145dc0781"
+    },
+    {
+      "seed": 31000008,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "d57b16e5aa9df2c15b709176cc33ba8b380fe8a341898643d766995d11e5570e"
+    },
+    {
+      "seed": 31000008,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 23,
+      "opening": "b3052fe86a02283dc78a51ebd8de1f7d2cd9a2ed79f0f1d9c07ef1a1dcdb06b7"
+    },
+    {
+      "seed": 31000009,
+      "side": "CYAN",
+      "win": false,
+      "actions": 11,
+      "opening": "dde76c3b86de9abc3477f8b69891136a3c813ed0d3a921880cb8e4551d2c41ad"
+    },
+    {
+      "seed": 31000009,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 23,
+      "opening": "49c0515ccecba1b19afab1801dec4b88e1416af10d68ecf896dabcbfd2614755"
+    },
+    {
+      "seed": 31000010,
+      "side": "CYAN",
+      "win": false,
+      "actions": 28,
+      "opening": "9f642bcc653ad931ff7b2855e2ca7074286a3603ef9628a0ed3e4518798781c7"
+    },
+    {
+      "seed": 31000010,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "4a0e1431e7ee49b8da50ffe37a4554fae984ab2c842498001dbcb3abe2a336f4"
+    },
+    {
+      "seed": 31000011,
+      "side": "CYAN",
+      "win": true,
+      "actions": 21,
+      "opening": "fefd94a61c3af91b40fefb0f5679e73ff08231dc7bd70b345927caeb8baec590"
+    },
+    {
+      "seed": 31000011,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 20,
+      "opening": "c791250077d0e97a4d89a93e9c3b508a3cc87d72ba7cb88a88d3923b6765a0b6"
+    },
+    {
+      "seed": 31000012,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "6e07304a61adc7ec208fbad8a672799da8caac9eb39b1da7b6f6ccc12087f4d6"
+    },
+    {
+      "seed": 31000012,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 32,
+      "opening": "6f3f311fb206caebfdb2f542bb338cf580ac7b520e66398b02ab00a546e1240d"
+    },
+    {
+      "seed": 31000013,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "9c3e6d9916cf75266e8c3fb639796a77c3acf9cf7caefa4acc3c8693e3677a2c"
+    },
+    {
+      "seed": 31000013,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "e50630e5b7dcde2fa63d3fb9cd3e357509e71636dddd041a2034faa95f9e5685"
+    },
+    {
+      "seed": 31000014,
+      "side": "CYAN",
+      "win": true,
+      "actions": 14,
+      "opening": "3331fc1c35ad8a2bd00c2f0a5582ed385891c96096f8155d9dbc7f1e91e1a758"
+    },
+    {
+      "seed": 31000014,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "e870e6da3d8158d800c97ec9d9329795bfa036e202e8a64cdf82a70c47c05954"
+    },
+    {
+      "seed": 31000015,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "b32cc8b063f5c3988277ab73cd96b754a1c3bf9fbd24748e22df624b3094a2fc"
+    },
+    {
+      "seed": 31000015,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "18db616a444e91ea9a1121140cf385d012510ef5fc4eefe017b981f3ad58833e"
+    },
+    {
+      "seed": 31000016,
+      "side": "CYAN",
+      "win": true,
+      "actions": 14,
+      "opening": "07033b4d4933700fc43d78aab75408d58ecb1eebd1cad032a31403ac0277abeb"
+    },
+    {
+      "seed": 31000016,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 46,
+      "opening": "ac4dfe4c1cbbf5272981a5e3879135d231d71431416fc741457b233bf09e8dce"
+    },
+    {
+      "seed": 31000017,
+      "side": "CYAN",
+      "win": false,
+      "actions": 40,
+      "opening": "e6a142a40c39676974173c221404e96b9199fb24d7c42ebbff1c3a481aa46aed"
+    },
+    {
+      "seed": 31000017,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "f8b54c426dd00e3be507d935310c8d40287f91c2ff903d33dd65ca0ca084d237"
+    },
+    {
+      "seed": 31000018,
+      "side": "CYAN",
+      "win": true,
+      "actions": 6,
+      "opening": "2fb4f99fb571e9a59b2f12967500dbcc1181fe40a586e561828fc0990dec83ca"
+    },
+    {
+      "seed": 31000018,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 27,
+      "opening": "bb93897ac3535df2edbd560287837329de63590e0ded876fdd7acb9c6526e941"
+    },
+    {
+      "seed": 31000019,
+      "side": "CYAN",
+      "win": false,
+      "actions": 31,
+      "opening": "d8ac9b779a605bf9d64015c1c081fa242fdde64f71d14bf3a7b973b780a4a802"
+    },
+    {
+      "seed": 31000019,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 42,
+      "opening": "8542735fedd914a96826909b04581cee971ca88ec2ae7c8a117399c2cff7497d"
+    },
+    {
+      "seed": 31000020,
+      "side": "CYAN",
+      "win": false,
+      "actions": 34,
+      "opening": "a0abd47351bc1decb1063a0be55c9851e9bb8f881801d140909f04690e9aa632"
+    },
+    {
+      "seed": 31000020,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 34,
+      "opening": "99efdca92efe9111be72a9c6ae618333322c2034fbe33ea56824c1a2e187e4a3"
+    },
+    {
+      "seed": 31000021,
+      "side": "CYAN",
+      "win": false,
+      "actions": 15,
+      "opening": "9cbd9223335760c57dac9ccd531244a87c943f97a142e179b66fe9342795a17e"
+    },
+    {
+      "seed": 31000021,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 22,
+      "opening": "f442456547d4ef8765179b294f01792d147ab777140c0e54b4e934b4f84b6d02"
+    },
+    {
+      "seed": 31000022,
+      "side": "CYAN",
+      "win": true,
+      "actions": 18,
+      "opening": "0b20200fcdc463d620ecfb9c450abbc60508182828b0ef0b5b5e4c7a253495b8"
+    },
+    {
+      "seed": 31000022,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 36,
+      "opening": "92fcd37936fcf88490923939bc10c8672d93c7aa236752e684585505b6995b63"
+    },
+    {
+      "seed": 31000023,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "cbcfe22107aa6bf3b633d83ce600837a9df57bea545d1c0d0d5d52ab3bad0bdc"
+    },
+    {
+      "seed": 31000023,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 14,
+      "opening": "750068254792454f1f9f8888cc6bedacfee16d71aaac92441a03a9c4c04ddfa9"
+    },
+    {
+      "seed": 31000024,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "41efc9440082c7187b196e9880f425cf4826228fceef1d49ef8a707ca2d0fdf1"
+    },
+    {
+      "seed": 31000024,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "34b0592d66916e336867d2376fd19cd3fd77f53b9a5df15f279d63708b39297c"
+    },
+    {
+      "seed": 31000025,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "ae953a4e344d39d9cdcaf451345a3c340e06f2ee170d6d0b5f6ecfea6c6f56bc"
+    },
+    {
+      "seed": 31000025,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 32,
+      "opening": "a058f9e5082261f7822f9fcd423c125d1c08aaf30a33b4a7e82f0a50e764e712"
+    },
+    {
+      "seed": 31000026,
+      "side": "CYAN",
+      "win": true,
+      "actions": 18,
+      "opening": "e9925281b1e4dd72cef98ceac917ad6b18a74c7c8f355f156030917feaff36cb"
+    },
+    {
+      "seed": 31000026,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86"
+    },
+    {
+      "seed": 31000027,
+      "side": "CYAN",
+      "win": true,
+      "actions": 26,
+      "opening": "c99707f22dde3b9e62114ff5eb137ba01a046c1865f1afb388652f5f769c243d"
+    },
+    {
+      "seed": 31000027,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "c840d0141a39d26d0e5f01c2c906d3ae16b1ff839560c0c92fd3a8f06f6a0b8b"
+    },
+    {
+      "seed": 31000028,
+      "side": "CYAN",
+      "win": true,
+      "actions": 38,
+      "opening": "e2c9720102b6321845fb15eabd1fec2e637d9f84b9d707c5fd3dd4174a4158cf"
+    },
+    {
+      "seed": 31000028,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "501b414c82d3fc11d50c93109b6082cf1836b7ac0ee24000f64a84f8af014ebe"
+    },
+    {
+      "seed": 31000029,
+      "side": "CYAN",
+      "win": true,
+      "actions": 13,
+      "opening": "9158e240dddae2adc723b33c460715bc1b1bdbfe03929aef552939bb302150a9"
+    },
+    {
+      "seed": 31000029,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 20,
+      "opening": "ef6e0efc265fc9fee7c9e2ea3db556a33d9849e16123ea0399b08dcb74a12be4"
+    },
+    {
+      "seed": 31000030,
+      "side": "CYAN",
+      "win": true,
+      "actions": 26,
+      "opening": "6f9a11db5e894aea6919f788c0ec23d6b0ceef26c5a7d2c8b041be20ee34bd7b"
+    },
+    {
+      "seed": 31000030,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 32,
+      "opening": "1ce21205bba889ba16b26b3695040d5d4fd8c01fd7546323a0b8267ce544dcc5"
+    },
+    {
+      "seed": 31000031,
+      "side": "CYAN",
+      "win": true,
+      "actions": 32,
+      "opening": "0597fd5f3e8cbc299d43df82afd7428b9c18c7a874526926611d23c3e0170824"
+    },
+    {
+      "seed": 31000031,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 20,
+      "opening": "c4290a57221530347a81f02de6978649a2c66352f363e8fa272fe79ffd1cccc9"
+    },
+    {
+      "seed": 31000032,
+      "side": "CYAN",
+      "win": false,
+      "actions": 64,
+      "opening": "fcba0eae069ef19666417853e10a6751c9e8e542fbfd505fa4d4a512dd987823"
+    },
+    {
+      "seed": 31000032,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 21,
+      "opening": "68d94f79f87f27e45120ce11f5da590b870e5ab02cbc0aa5099825a87d5e9d9e"
+    },
+    {
+      "seed": 31000033,
+      "side": "CYAN",
+      "win": true,
+      "actions": 18,
+      "opening": "15bb54374f6425fe0467ae731ac33d0d74193f93eff0ebe9885265aab1a9b77e"
+    },
+    {
+      "seed": 31000033,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "8106127c017971da9dc735c99bdcba344786ec724c7578a25dfa190567e96cbc"
+    },
+    {
+      "seed": 31000034,
+      "side": "CYAN",
+      "win": false,
+      "actions": 28,
+      "opening": "d727a146b7ec13e2ac5ca73dfc57e08bfa2ab76f52d02a24039bbe39ed98d612"
+    },
+    {
+      "seed": 31000034,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 46,
+      "opening": "a6bffc901bc3d2c172bd6ac84bb26bd4702d3e8d8721c5e794bc249688fa7c64"
+    },
+    {
+      "seed": 31000035,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "1d2db953abbbf191f869c249b9533b00f69aa5235bcac9d8c1105db4a5ec74e4"
+    },
+    {
+      "seed": 31000035,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "3aeea5be1451229595ad4609eee1a7cb41f12dfadf005538071c26066959d581"
+    },
+    {
+      "seed": 31000036,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "bc8da3f8d82991a1935d2f8e90fe417eb2ff3e72307bf306125b801e20b8ad36"
+    },
+    {
+      "seed": 31000036,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "b0090e03cd792448442fa24f10a571b7bdbdc9c8eb93243027d02dd44939de1f"
+    },
+    {
+      "seed": 31000037,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "3bbb35e4190840c1667733440322d1b191ad32e8f10b7722fa40a35f5671265c"
+    },
+    {
+      "seed": 31000037,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 34,
+      "opening": "329ed511201b6522d9a224196fc208c29be487b23e5bf235651ba360a61eda23"
+    },
+    {
+      "seed": 31000038,
+      "side": "CYAN",
+      "win": false,
+      "actions": 34,
+      "opening": "a16d7b9fe78e1216ce10f6e8ecc6320cce4c868f892a9e628ce64706180b67e3"
+    },
+    {
+      "seed": 31000038,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 36,
+      "opening": "10bc4be9da3f8df35f9bb0d111566fd88a6f01c7e185c15fcb9d7b6883b12c90"
+    },
+    {
+      "seed": 31000039,
+      "side": "CYAN",
+      "win": true,
+      "actions": 13,
+      "opening": "d1c9824d06bdb608790f7eadb3bba425a864624e86ed1901442e58f815e93729"
+    },
+    {
+      "seed": 31000039,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 23,
+      "opening": "c01729d64899a856c9318c69df81695f4eaa1f55cc8705d37b2386224ecb01be"
+    },
+    {
+      "seed": 31000040,
+      "side": "CYAN",
+      "win": true,
+      "actions": 42,
+      "opening": "f4e6cb8199e210554d66cff7294effd25e044f210f3f499a97fc5d465a2e35d8"
+    },
+    {
+      "seed": 31000040,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 23,
+      "opening": "6cebee0378e3faa59af3f0a705e73ec9d3e61eafaff6ccdfd5bd9bf2089c02c9"
+    },
+    {
+      "seed": 31000041,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "8d647c2db436bfdec8364d18f54ebd85915b7bcb91618472de867e9b3da9feea"
+    },
+    {
+      "seed": 31000041,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 26,
+      "opening": "4f7eb85fa68c0c25fc72f0269e6dc9c0c76daa81d92d2a2478e0a386bec601fe"
+    },
+    {
+      "seed": 31000042,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "87d31e095884e603dad347c2fc0e262343703a25ba50168b9ea9b9100a80c182"
+    },
+    {
+      "seed": 31000042,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "a6257ddfad630168f3fb1fe2732cf83b4f053a38198025e20aabdbe854db0619"
+    },
+    {
+      "seed": 31000043,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "37fe698b3cd40347aa9c9d08dad2d1af8da5ace24a2436bdfc39629c2b918803"
+    },
+    {
+      "seed": 31000043,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 14,
+      "opening": "1fd819a1526b3beb66245db1a07a2e0779e00b5f8e535265ad2019bbdc40be08"
+    },
+    {
+      "seed": 31000044,
+      "side": "CYAN",
+      "win": true,
+      "actions": 25,
+      "opening": "620b62b13dfe5975ba54f33db37968de73e63f93cc0eef04a7f64fb99c3ff4dd"
+    },
+    {
+      "seed": 31000044,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "668ef5995dd9e7d84f4d9658bc33534802442ac45d283f611c04c4aad897575d"
+    },
+    {
+      "seed": 31000045,
+      "side": "CYAN",
+      "win": false,
+      "actions": 24,
+      "opening": "b14a5a00d3b159f9f196c40f17ae9a400475698fd4525d9103c601474b58ba10"
+    },
+    {
+      "seed": 31000045,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 38,
+      "opening": "3a628fc043ce4497ed2653407c798ac30df735af5dd326768bde1400f4c50c1d"
+    },
+    {
+      "seed": 31000046,
+      "side": "CYAN",
+      "win": false,
+      "actions": 44,
+      "opening": "660a53d67ee7ccf6143354c6b11df31050e574961370c1f280563b254dfabc31"
+    },
+    {
+      "seed": 31000046,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 32,
+      "opening": "10219365e02719448c07c3301e965e1f6850bf5ead12e1a9ffdeea37e59f3871"
+    },
+    {
+      "seed": 31000047,
+      "side": "CYAN",
+      "win": true,
+      "actions": 26,
+      "opening": "5fc1a10ac34f10d46ac6a372793bcc6b41c093c7e6dbe498c310566ffa68918e"
+    },
+    {
+      "seed": 31000047,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 39,
+      "opening": "0be2295031c4c3ef761071a43a7826c8d380cb26f9e0c7fa068db608f03c0f5f"
+    },
+    {
+      "seed": 31000048,
+      "side": "CYAN",
+      "win": false,
+      "actions": 19,
+      "opening": "050d4f1d278eda71abac9e8edae1696047a81f76b587e623f4b6621c922908f4"
+    },
+    {
+      "seed": 31000048,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "34b0592d66916e336867d2376fd19cd3fd77f53b9a5df15f279d63708b39297c"
+    },
+    {
+      "seed": 31000049,
+      "side": "CYAN",
+      "win": true,
+      "actions": 26,
+      "opening": "8d54806d075abbc00e3bd4fb33bfc7ba02a6a432238d2a4cfb0235a45db5884f"
+    },
+    {
+      "seed": 31000049,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "7a6d167417888a70d8cc65fd788a5f9268dee384a02fff318e8d1c9617510719"
+    },
+    {
+      "seed": 31000050,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "0f6dfe982c04b3e540ab3dcaefcd805a83364f9fe6d8766b2d556bd3fc5f376a"
+    },
+    {
+      "seed": 31000050,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 36,
+      "opening": "02324aa9606f8ab1ad7c73d61c44494451466db52484a27917eea96fbc297331"
+    },
+    {
+      "seed": 31000051,
+      "side": "CYAN",
+      "win": true,
+      "actions": 38,
+      "opening": "aab9223abc4d0d81a686b300a7981710fdb714e058620932c667b63e51df96a5"
+    },
+    {
+      "seed": 31000051,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 34,
+      "opening": "fafe8f08a54cc22f95e8dfe908f90f056b5c78f15bbb39681de126aa1b181073"
+    },
+    {
+      "seed": 31000052,
+      "side": "CYAN",
+      "win": true,
+      "actions": 25,
+      "opening": "80bf719332067f0522eede47e0a2656f1e1549f3ec02af4997ee41340e71cae1"
+    },
+    {
+      "seed": 31000052,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "3325ed6e69e5fbb94f597b0e956835ce3e512038bb41f25c9713f96ece874030"
+    },
+    {
+      "seed": 31000053,
+      "side": "CYAN",
+      "win": true,
+      "actions": 6,
+      "opening": "adb0351280d133f52f027ecd5c8db09d90146ad47a506a6268232a6e02730765"
+    },
+    {
+      "seed": 31000053,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 16,
+      "opening": "f8cb296b4d6d5a13b4e452a1f750be1d0d0f329ccfdcf17fc6ba15a6c8921076"
+    },
+    {
+      "seed": 31000054,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "9f3958e370ca185556be7d42b2eec14c0828a81a091995b23bd42d8f8c6aaae3"
+    },
+    {
+      "seed": 31000054,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "737a5de4b4957b7b79785829d2a0b3e29b5c2d26857ff8b6028143020738b841"
+    },
+    {
+      "seed": 31000055,
+      "side": "CYAN",
+      "win": false,
+      "actions": 40,
+      "opening": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00"
+    },
+    {
+      "seed": 31000055,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 20,
+      "opening": "94663b34e966a331614b9e6623d80fda6489cf5727f1f9650cb8f57648a59023"
+    },
+    {
+      "seed": 31000056,
+      "side": "CYAN",
+      "win": false,
+      "actions": 44,
+      "opening": "666ba25a8e4151f0c3ae66531949f29309670cc66c10bcc5f31ef199b8acd74a"
+    },
+    {
+      "seed": 31000056,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 21,
+      "opening": "c268a40d2a1b72afce6f2e8abae64583d0707e4cff426cf4a2f64bbbe8e1e0cb"
+    },
+    {
+      "seed": 31000057,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "fd2c9586cb9e600c476a7fb3e1bb1df11fd7f8fade712d8dadbc679f98a8da5c"
+    },
+    {
+      "seed": 31000057,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "3aeea5be1451229595ad4609eee1a7cb41f12dfadf005538071c26066959d581"
+    },
+    {
+      "seed": 31000058,
+      "side": "CYAN",
+      "win": false,
+      "actions": 12,
+      "opening": "66959d824ccfa8bc149c034b22dff51964fd15415200421e305ffeacea71c5c6"
+    },
+    {
+      "seed": 31000058,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "42efba7cecd52069f129f2d56a847c76fa0e3d70f759f73c859e06733d738316"
+    },
+    {
+      "seed": 31000059,
+      "side": "CYAN",
+      "win": true,
+      "actions": 13,
+      "opening": "ae26a253cccbaf084088c59f90a22e517697e21efbae1f506c88f4ab6f75a1d7"
+    },
+    {
+      "seed": 31000059,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 32,
+      "opening": "9fa3b12c8f983d0fcb830257e6d22b47c16eec33e3ab62f185bad2ae7672a5ba"
+    },
+    {
+      "seed": 31000060,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "7ff3c5f82d9133eac1bb7d22796de82812a9cb9f14a87c18b7f44a5e26ab15bf"
+    },
+    {
+      "seed": 31000060,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "4ea450ac5aba2c24a837a5a87c2a39d30d923463664199438f80c880deb51885"
+    },
+    {
+      "seed": 31000061,
+      "side": "CYAN",
+      "win": false,
+      "actions": 34,
+      "opening": "e3eeae2fea76d1017594013d38e060664fe6ba7243523e0c13c5ac29ecd3690f"
+    },
+    {
+      "seed": 31000061,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 40,
+      "opening": "faa955cc96887600e3273732f5503b2adef466430e27fc743f16ad80cbb8346a"
+    },
+    {
+      "seed": 31000062,
+      "side": "CYAN",
+      "win": true,
+      "actions": 21,
+      "opening": "a41c0e203920580a563b496da883387f099d620bf225f81dd8106a9c32697cce"
+    },
+    {
+      "seed": 31000062,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 29,
+      "opening": "b7d0eebb675d0e584e8a9df69b525a8a785e3ac43286f520f4cada0db7bd95a2"
+    },
+    {
+      "seed": 31000063,
+      "side": "CYAN",
+      "win": false,
+      "actions": 20,
+      "opening": "b20ac3a827ec2075c754d9a84ef583be509e4ee25b5ea7a0f9d147ff3fe6fdd0"
+    },
+    {
+      "seed": 31000063,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "c962832bb3170780c6a4bb635df9f15991433defec5161aac44fc36a5085f9c8"
+    },
+    {
+      "seed": 31000064,
+      "side": "CYAN",
+      "win": false,
+      "actions": 24,
+      "opening": "18e7d252dee7ab7113c66926387b8d663e3cea6f25570a05f13157cdc8fb632a"
+    },
+    {
+      "seed": 31000064,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86"
+    },
+    {
+      "seed": 31000065,
+      "side": "CYAN",
+      "win": false,
+      "actions": 34,
+      "opening": "855a1a8fc10a1d98ff40c50b6aca2f7c7534d1231f3de364937dc77999760e88"
+    },
+    {
+      "seed": 31000065,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 6,
+      "opening": "5cefedf46e8c499f6143bba3ba3ddd7458f5accb8268fd7d74a7e399fdc92bde"
+    },
+    {
+      "seed": 31000066,
+      "side": "CYAN",
+      "win": false,
+      "actions": 16,
+      "opening": "814b1af880baa2c9507d2159ec0fc9a563a5b7a86581a50b1f42bb4372fdfa3a"
+    },
+    {
+      "seed": 31000066,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 36,
+      "opening": "717c8a663bcf6c0c5372e6041b9d32bafee11d1fe4bd72da4a47a27cf4a6b40f"
+    },
+    {
+      "seed": 31000067,
+      "side": "CYAN",
+      "win": false,
+      "actions": 28,
+      "opening": "3f16e2a90d36e90b6bb31210a248aa4dab1d5f941e85f3fe55e885d670816bda"
+    },
+    {
+      "seed": 31000067,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 23,
+      "opening": "b15bcfd79951437209bff46327f251a9a857a715bca9df6d532bf9f812dfaac8"
+    },
+    {
+      "seed": 31000068,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "263b948079f5da59ebd827277dd63b9a05a58616d6f021fd4108c1110b2d5e5f"
+    },
+    {
+      "seed": 31000068,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 18,
+      "opening": "f6126066db834379ccfb24e973d4a8490c6d3ca0c7b808d463353895cf8fb6e9"
+    },
+    {
+      "seed": 31000069,
+      "side": "CYAN",
+      "win": true,
+      "actions": 34,
+      "opening": "4b114165c2298d93181f9ca59a1c3eb6b3790f9378ea2f6148b433ce9000300c"
+    },
+    {
+      "seed": 31000069,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 16,
+      "opening": "2671c6d1ee4b216dad93ef7865600ef22b1966029eb0a9caa12802d4abe8c463"
+    },
+    {
+      "seed": 31000070,
+      "side": "CYAN",
+      "win": true,
+      "actions": 18,
+      "opening": "40d8cf7a1ac6403b7313adda4d0106b70aac600f880e8e34af290e6a9f29ad4b"
+    },
+    {
+      "seed": 31000070,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 22,
+      "opening": "fdc4c32514a18ee4b31bcf89aeb2c5326e1f62811f2bdecc1694db1adda2d73f"
+    },
+    {
+      "seed": 31000071,
+      "side": "CYAN",
+      "win": true,
+      "actions": 33,
+      "opening": "f348480afc4af63b4ac24d94daf920f0bd32546e2bb7a07b7583912afa52c57b"
+    },
+    {
+      "seed": 31000071,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 16,
+      "opening": "1b008a0c94c7077f97fedf1932660d2b59aeb6348b174f5c77d758bcbb46a395"
+    },
+    {
+      "seed": 31000072,
+      "side": "CYAN",
+      "win": false,
+      "actions": 40,
+      "opening": "fe70196c3f2aec44b6b3f7f535fa715cd997440d55564b1b90b40b96d4e14337"
+    },
+    {
+      "seed": 31000072,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "72e44426965f66922e003dfce86974caabbf1a50919ca044112a36a1dc26f541"
+    },
+    {
+      "seed": 31000073,
+      "side": "CYAN",
+      "win": false,
+      "actions": 27,
+      "opening": "aeddfe270067c3b6023f685b04e80fb0f4b01b9400d382068355cf82c64f5552"
+    },
+    {
+      "seed": 31000073,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "7b9d3710f769dbe12922b283809598a890a189ec1e83d0b4f433ba88b1048047"
+    },
+    {
+      "seed": 31000074,
+      "side": "CYAN",
+      "win": true,
+      "actions": 13,
+      "opening": "7929034576c15d46b48eef91bc508717f86d2d1b408dec297a246d0e36d9da8e"
+    },
+    {
+      "seed": 31000074,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "de2ffde1558f9f6990a7dcd7b7b3f6d2d3af74f8a946ede4c1deaa08a4a67c00"
+    },
+    {
+      "seed": 31000075,
+      "side": "CYAN",
+      "win": true,
+      "actions": 25,
+      "opening": "fa545feb23482b0b21db012a4b25fca204aee2aae47bbd45443e4ecb30872732"
+    },
+    {
+      "seed": 31000075,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "4cce3c75520033d5520224de0bcf3d42142ddde40b531058e433298739481d78"
+    },
+    {
+      "seed": 31000076,
+      "side": "CYAN",
+      "win": true,
+      "actions": 17,
+      "opening": "8a3e6e01d768406bc80f632e44a99019ba02dcd25844d4b6046fcbf402730b31"
+    },
+    {
+      "seed": 31000076,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 26,
+      "opening": "879e6263cda6717aa2340b6d264aad0c9ffecd2566aca3e3a55721839742af16"
+    },
+    {
+      "seed": 31000077,
+      "side": "CYAN",
+      "win": true,
+      "actions": 25,
+      "opening": "0f65166c7d94fdff449ee34ff772ce058823b5068fad15c7627990dc2c7a8fec"
+    },
+    {
+      "seed": 31000077,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 38,
+      "opening": "a2413ac5d60148e2c71d32bd76d197082ec49caa819a53c71eeb084c96c80728"
+    },
+    {
+      "seed": 31000078,
+      "side": "CYAN",
+      "win": true,
+      "actions": 18,
+      "opening": "aa2a1d43c86077463601849ae22280fe673e68f77d128f14c21197b5af9ce8d4"
+    },
+    {
+      "seed": 31000078,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 27,
+      "opening": "30580591ee103c68a697386596772f009792a9a91cf6d80fa82232b59e3eb0e8"
+    },
+    {
+      "seed": 31000079,
+      "side": "CYAN",
+      "win": false,
+      "actions": 36,
+      "opening": "8e30113dbd1aa51a2bafec8d9bfe8195226de424813c633df48d841ffe31cd32"
+    },
+    {
+      "seed": 31000079,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 38,
+      "opening": "e7e75e78dcf1364d628c796fdb5f2d7f71fc11b2ff769eb78d0ab0d8cf6312f3"
+    },
+    {
+      "seed": 31000080,
+      "side": "CYAN",
+      "win": false,
+      "actions": 28,
+      "opening": "7b594016777fc30e245000373f202009d1054323a20ed4355d9b10fe5e34f45a"
+    },
+    {
+      "seed": 31000080,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 16,
+      "opening": "bb79ce03fe30a007f6ceb797029b2b73d5c779eb0126da714bbb17bce580ee30"
+    },
+    {
+      "seed": 31000081,
+      "side": "CYAN",
+      "win": false,
+      "actions": 12,
+      "opening": "4ca4da4124a0d1dac1ff1e32fb3c4553671649d7bdefc199d4014e2d0de849b4"
+    },
+    {
+      "seed": 31000081,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "1e964dcc04d20b08ac4b71bf89e842a7178949197ab0110746243087b1c0b297"
+    },
+    {
+      "seed": 31000082,
+      "side": "CYAN",
+      "win": true,
+      "actions": 36,
+      "opening": "78663f111bc2f30cc21e7287eef00df351fe6b28e1205dcd49414ba8e675261a"
+    },
+    {
+      "seed": 31000082,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 34,
+      "opening": "f6e9d284d3ced689a78ea8fb8d8b4caa26feb283b4bf41c2eeb6a30decc5262c"
+    },
+    {
+      "seed": 31000083,
+      "side": "CYAN",
+      "win": false,
+      "actions": 52,
+      "opening": "6c4ea6b9fd600e1f201dc057290414bfc317a5ce44ede9885772b9fd83563b1e"
+    },
+    {
+      "seed": 31000083,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 36,
+      "opening": "66afe65d0f2af03035dc428e16b477a8f1c9ef322272e54e8b5bf6b17dd23016"
+    },
+    {
+      "seed": 31000084,
+      "side": "CYAN",
+      "win": false,
+      "actions": 16,
+      "opening": "1a09d5a6c59c10b8c7465d4a31615b27015114ad5fc4f2b90c05c6f3c81573f6"
+    },
+    {
+      "seed": 31000084,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 42,
+      "opening": "69af074c29c5b21503772c2022c2e35374f7f3c9a5c8bdac154c6f89b5b860c9"
+    },
+    {
+      "seed": 31000085,
+      "side": "CYAN",
+      "win": true,
+      "actions": 18,
+      "opening": "a954d5375682f8202778391fea589fa0704b41b46ef051171fd9a5182d77a07d"
+    },
+    {
+      "seed": 31000085,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "d03b19e40642a0c40120144cfa567edbeb0ce5f70400913e13d1e9dc6f151e88"
+    },
+    {
+      "seed": 31000086,
+      "side": "CYAN",
+      "win": false,
+      "actions": 16,
+      "opening": "bc0d6e92c3a70cbc8d41b44d180c3c4eca104ceb77ab97b687c25b98bc0675b9"
+    },
+    {
+      "seed": 31000086,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 26,
+      "opening": "5ae6f28a654dbf5a669aaff2b7031fc6c4250e64159f51ef85b1da009586b9ad"
+    },
+    {
+      "seed": 31000087,
+      "side": "CYAN",
+      "win": false,
+      "actions": 32,
+      "opening": "aa5588e380569e8501ced54e111a581878a632a7df1cd734f3b91d1704b05eef"
+    },
+    {
+      "seed": 31000087,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 20,
+      "opening": "6a0be4a96a51f568127516941171a5886c8e46e355b12649af4be7a6a4330b2f"
+    },
+    {
+      "seed": 31000088,
+      "side": "CYAN",
+      "win": true,
+      "actions": 14,
+      "opening": "ff42e583db880391b5526b2afbc68abfa5c0356857aff77459b035a8cd3dae2b"
+    },
+    {
+      "seed": 31000088,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 38,
+      "opening": "917e8b5b5381b0d1c8d9ad54691386d69dc6ccbc8a496120c039be070adc144c"
+    },
+    {
+      "seed": 31000089,
+      "side": "CYAN",
+      "win": true,
+      "actions": 26,
+      "opening": "696feec17a18ba5c1f44801c3c36e56cec8fcf3f1a643adbeca131c69356054a"
+    },
+    {
+      "seed": 31000089,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "e7fb1cffa4b9b5f72b32f51f1ae5b6c38e1d70c831311a5d847fdd88d9482146"
+    },
+    {
+      "seed": 31000090,
+      "side": "CYAN",
+      "win": false,
+      "actions": 26,
+      "opening": "294aed08ee5a06068097625ab92b6332990b02ad34f61c3252221743b8e868bb"
+    },
+    {
+      "seed": 31000090,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 36,
+      "opening": "67c1f7694fd8b1be4c289c636e27b2fa33d073a5446a0b99b2991e54412de7ae"
+    },
+    {
+      "seed": 31000091,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "f45d85e9eef570ba4c3179b7649e9e9756bbbf1940a08b966dbcf7868e662fe2"
+    },
+    {
+      "seed": 31000091,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 30,
+      "opening": "29b29041b807cd37cec4e237d18f74033176d9c824485b6e2638ec04ea116c60"
+    },
+    {
+      "seed": 31000092,
+      "side": "CYAN",
+      "win": true,
+      "actions": 21,
+      "opening": "1af36dabd17e7e8ba395c9e3010696b13c1c69c63197bd4169c07c3fb015fa6e"
+    },
+    {
+      "seed": 31000092,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 16,
+      "opening": "741c672d79c5e3de1751c675d550aecc24dbd2b65106b99500bdd96b0620aa23"
+    },
+    {
+      "seed": 31000093,
+      "side": "CYAN",
+      "win": true,
+      "actions": 22,
+      "opening": "2e8251cdc0032503be8f856c8440ff7b584679be05c22013dd42d37a86e7191c"
+    },
+    {
+      "seed": 31000093,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 22,
+      "opening": "785f64869de2b6b1c1320a70ef265c12e9a5546b0a16273b5c40890ac7641e6d"
+    },
+    {
+      "seed": 31000094,
+      "side": "CYAN",
+      "win": true,
+      "actions": 6,
+      "opening": "8e1bbe7c625c167ec677132130c4a408a3856f4eecf647033eb87d9080ac397e"
+    },
+    {
+      "seed": 31000094,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 38,
+      "opening": "1833948e27722621f62c8861e9db266148a1ab408c4b27ab27c7bcb3b94b55eb"
+    },
+    {
+      "seed": 31000095,
+      "side": "CYAN",
+      "win": true,
+      "actions": 28,
+      "opening": "01c65d79a943ee489b6ab89835b3e1a660d51fc9e0d6dffa28983320d4f02153"
+    },
+    {
+      "seed": 31000095,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 32,
+      "opening": "a33a86de00964f03b79864717224d4fa3d53fc7f0289b2ec798b5401e0a1a83a"
+    },
+    {
+      "seed": 31000096,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "b9c2c58a9f135d188cd946ea7b0aef7978d885784fdc6364b341cf15bca6920b"
+    },
+    {
+      "seed": 31000096,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 24,
+      "opening": "1555b919fa5777174f87d9fcbf65c1cb42dc00efb5efc53fa6e1e5faf61cec86"
+    },
+    {
+      "seed": 31000097,
+      "side": "CYAN",
+      "win": true,
+      "actions": 30,
+      "opening": "68bdc7494b6774ebd2ab24b15bc298b9ecec78f7dd26beae24251ae5496c8677"
+    },
+    {
+      "seed": 31000097,
+      "side": "MAGENTA",
+      "win": false,
+      "actions": 14,
+      "opening": "875099c59da67d7b5561edde76eb174c0a11b79416a0ca0b79d25491750b0a23"
+    },
+    {
+      "seed": 31000098,
+      "side": "CYAN",
+      "win": true,
+      "actions": 54,
+      "opening": "847fd69cd9ce50b63245fe1ff32ae0400d90616e180dbfd7a2f77db8f576c709"
+    },
+    {
+      "seed": 31000098,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "ba7386f4c83a7e0b33aadc45cab6cfb0e64d592e0609c772cdf05ff297e007e7"
+    },
+    {
+      "seed": 31000099,
+      "side": "CYAN",
+      "win": false,
+      "actions": 35,
+      "opening": "22c8e28a67b1dfbbe980a8a3c5b4520b825e4e5e6e8d5831c66604fef21ab35e"
+    },
+    {
+      "seed": 31000099,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 28,
+      "opening": "c564a714885eecd31eab69f8351eb6375809740fa0415e85c84889089f482e57"
+    }
+  ],
+  "wilson95": [
+    0.48075488574571107,
+    0.6173605136624569
+  ]
+}

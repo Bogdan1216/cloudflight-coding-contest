@@ -1,0 +1,45 @@
+{
+  "finished": true,
+  "champion_unchanged": true,
+  "decision": {
+    "selected": "C",
+    "promotable": false,
+    "discovery_pass": true,
+    "holdout_pass": true,
+    "tactical_pass": false,
+    "robustness_pass": true,
+    "opponents": {
+      "historical": "level-3\\level4\\candidate_0.onnx",
+      "previous_B": "artifacts\\replay_training\\previous_candidates\\candidate_B_30e9913e8dd0.onnx",
+      "exploiter_C": "artifacts\\data_league\\exploiter_C.onnx",
+      "distinct_rejected": "level-3\\level4_resnet\\calibrated_0_3.onnx",
+      "second_adversary": "level-3\\level4_resnet\\best_challenger.onnx",
+      "level3": "level-3\\level3_baseline.onnx",
+      "greedy": "greedy"
+    },
+    "champion_sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+    "seed_schedule": {
+      "training_selfplay": [
+        22000000,
+        22000015
+      ],
+      "qualification": [
+        31000000,
+        31000099
+      ],
+      "league": [
+        32000000,
+        32000039
+      ],
+      "holdout": [
+        33000000,
+        33000049
+      ],
+      "extension": [
+        34000000,
+        34000099
+      ]
+    }
+  },
+  "selected_validation": "ACCEPTED"
+}

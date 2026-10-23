@@ -1,0 +1,793 @@
+{
+  "prior_reports": {
+    "level-3\\level4\\training_report.json": {
+      "sha256": "61f1ba81f5a9f5fb481e00dd08c17cb1eea9d2123580fb3b1554a716d8de1f6e",
+      "summary": [
+        {
+          "iteration": 0,
+          "selfplay_games": 100,
+          "replay_size": 2155,
+          "incumbent": {
+            "wins": 30,
+            "games": 40,
+            "rate": 0.75,
+            "cyan_wins": 18,
+            "magenta_wins": 12,
+            "seconds": 17.042924642562866,
+            "results": {
+              "games": 40,
+              "wins": 30,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          },
+          "level3": {
+            "wins": 15,
+            "games": 20,
+            "rate": 0.75,
+            "cyan_wins": 8,
+            "magenta_wins": 7,
+            "seconds": 7.628284215927124,
+            "results": {
+              "games": 20,
+              "wins": 15,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "greedy": {
+            "wins": 19,
+            "games": 20,
+            "rate": 0.95,
+            "cyan_wins": 10,
+            "magenta_wins": 9,
+            "seconds": 5.384563446044922,
+            "results": {
+              "games": 20,
+              "wins": 19,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "confirmation": {
+            "wins": 27,
+            "games": 40,
+            "rate": 0.675,
+            "cyan_wins": 12,
+            "magenta_wins": 15,
+            "seconds": 17.997020721435547,
+            "results": {
+              "games": 40,
+              "wins": 27,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          },
+          "wilson_lower_95": 0.6053944721715182,
+          "promoted": true
+        },
+        {
+          "iteration": 1,
+          "selfplay_games": 200,
+          "replay_size": 4501,
+          "incumbent": {
+            "wins": 33,
+            "games": 40,
+            "rate": 0.825,
+            "cyan_wins": 18,
+            "magenta_wins": 15,
+            "seconds": 16.991588592529297,
+            "results": {
+              "games": 40,
+              "wins": 33,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          },
+          "level3": {
+            "wins": 17,
+            "games": 20,
+            "rate": 0.85,
+            "cyan_wins": 10,
+            "magenta_wins": 7,
+            "seconds": 7.761946201324463,
+            "results": {
+              "games": 20,
+              "wins": 17,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "greedy": {
+            "wins": 20,
+            "games": 20,
+            "rate": 1.0,
+            "cyan_wins": 10,
+            "magenta_wins": 10,
+            "seconds": 6.138858318328857,
+            "results": {
+              "games": 20,
+              "wins": 20,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "confirmation": {
+            "wins": 34,
+            "games": 40,
+            "rate": 0.85,
+            "cyan_wins": 17,
+            "magenta_wins": 17,
+            "seconds": 18.570760488510132,
+            "results": {
+              "games": 40,
+              "wins": 34,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          },
+          "wilson_lower_95": 0.7415689513651668,
+          "promoted": true
+        },
+        {
+          "iteration": 2,
+          "selfplay_games": 300,
+          "replay_size": 7030,
+          "incumbent": {
+            "wins": 16,
+            "games": 40,
+            "rate": 0.4,
+            "cyan_wins": 11,
+            "magenta_wins": 5,
+            "seconds": 23.82880687713623,
+            "results": {
+              "games": 40,
+              "wins": 16,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          },
+          "level3": {
+            "wins": 17,
+            "games": 20,
+            "rate": 0.85,
+            "cyan_wins": 10,
+            "magenta_wins": 7,
+            "seconds": 7.030215740203857,
+            "results": {
+              "games": 20,
+              "wins": 17,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "greedy": {
+            "wins": 18,
+            "games": 20,
+            "rate": 0.9,
+            "cyan_wins": 8,
+            "magenta_wins": 10,
+            "seconds": 5.105113983154297,
+            "results": {
+              "games": 20,
+              "wins": 18,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "promoted": false
+        },
+        {
+          "iteration": 3,
+          "selfplay_games": 400,
+          "replay_size": 9578,
+          "incumbent": {
+            "wins": 18,
+            "games": 40,
+            "rate": 0.45,
+            "cyan_wins": 11,
+            "magenta_wins": 7,
+            "seconds": 20.99561834335327,
+            "results": {
+              "games": 40,
+              "wins": 18,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          },
+          "level3": {
+            "wins": 18,
+            "games": 20,
+            "rate": 0.9,
+            "cyan_wins": 9,
+            "magenta_wins": 9,
+            "seconds": 7.393249273300171,
+            "results": {
+              "games": 20,
+              "wins": 18,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "greedy": {
+            "wins": 20,
+            "games": 20,
+            "rate": 1.0,
+            "cyan_wins": 10,
+            "magenta_wins": 10,
+            "seconds": 6.057738780975342,
+            "results": {
+              "games": 20,
+              "wins": 20,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "promoted": false
+        }
+      ]
+    },
+    "level-3\\level4\\verification_report.json": {
+      "sha256": "de8c3b44c67da9e1d9a74e002c7e787163a38ab1edaf91fb1c988ec379a5d156",
+      "summary": {
+        "bytes": 2861609,
+        "sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+        "parameters": 709506,
+        "replay_positions": 9578,
+        "cyan_positions": 4985,
+        "magenta_positions": 4593,
+        "action_round_trips": 959,
+        "checks": [
+          {
+            "batch": 1,
+            "milliseconds": 0.14831100008450449,
+            "policy_max_error": 9.5367431640625e-07,
+            "value_max_error": 1.862645149230957e-07
+          },
+          {
+            "batch": 8,
+            "milliseconds": 0.3613949997816235,
+            "policy_max_error": 9.5367431640625e-07,
+            "value_max_error": 2.086162567138672e-07
+          },
+          {
+            "batch": 16,
+            "milliseconds": 0.60775600024499,
+            "policy_max_error": 1.430511474609375e-06,
+            "value_max_error": 2.086162567138672e-07
+          }
+        ]
+      }
+    },
+    "level-3\\level4_resnet\\calibration_0.json": {
+      "sha256": "f03044dea9b83077ab79c81086cec75d522b778560e8b0d5ebea3cdaa168624a",
+      "summary": [
+        {
+          "scale": 2.0,
+          "wins": 11,
+          "games": 20,
+          "rate": 0.55,
+          "cyan_wins": 3,
+          "magenta_wins": 8,
+          "seconds": 24.540588855743408,
+          "results": {
+            "games": 20,
+            "wins": 11,
+            "unique_seeds": 10,
+            "cyan_games": 10,
+            "magenta_games": 10
+          }
+        },
+        {
+          "scale": 3.0,
+          "wins": 9,
+          "games": 20,
+          "rate": 0.45,
+          "cyan_wins": 3,
+          "magenta_wins": 6,
+          "seconds": 25.469979763031006,
+          "results": {
+            "games": 20,
+            "wins": 9,
+            "unique_seeds": 10,
+            "cyan_games": 10,
+            "magenta_games": 10
+          }
+        }
+      ]
+    },
+    "level-3\\level4_resnet\\calibration_1.json": {
+      "sha256": "3ae012b4e7757c7118bb5d06f177d47c3ed62e09e0a2bf42bf57540460fc0223",
+      "summary": [
+        {
+          "scale": 2.0,
+          "wins": 11,
+          "games": 20,
+          "rate": 0.55,
+          "cyan_wins": 5,
+          "magenta_wins": 6,
+          "seconds": 19.68857192993164,
+          "results": {
+            "games": 20,
+            "wins": 11,
+            "unique_seeds": 10,
+            "cyan_games": 10,
+            "magenta_games": 10
+          }
+        },
+        {
+          "scale": 3.0,
+          "wins": 14,
+          "games": 20,
+          "rate": 0.7,
+          "cyan_wins": 7,
+          "magenta_wins": 7,
+          "seconds": 19.957193613052368,
+          "results": {
+            "games": 20,
+            "wins": 14,
+            "unique_seeds": 10,
+            "cyan_games": 10,
+            "magenta_games": 10
+          }
+        }
+      ]
+    },
+    "level-3\\level4_resnet\\final_evaluation.json": {
+      "sha256": "12d127631244758354358fb10042b0dc930eb425b4d10304a2183a85718159d7",
+      "summary": {
+        "simulations": 100,
+        "seed_start": 2000000,
+        "model_sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+        "opponents": {
+          "compact_champion": {
+            "wins": 50,
+            "games": 100,
+            "rate": 0.5,
+            "cyan_wins": 25,
+            "magenta_wins": 25,
+            "seconds": 73.62045121192932,
+            "results": {
+              "games": 100,
+              "wins": 50,
+              "unique_seeds": 50,
+              "cyan_games": 50,
+              "magenta_games": 50
+            }
+          },
+          "level3": {
+            "wins": 39,
+            "games": 40,
+            "rate": 0.975,
+            "cyan_wins": 20,
+            "magenta_wins": 19,
+            "seconds": 18.50405240058899,
+            "results": {
+              "games": 40,
+              "wins": 39,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          },
+          "greedy": {
+            "wins": 39,
+            "games": 40,
+            "rate": 0.975,
+            "cyan_wins": 20,
+            "magenta_wins": 19,
+            "seconds": 12.352460145950317,
+            "results": {
+              "games": 40,
+              "wins": 39,
+              "unique_seeds": 20,
+              "cyan_games": 20,
+              "magenta_games": 20
+            }
+          }
+        }
+      }
+    },
+    "level-3\\level4_resnet\\qualification_report.json": {
+      "sha256": "8676730dfe36e513ecf2e15b717cd7790c9a8e8bc4d8ede77346d56aa2a6d1af",
+      "summary": {
+        "wins": 45,
+        "games": 100,
+        "rate": 0.45,
+        "cyan_wins": 22,
+        "magenta_wins": 23,
+        "seconds": 130.32781624794006,
+        "results": {
+          "games": 100,
+          "wins": 45,
+          "unique_seeds": 50,
+          "cyan_games": 50,
+          "magenta_games": 50
+        },
+        "checkpoint": "calibrated_1_3.onnx",
+        "opponent_sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+        "qualified": false
+      }
+    },
+    "level-3\\level4_resnet\\selection.json": {
+      "sha256": "5e9c168b0e68c9d1d8b484090afee6b54a838fb97691ab4b6afb57d22228f06b",
+      "summary": {
+        "selected_model": "model.onnx",
+        "architecture": "compact Level 4 spatial-residual champion",
+        "bytes": 2861609,
+        "sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+        "reason": "All requested residual challengers failed the 55/100 promotion gate; retain stronger incumbent.",
+        "residual_gate_wins": [
+          34,
+          35,
+          28
+        ],
+        "calibrated_gate_wins": 45,
+        "gate_games": 100,
+        "promotion_threshold": 55,
+        "residual_challenger": "level-3/level4_resnet/best_challenger.onnx",
+        "challenger_bytes": 4925524,
+        "selected_validation": "ACCEPTED",
+        "challenger_validation": "ACCEPTED",
+        "final_evaluation": {
+          "compact_champion": {
+            "wins": 50,
+            "games": 100,
+            "rate": 0.5,
+            "cyan_wins": 25,
+            "magenta_wins": 25,
+            "seconds": 73.62045121192932
+          },
+          "level3": {
+            "wins": 39,
+            "games": 40,
+            "rate": 0.975,
+            "cyan_wins": 20,
+            "magenta_wins": 19,
+            "seconds": 18.50405240058899
+          },
+          "greedy": {
+            "wins": 39,
+            "games": 40,
+            "rate": 0.975,
+            "cyan_wins": 20,
+            "magenta_wins": 19,
+            "seconds": 12.352460145950317
+          }
+        }
+      }
+    },
+    "level-3\\level4_resnet\\training_report.json": {
+      "sha256": "6599785e13d8487e360f600347c4443c829cb266c68690842861505647087098",
+      "summary": [
+        {
+          "iteration": 0,
+          "replay_positions": 11011,
+          "training_simulations": 50,
+          "evaluation_simulations": 100,
+          "incumbent": {
+            "wins": 34,
+            "games": 100,
+            "rate": 0.34,
+            "cyan_wins": 19,
+            "magenta_wins": 15,
+            "seconds": 103.52417087554932,
+            "results": {
+              "games": 100,
+              "wins": 34,
+              "unique_seeds": 50,
+              "cyan_games": 50,
+              "magenta_games": 50
+            }
+          },
+          "level3": {
+            "wins": 14,
+            "games": 20,
+            "rate": 0.7,
+            "cyan_wins": 6,
+            "magenta_wins": 8,
+            "seconds": 13.887762784957886,
+            "results": {
+              "games": 20,
+              "wins": 14,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "greedy": {
+            "wins": 19,
+            "games": 20,
+            "rate": 0.95,
+            "cyan_wins": 9,
+            "magenta_wins": 10,
+            "seconds": 14.354496717453003,
+            "results": {
+              "games": 20,
+              "wins": 19,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "promoted": false
+        },
+        {
+          "iteration": 1,
+          "replay_positions": 13151,
+          "training_simulations": 50,
+          "evaluation_simulations": 100,
+          "incumbent": {
+            "wins": 35,
+            "games": 100,
+            "rate": 0.35,
+            "cyan_wins": 15,
+            "magenta_wins": 20,
+            "seconds": 104.58925533294678,
+            "results": {
+              "games": 100,
+              "wins": 35,
+              "unique_seeds": 50,
+              "cyan_games": 50,
+              "magenta_games": 50
+            }
+          },
+          "level3": {
+            "wins": 18,
+            "games": 20,
+            "rate": 0.9,
+            "cyan_wins": 10,
+            "magenta_wins": 8,
+            "seconds": 16.22506046295166,
+            "results": {
+              "games": 20,
+              "wins": 18,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "greedy": {
+            "wins": 17,
+            "games": 20,
+            "rate": 0.85,
+            "cyan_wins": 7,
+            "magenta_wins": 10,
+            "seconds": 16.89900279045105,
+            "results": {
+              "games": 20,
+              "wins": 17,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "promoted": false
+        },
+        {
+          "iteration": 2,
+          "replay_positions": 15345,
+          "training_simulations": 50,
+          "evaluation_simulations": 100,
+          "incumbent": {
+            "wins": 28,
+            "games": 100,
+            "rate": 0.28,
+            "cyan_wins": 16,
+            "magenta_wins": 12,
+            "seconds": 117.0067298412323,
+            "results": {
+              "games": 100,
+              "wins": 28,
+              "unique_seeds": 50,
+              "cyan_games": 50,
+              "magenta_games": 50
+            }
+          },
+          "level3": {
+            "wins": 17,
+            "games": 20,
+            "rate": 0.85,
+            "cyan_wins": 8,
+            "magenta_wins": 9,
+            "seconds": 12.681434631347656,
+            "results": {
+              "games": 20,
+              "wins": 17,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "greedy": {
+            "wins": 18,
+            "games": 20,
+            "rate": 0.9,
+            "cyan_wins": 9,
+            "magenta_wins": 9,
+            "seconds": 15.104324340820312,
+            "results": {
+              "games": 20,
+              "wins": 18,
+              "unique_seeds": 10,
+              "cyan_games": 10,
+              "magenta_games": 10
+            }
+          },
+          "promoted": false
+        }
+      ]
+    },
+    "level-3\\level4_resnet\\verification_report.json": {
+      "sha256": "4736664b4eac9716577141f2acee4ed9f9d917a80f9cb7074f565a4671b85fea",
+      "summary": {
+        "bytes": 4925524,
+        "parameters": 1229809,
+        "sha256": "8e8d3861afacc0bb799e14dc810396830102673d53f725f077df4979e7d40679",
+        "replay_positions": 15345,
+        "cyan_positions": 7975,
+        "magenta_positions": 7370,
+        "checks": [
+          {
+            "batch": 1,
+            "milliseconds": 0.4378549999091774,
+            "policy_error": 5.7220458984375e-06,
+            "value_error": 1.4901161193847656e-08
+          },
+          {
+            "batch": 8,
+            "milliseconds": 2.6378229999681935,
+            "policy_error": 5.7220458984375e-06,
+            "value_error": 3.2782554626464844e-07
+          },
+          {
+            "batch": 16,
+            "milliseconds": 5.317041999951471,
+            "policy_error": 5.7220458984375e-06,
+            "value_error": 5.662441253662109e-07
+          }
+        ]
+      }
+    }
+  },
+  "opponents": [
+    {
+      "name": "self",
+      "path": "artifacts\\champion_v0.onnx",
+      "sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+      "aliases": [
+        "artifacts/champion_v0.onnx",
+        "level-3\\level4\\best.onnx",
+        "level-3\\level4\\candidate_1.onnx",
+        "level-3\\level4_resnet\\compact_champion.onnx",
+        "level-3\\level4_resnet\\incumbent.onnx"
+      ]
+    },
+    {
+      "name": "level3_baseline",
+      "path": "level-3\\level3_baseline.onnx",
+      "sha256": "b0d1079e0226b84d8b94b11d703b0746d85ddfc0e7b3e199e29c906efc47ea2a",
+      "aliases": [
+        "level-3\\level3_baseline.onnx"
+      ]
+    },
+    {
+      "name": "level4__candidate_0",
+      "path": "level-3\\level4\\candidate_0.onnx",
+      "sha256": "6430c7d23a580631b390d158a3289457b5a34c72171c317c5b9a91aa51c597a8",
+      "aliases": [
+        "level-3\\level4\\candidate_0.onnx",
+        "level-3\\level4\\champion_before_1.onnx"
+      ]
+    },
+    {
+      "name": "level4__candidate_2",
+      "path": "level-3\\level4\\candidate_2.onnx",
+      "sha256": "c864b25e29c72496e9fe4adfbfe9aee4edc30f8b1e650503cd2bedf00125af37",
+      "aliases": [
+        "level-3\\level4\\candidate_2.onnx"
+      ]
+    },
+    {
+      "name": "level4__candidate_3",
+      "path": "level-3\\level4\\candidate_3.onnx",
+      "sha256": "c85a77016fcb9836d6868f14ad015d121829bd49ea5a8047795a62527856125f",
+      "aliases": [
+        "level-3\\level4\\candidate_3.onnx"
+      ]
+    },
+    {
+      "name": "level4_resnet__best_challenger",
+      "path": "level-3\\level4_resnet\\best_challenger.onnx",
+      "sha256": "8e8d3861afacc0bb799e14dc810396830102673d53f725f077df4979e7d40679",
+      "aliases": [
+        "level-3\\level4_resnet\\best_challenger.onnx",
+        "level-3\\level4_resnet\\calibrated_1_3.onnx"
+      ]
+    },
+    {
+      "name": "level4_resnet__calibrated_0_2",
+      "path": "level-3\\level4_resnet\\calibrated_0_2.onnx",
+      "sha256": "e2052c2eb536820658e3b36c9579b34c2623edd95b42ccacfaa51812984ccf08",
+      "aliases": [
+        "level-3\\level4_resnet\\calibrated_0_2.onnx"
+      ]
+    },
+    {
+      "name": "level4_resnet__calibrated_0_3",
+      "path": "level-3\\level4_resnet\\calibrated_0_3.onnx",
+      "sha256": "e5ceb2db69a6e054fdf7080e3aa2a63a4ce50b01f4943b3bb64b1f4610804028",
+      "aliases": [
+        "level-3\\level4_resnet\\calibrated_0_3.onnx"
+      ]
+    },
+    {
+      "name": "level4_resnet__calibrated_1_2",
+      "path": "level-3\\level4_resnet\\calibrated_1_2.onnx",
+      "sha256": "f3f6d3e85658dd9733a9b9b30206716e50076bf0442ba8b40da8cfee346e9113",
+      "aliases": [
+        "level-3\\level4_resnet\\calibrated_1_2.onnx"
+      ]
+    },
+    {
+      "name": "level4_resnet__candidate_0",
+      "path": "level-3\\level4_resnet\\candidate_0.onnx",
+      "sha256": "84d761eb245a75092cbc0e46fae4be76e53922578aec389a98259b61e0a67e1b",
+      "aliases": [
+        "level-3\\level4_resnet\\candidate_0.onnx"
+      ]
+    },
+    {
+      "name": "level4_resnet__candidate_1",
+      "path": "level-3\\level4_resnet\\candidate_1.onnx",
+      "sha256": "b3902c69c4bf094551dab3236654e079ec26a853e2c92ddcc09981bb4e77e6e1",
+      "aliases": [
+        "level-3\\level4_resnet\\candidate_1.onnx"
+      ]
+    },
+    {
+      "name": "level4_resnet__candidate_2",
+      "path": "level-3\\level4_resnet\\candidate_2.onnx",
+      "sha256": "1b29e58f714f565e16f619047b020c56eef74246e2debbfda5af1ec68b2677f1",
+      "aliases": [
+        "level-3\\level4_resnet\\candidate_2.onnx"
+      ]
+    },
+    {
+      "name": "greedy",
+      "path": "greedy",
+      "sha256": null,
+      "aliases": []
+    }
+  ],
+  "excluded": [
+    {
+      "path": "level-3\\level4_resnet\\initial.onnx",
+      "reason": "untrained random initialization, not a trained historical checkpoint"
+    }
+  ],
+  "functional_aliases": [
+    {
+      "alias_paths": [
+        "level-3\\level4\\champion_before_0.onnx"
+      ],
+      "canonical_sha256": "b0d1079e0226b84d8b94b11d703b0746d85ddfc0e7b3e199e29c906efc47ea2a",
+      "reason": "Identical inherited base parameters; all added residual output heads exactly zero; exact policy/value agreement on legal rollout corpus.",
+      "corpus_states": 32
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "calibrated_adversary": {
+    "wins": 22,
+    "games": 40,
+    "rate": 0.55,
+    "sides": {
+      "CYAN": {
+        "wins": 9,
+        "games": 20
+      },
+      "MAGENTA": {
+        "wins": 13,
+        "games": 20
+      }
+    },
+    "results": [
+      {
+        "seed": 9000000,
+        "side": "CYAN",
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 9000000,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 18
+      },
+      {
+        "seed": 9000001,
+        "side": "CYAN",
+        "win": false,
+        "actions": 32
+      },
+      {
+        "seed": 9000001,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 9000002,
+        "side": "CYAN",
+        "win": true,
+        "actions": 17
+      },
+      {
+        "seed": 9000002,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 9000003,
+        "side": "CYAN",
+        "win": false,
+        "actions": 40
+      },
+      {
+        "seed": 9000003,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 9000004,
+        "side": "CYAN",
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 9000004,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 9000005,
+        "side": "CYAN",
+        "win": true,
+        "actions": 29
+      },
+      {
+        "seed": 9000005,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 9000006,
+        "side": "CYAN",
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 9000006,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 30
+      },
+      {
+        "seed": 9000007,
+        "side": "CYAN",
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 9000007,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 18
+      },
+      {
+        "seed": 9000008,
+        "side": "CYAN",
+        "win": false,
+        "actions": 34
+      },
+      {
+        "seed": 9000008,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 36
+      },
+      {
+        "seed": 9000009,
+        "side": "CYAN",
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 9000009,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 13
+      },
+      {
+        "seed": 9000010,
+        "side": "CYAN",
+        "win": true,
+        "actions": 29
+      },
+      {
+        "seed": 9000010,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 20
+      },
+      {
+        "seed": 9000011,
+        "side": "CYAN",
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 9000011,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 32
+      },
+      {
+        "seed": 9000012,
+        "side": "CYAN",
+        "win": false,
+        "actions": 24
+      },
+      {
+        "seed": 9000012,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 9000013,
+        "side": "CYAN",
+        "win": false,
+        "actions": 32
+      },
+      {
+        "seed": 9000013,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 12
+      },
+      {
+        "seed": 9000014,
+        "side": "CYAN",
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 9000014,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 9000015,
+        "side": "CYAN",
+        "win": false,
+        "actions": 59
+      },
+      {
+        "seed": 9000015,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 9000016,
+        "side": "CYAN",
+        "win": false,
+        "actions": 24
+      },
+      {
+        "seed": 9000016,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 9000017,
+        "side": "CYAN",
+        "win": true,
+        "actions": 36
+      },
+      {
+        "seed": 9000017,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 58
+      },
+      {
+        "seed": 9000018,
+        "side": "CYAN",
+        "win": true,
+        "actions": 29
+      },
+      {
+        "seed": 9000018,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 16
+      },
+      {
+        "seed": 9000019,
+        "side": "CYAN",
+        "win": false,
+        "actions": 24
+      },
+      {
+        "seed": 9000019,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 29
+      }
+    ]
+  },
+  "second_adversary": {
+    "wins": 15,
+    "games": 40,
+    "rate": 0.375,
+    "sides": {
+      "CYAN": {
+        "wins": 6,
+        "games": 20
+      },
+      "MAGENTA": {
+        "wins": 9,
+        "games": 20
+      }
+    },
+    "results": [
+      {
+        "seed": 9000000,
+        "side": "CYAN",
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 9000000,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 31
+      },
+      {
+        "seed": 9000001,
+        "side": "CYAN",
+        "win": false,
+        "actions": 27
+      },
+      {
+        "seed": 9000001,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 30
+      },
+      {
+        "seed": 9000002,
+        "side": "CYAN",
+        "win": false,
+        "actions": 30
+      },
+      {
+        "seed": 9000002,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 9000003,
+        "side": "CYAN",
+        "win": false,
+        "actions": 16
+      },
+      {
+        "seed": 9000003,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 34
+      },
+      {
+        "seed": 9000004,
+        "side": "CYAN",
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 9000004,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 9000005,
+        "side": "CYAN",
+        "win": true,
+        "actions": 25
+      },
+      {
+        "seed": 9000005,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 30
+      },
+      {
+        "seed": 9000006,
+        "side": "CYAN",
+        "win": false,
+        "actions": 20
+      },
+      {
+        "seed": 9000006,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 30
+      },
+      {
+        "seed": 9000007,
+        "side": "CYAN",
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 9000007,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 28
+      },
+      {
+        "seed": 9000008,
+        "side": "CYAN",
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 9000008,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 44
+      },
+      {
+        "seed": 9000009,
+        "side": "CYAN",
+        "win": false,
+        "actions": 23
+      },
+      {
+        "seed": 9000009,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 13
+      },
+      {
+        "seed": 9000010,
+        "side": "CYAN",
+        "win": true,
+        "actions": 29
+      },
+      {
+        "seed": 9000010,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 16
+      },
+      {
+        "seed": 9000011,
+        "side": "CYAN",
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 9000011,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 21
+      },
+      {
+        "seed": 9000012,
+        "side": "CYAN",
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 9000012,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 10
+      },
+      {
+        "seed": 9000013,
+        "side": "CYAN",
+        "win": false,
+        "actions": 27
+      },
+      {
+        "seed": 9000013,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 10
+      },
+      {
+        "seed": 9000014,
+        "side": "CYAN",
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 9000014,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 25
+      },
+      {
+        "seed": 9000015,
+        "side": "CYAN",
+        "win": false,
+        "actions": 27
+      },
+      {
+        "seed": 9000015,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 30
+      },
+      {
+        "seed": 9000016,
+        "side": "CYAN",
+        "win": false,
+        "actions": 24
+      },
+      {
+        "seed": 9000016,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 13
+      },
+      {
+        "seed": 9000017,
+        "side": "CYAN",
+        "win": true,
+        "actions": 38
+      },
+      {
+        "seed": 9000017,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 9000018,
+        "side": "CYAN",
+        "win": false,
+        "actions": 31
+      },
+      {
+        "seed": 9000018,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 30
+      },
+      {
+        "seed": 9000019,
+        "side": "CYAN",
+        "win": false,
+        "actions": 24
+      },
+      {
+        "seed": 9000019,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 31
+      }
+    ]
+  },
+  "level3": {
+    "wins": 14,
+    "games": 20,
+    "rate": 0.7,
+    "sides": {
+      "CYAN": {
+        "wins": 6,
+        "games": 10
+      },
+      "MAGENTA": {
+        "wins": 8,
+        "games": 10
+      }
+    },
+    "results": [
+      {
+        "seed": 9000000,
+        "side": "CYAN",
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 9000000,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 21
+      },
+      {
+        "seed": 9000001,
+        "side": "CYAN",
+        "win": false,
+        "actions": 20
+      },
+      {
+        "seed": 9000001,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 9000002,
+        "side": "CYAN",
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 9000002,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 28
+      },
+      {
+        "seed": 9000003,
+        "side": "CYAN",
+        "win": false,
+        "actions": 27
+      },
+      {
+        "seed": 9000003,
+        "side": "MAGENTA",
+        "win": false,
+        "actions": 37
+      },
+      {
+        "seed": 9000004,
+        "side": "CYAN",
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 9000004,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 9000005,
+        "side": "CYAN",
+        "win": true,
+        "actions": 17
+      },
+      {
+        "seed": 9000005,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 20
+      },
+      {
+        "seed": 9000006,
+        "side": "CYAN",
+        "win": false,
+        "actions": 20
+      },
+      {
+        "seed": 9000006,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 34
+      },
+      {
+        "seed": 9000007,
+        "side": "CYAN",
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 9000007,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 20
+      },
+      {
+        "seed": 9000008,
+        "side": "CYAN",
+        "win": false,
+        "actions": 23
+      },
+      {
+        "seed": 9000008,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 20
+      },
+      {
+        "seed": 9000009,
+        "side": "CYAN",
+        "win": true,
+        "actions": 34
+      },
+      {
+        "seed": 9000009,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 20
+      }
+    ]
+  },
+  "greedy": {
+    "wins": 19,
+    "games": 20,
+    "rate": 0.95,
+    "sides": {
+      "CYAN": {
+        "wins": 9,
+        "games": 10
+      },
+      "MAGENTA": {
+        "wins": 10,
+        "games": 10
+      }
+    },
+    "results": [
+      {
+        "seed": 9000000,
+        "side": "CYAN",
+        "win": false,
+        "actions": 32
+      },
+      {
+        "seed": 9000000,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 9000001,
+        "side": "CYAN",
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 9000001,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 16
+      },
+      {
+        "seed": 9000002,
+        "side": "CYAN",
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 9000002,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 9000003,
+        "side": "CYAN",
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 9000003,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 16
+      },
+      {
+        "seed": 9000004,
+        "side": "CYAN",
+        "win": true,
+        "actions": 25
+      },
+      {
+        "seed": 9000004,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 9000005,
+        "side": "CYAN",
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 9000005,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 28
+      },
+      {
+        "seed": 9000006,
+        "side": "CYAN",
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 9000006,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 12
+      },
+      {
+        "seed": 9000007,
+        "side": "CYAN",
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 9000007,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 23
+      },
+      {
+        "seed": 9000008,
+        "side": "CYAN",
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 9000008,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 28
+      },
+      {
+        "seed": 9000009,
+        "side": "CYAN",
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 9000009,
+        "side": "MAGENTA",
+        "win": true,
+        "actions": 27
+      }
+    ]
+  }
+}
