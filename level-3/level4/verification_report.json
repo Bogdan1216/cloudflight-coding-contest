@@ -1,0 +1,29 @@
+{
+  "bytes": 2861609,
+  "sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+  "parameters": 709506,
+  "replay_positions": 9578,
+  "cyan_positions": 4985,
+  "magenta_positions": 4593,
+  "action_round_trips": 959,
+  "checks": [
+    {
+      "batch": 1,
+      "milliseconds": 0.14831100008450449,
+      "policy_max_error": 9.5367431640625e-07,
+      "value_max_error": 1.862645149230957e-07
+    },
+    {
+      "batch": 8,
+      "milliseconds": 0.3613949997816235,
+      "policy_max_error": 9.5367431640625e-07,
+      "value_max_error": 2.086162567138672e-07
+    },
+    {
+      "batch": 16,
+      "milliseconds": 0.60775600024499,
+      "policy_max_error": 1.430511474609375e-06,
+      "value_max_error": 2.086162567138672e-07
+    }
+  ]
+}

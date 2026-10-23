@@ -1,0 +1,850 @@
+[
+  {
+    "games": 40,
+    "wins": 32,
+    "win_rate": 0.8,
+    "seconds": 3.4680986404418945,
+    "simulations": 60,
+    "seed_start": 100000,
+    "results": [
+      {
+        "seed": 100000,
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 100001,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100002,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100003,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100004,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100005,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100006,
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 100007,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100008,
+        "win": true,
+        "actions": 36
+      },
+      {
+        "seed": 100009,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100010,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100011,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100012,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100013,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100014,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100015,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100016,
+        "win": false,
+        "actions": 16
+      },
+      {
+        "seed": 100017,
+        "win": true,
+        "actions": 34
+      },
+      {
+        "seed": 100018,
+        "win": true,
+        "actions": 38
+      },
+      {
+        "seed": 100019,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100020,
+        "win": false,
+        "actions": 8
+      },
+      {
+        "seed": 100021,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100022,
+        "win": false,
+        "actions": 16
+      },
+      {
+        "seed": 100023,
+        "win": true,
+        "actions": 13
+      },
+      {
+        "seed": 100024,
+        "win": false,
+        "actions": 12
+      },
+      {
+        "seed": 100025,
+        "win": false,
+        "actions": 20
+      },
+      {
+        "seed": 100026,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100027,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100028,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100029,
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 100030,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100031,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100032,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100033,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100034,
+        "win": false,
+        "actions": 8
+      },
+      {
+        "seed": 100035,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100036,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100037,
+        "win": false,
+        "actions": 8
+      },
+      {
+        "seed": 100038,
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 100039,
+        "win": true,
+        "actions": 10
+      }
+    ],
+    "iteration": -1,
+    "training_games": 400
+  },
+  {
+    "games": 40,
+    "wins": 36,
+    "win_rate": 0.9,
+    "seconds": 3.3245725631713867,
+    "simulations": 60,
+    "seed_start": 100000,
+    "results": [
+      {
+        "seed": 100000,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100001,
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 100002,
+        "win": true,
+        "actions": 13
+      },
+      {
+        "seed": 100003,
+        "win": false,
+        "actions": 24
+      },
+      {
+        "seed": 100004,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100005,
+        "win": true,
+        "actions": 13
+      },
+      {
+        "seed": 100006,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100007,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100008,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100009,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100010,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100011,
+        "win": false,
+        "actions": 20
+      },
+      {
+        "seed": 100012,
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 100013,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100014,
+        "win": true,
+        "actions": 29
+      },
+      {
+        "seed": 100015,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100016,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100017,
+        "win": true,
+        "actions": 34
+      },
+      {
+        "seed": 100018,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100019,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100020,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100021,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100022,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100023,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100024,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100025,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100026,
+        "win": true,
+        "actions": 13
+      },
+      {
+        "seed": 100027,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100028,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100029,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100030,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100031,
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 100032,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100033,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100034,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100035,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100036,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100037,
+        "win": false,
+        "actions": 12
+      },
+      {
+        "seed": 100038,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100039,
+        "win": true,
+        "actions": 18
+      }
+    ],
+    "iteration": 0,
+    "training_games": 500
+  },
+  {
+    "games": 40,
+    "wins": 33,
+    "win_rate": 0.825,
+    "seconds": 3.576026439666748,
+    "simulations": 60,
+    "seed_start": 100000,
+    "results": [
+      {
+        "seed": 100000,
+        "win": true,
+        "actions": 20
+      },
+      {
+        "seed": 100001,
+        "win": true,
+        "actions": 20
+      },
+      {
+        "seed": 100002,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100003,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100004,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100005,
+        "win": true,
+        "actions": 13
+      },
+      {
+        "seed": 100006,
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 100007,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100008,
+        "win": false,
+        "actions": 24
+      },
+      {
+        "seed": 100009,
+        "win": true,
+        "actions": 44
+      },
+      {
+        "seed": 100010,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100011,
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 100012,
+        "win": true,
+        "actions": 33
+      },
+      {
+        "seed": 100013,
+        "win": true,
+        "actions": 36
+      },
+      {
+        "seed": 100014,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100015,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100016,
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 100017,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100018,
+        "win": true,
+        "actions": 38
+      },
+      {
+        "seed": 100019,
+        "win": true,
+        "actions": 25
+      },
+      {
+        "seed": 100020,
+        "win": false,
+        "actions": 8
+      },
+      {
+        "seed": 100021,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100022,
+        "win": true,
+        "actions": 32
+      },
+      {
+        "seed": 100023,
+        "win": false,
+        "actions": 8
+      },
+      {
+        "seed": 100024,
+        "win": true,
+        "actions": 21
+      },
+      {
+        "seed": 100025,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100026,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100027,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100028,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100029,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100030,
+        "win": false,
+        "actions": 16
+      },
+      {
+        "seed": 100031,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100032,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100033,
+        "win": false,
+        "actions": 16
+      },
+      {
+        "seed": 100034,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100035,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100036,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100037,
+        "win": false,
+        "actions": 12
+      },
+      {
+        "seed": 100038,
+        "win": false,
+        "actions": 12
+      },
+      {
+        "seed": 100039,
+        "win": true,
+        "actions": 21
+      }
+    ],
+    "iteration": 1,
+    "training_games": 600
+  },
+  {
+    "games": 40,
+    "wins": 35,
+    "win_rate": 0.875,
+    "seconds": 3.6470861434936523,
+    "simulations": 60,
+    "seed_start": 100000,
+    "results": [
+      {
+        "seed": 100000,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100001,
+        "win": true,
+        "actions": 26
+      },
+      {
+        "seed": 100002,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100003,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100004,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100005,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100006,
+        "win": false,
+        "actions": 28
+      },
+      {
+        "seed": 100007,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100008,
+        "win": true,
+        "actions": 25
+      },
+      {
+        "seed": 100009,
+        "win": true,
+        "actions": 28
+      },
+      {
+        "seed": 100010,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100011,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100012,
+        "win": true,
+        "actions": 25
+      },
+      {
+        "seed": 100013,
+        "win": true,
+        "actions": 21
+      },
+      {
+        "seed": 100014,
+        "win": true,
+        "actions": 28
+      },
+      {
+        "seed": 100015,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100016,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100017,
+        "win": false,
+        "actions": 20
+      },
+      {
+        "seed": 100018,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100019,
+        "win": true,
+        "actions": 16
+      },
+      {
+        "seed": 100020,
+        "win": true,
+        "actions": 14
+      },
+      {
+        "seed": 100021,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100022,
+        "win": true,
+        "actions": 22
+      },
+      {
+        "seed": 100023,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100024,
+        "win": true,
+        "actions": 24
+      },
+      {
+        "seed": 100025,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100026,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100027,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100028,
+        "win": true,
+        "actions": 18
+      },
+      {
+        "seed": 100029,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100030,
+        "win": true,
+        "actions": 6
+      },
+      {
+        "seed": 100031,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100032,
+        "win": false,
+        "actions": 15
+      },
+      {
+        "seed": 100033,
+        "win": true,
+        "actions": 9
+      },
+      {
+        "seed": 100034,
+        "win": false,
+        "actions": 8
+      },
+      {
+        "seed": 100035,
+        "win": false,
+        "actions": 12
+      },
+      {
+        "seed": 100036,
+        "win": true,
+        "actions": 30
+      },
+      {
+        "seed": 100037,
+        "win": true,
+        "actions": 20
+      },
+      {
+        "seed": 100038,
+        "win": true,
+        "actions": 10
+      },
+      {
+        "seed": 100039,
+        "win": true,
+        "actions": 18
+      }
+    ],
+    "iteration": 2,
+    "training_games": 700
+  }
+]

@@ -1,0 +1,20 @@
+# Local Python environment and downloaded packages
+.venv/
+wheel_download/
+__pycache__/
+*.pyc
+
+# Generated training data, checkpoints and console output
+*.npz
+*.pt
+*.log
+
+# Keep one submission, the evaluation baseline and the supplied random model.
+*.onnx
+!/model.onnx
+!/level-3/level3_baseline.onnx
+!/level-3/play/random.onnx
+
+# Original contest archives and statement (kept locally)
+/level-3/*.zip
+/level-3/*.pdf

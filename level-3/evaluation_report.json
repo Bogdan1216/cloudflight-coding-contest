@@ -1,0 +1,516 @@
+{
+  "model": "level-3\\model.onnx",
+  "bytes": 1513437,
+  "games": 100,
+  "wins": 87,
+  "win_rate": 0.87,
+  "seed_start": 200000,
+  "simulations": 60,
+  "seconds": 8.506102085113525,
+  "validator_seed_0": {
+    "win": true,
+    "actions": 32
+  },
+  "results": [
+    {
+      "seed": 200000,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200001,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200002,
+      "win": true,
+      "actions": 17
+    },
+    {
+      "seed": 200003,
+      "win": true,
+      "actions": 25
+    },
+    {
+      "seed": 200004,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200005,
+      "win": true,
+      "actions": 33
+    },
+    {
+      "seed": 200006,
+      "win": true,
+      "actions": 21
+    },
+    {
+      "seed": 200007,
+      "win": false,
+      "actions": 16
+    },
+    {
+      "seed": 200008,
+      "win": true,
+      "actions": 25
+    },
+    {
+      "seed": 200009,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200010,
+      "win": false,
+      "actions": 12
+    },
+    {
+      "seed": 200011,
+      "win": true,
+      "actions": 26
+    },
+    {
+      "seed": 200012,
+      "win": true,
+      "actions": 16
+    },
+    {
+      "seed": 200013,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200014,
+      "win": false,
+      "actions": 28
+    },
+    {
+      "seed": 200015,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200016,
+      "win": true,
+      "actions": 21
+    },
+    {
+      "seed": 200017,
+      "win": true,
+      "actions": 9
+    },
+    {
+      "seed": 200018,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200019,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200020,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200021,
+      "win": false,
+      "actions": 20
+    },
+    {
+      "seed": 200022,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200023,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200024,
+      "win": true,
+      "actions": 34
+    },
+    {
+      "seed": 200025,
+      "win": false,
+      "actions": 20
+    },
+    {
+      "seed": 200026,
+      "win": true,
+      "actions": 26
+    },
+    {
+      "seed": 200027,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200028,
+      "win": true,
+      "actions": 26
+    },
+    {
+      "seed": 200029,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200030,
+      "win": true,
+      "actions": 21
+    },
+    {
+      "seed": 200031,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200032,
+      "win": true,
+      "actions": 22
+    },
+    {
+      "seed": 200033,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200034,
+      "win": true,
+      "actions": 34
+    },
+    {
+      "seed": 200035,
+      "win": true,
+      "actions": 9
+    },
+    {
+      "seed": 200036,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200037,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200038,
+      "win": true,
+      "actions": 13
+    },
+    {
+      "seed": 200039,
+      "win": false,
+      "actions": 24
+    },
+    {
+      "seed": 200040,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200041,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200042,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200043,
+      "win": false,
+      "actions": 24
+    },
+    {
+      "seed": 200044,
+      "win": true,
+      "actions": 34
+    },
+    {
+      "seed": 200045,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200046,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200047,
+      "win": true,
+      "actions": 9
+    },
+    {
+      "seed": 200048,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200049,
+      "win": true,
+      "actions": 22
+    },
+    {
+      "seed": 200050,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200051,
+      "win": true,
+      "actions": 13
+    },
+    {
+      "seed": 200052,
+      "win": false,
+      "actions": 20
+    },
+    {
+      "seed": 200053,
+      "win": true,
+      "actions": 26
+    },
+    {
+      "seed": 200054,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200055,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200056,
+      "win": true,
+      "actions": 21
+    },
+    {
+      "seed": 200057,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200058,
+      "win": true,
+      "actions": 36
+    },
+    {
+      "seed": 200059,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200060,
+      "win": false,
+      "actions": 12
+    },
+    {
+      "seed": 200061,
+      "win": true,
+      "actions": 20
+    },
+    {
+      "seed": 200062,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200063,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200064,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200065,
+      "win": true,
+      "actions": 24
+    },
+    {
+      "seed": 200066,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200067,
+      "win": true,
+      "actions": 26
+    },
+    {
+      "seed": 200068,
+      "win": true,
+      "actions": 26
+    },
+    {
+      "seed": 200069,
+      "win": true,
+      "actions": 32
+    },
+    {
+      "seed": 200070,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200071,
+      "win": true,
+      "actions": 46
+    },
+    {
+      "seed": 200072,
+      "win": true,
+      "actions": 28
+    },
+    {
+      "seed": 200073,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200074,
+      "win": true,
+      "actions": 9
+    },
+    {
+      "seed": 200075,
+      "win": true,
+      "actions": 34
+    },
+    {
+      "seed": 200076,
+      "win": true,
+      "actions": 26
+    },
+    {
+      "seed": 200077,
+      "win": true,
+      "actions": 33
+    },
+    {
+      "seed": 200078,
+      "win": false,
+      "actions": 24
+    },
+    {
+      "seed": 200079,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200080,
+      "win": true,
+      "actions": 5
+    },
+    {
+      "seed": 200081,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200082,
+      "win": false,
+      "actions": 8
+    },
+    {
+      "seed": 200083,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200084,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200085,
+      "win": false,
+      "actions": 24
+    },
+    {
+      "seed": 200086,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200087,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200088,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200089,
+      "win": true,
+      "actions": 34
+    },
+    {
+      "seed": 200090,
+      "win": true,
+      "actions": 24
+    },
+    {
+      "seed": 200091,
+      "win": true,
+      "actions": 18
+    },
+    {
+      "seed": 200092,
+      "win": true,
+      "actions": 17
+    },
+    {
+      "seed": 200093,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200094,
+      "win": true,
+      "actions": 17
+    },
+    {
+      "seed": 200095,
+      "win": true,
+      "actions": 10
+    },
+    {
+      "seed": 200096,
+      "win": false,
+      "actions": 26
+    },
+    {
+      "seed": 200097,
+      "win": true,
+      "actions": 9
+    },
+    {
+      "seed": 200098,
+      "win": true,
+      "actions": 14
+    },
+    {
+      "seed": 200099,
+      "win": true,
+      "actions": 9
+    }
+  ]
+}

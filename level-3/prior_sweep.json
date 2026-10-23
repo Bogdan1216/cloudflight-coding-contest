@@ -1,0 +1,98 @@
+[
+  {
+    "parameters": {
+      "material": 0.55,
+      "center": 0.45,
+      "capture": 1.5,
+      "piece_center": 0.6,
+      "kernel_center": 1.2
+    },
+    "wins": 45,
+    "games": 60,
+    "seed_start": 50000
+  },
+  {
+    "parameters": {
+      "material": 0.25,
+      "center": 0.8,
+      "capture": 1.5,
+      "piece_center": 0.6,
+      "kernel_center": 1.2
+    },
+    "wins": 39,
+    "games": 60,
+    "seed_start": 50000
+  },
+  {
+    "parameters": {
+      "material": 1.0,
+      "center": 0.25,
+      "capture": 1.5,
+      "piece_center": 0.6,
+      "kernel_center": 1.2
+    },
+    "wins": 53,
+    "games": 60,
+    "seed_start": 50000
+  },
+  {
+    "parameters": {
+      "material": 0.55,
+      "center": 0.45,
+      "capture": 0.5,
+      "piece_center": 0.6,
+      "kernel_center": 1.2
+    },
+    "wins": 35,
+    "games": 60,
+    "seed_start": 50000
+  },
+  {
+    "parameters": {
+      "material": 0.55,
+      "center": 0.45,
+      "capture": 2.5,
+      "piece_center": 0.6,
+      "kernel_center": 1.2
+    },
+    "wins": 45,
+    "games": 60,
+    "seed_start": 50000
+  },
+  {
+    "parameters": {
+      "material": 0.55,
+      "center": 0.45,
+      "capture": 1.5,
+      "piece_center": 0.6,
+      "kernel_center": 2.5
+    },
+    "wins": 47,
+    "games": 60,
+    "seed_start": 50000
+  },
+  {
+    "parameters": {
+      "material": 0.55,
+      "center": 0.45,
+      "capture": 1.5,
+      "piece_center": 0.15,
+      "kernel_center": 1.2
+    },
+    "wins": 43,
+    "games": 60,
+    "seed_start": 50000
+  },
+  {
+    "parameters": {
+      "material": 0.55,
+      "center": 0.45,
+      "capture": 1.5,
+      "piece_center": 1.2,
+      "kernel_center": 1.2
+    },
+    "wins": 44,
+    "games": 60,
+    "seed_start": 50000
+  }
+]
