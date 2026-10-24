@@ -1,6 +1,7 @@
 # Local Python environment and downloaded packages
 .venv/
 wheel_download/
+/tmp/
 __pycache__/
 *.pyc
 

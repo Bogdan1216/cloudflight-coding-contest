@@ -1,0 +1,51 @@
+{
+  "model_sha256": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+  "search": [
+    {
+      "seed": 310001,
+      "actions": [
+        2601,
+        2147,
+        3177,
+        3754,
+        2261,
+        1351
+      ],
+      "observation_sha256": "66c381172107c04d24aca6a81ac7d668b06b0c806ceb425b0c57b7b077d08808"
+    },
+    {
+      "seed": 310002,
+      "actions": [
+        3178,
+        3298,
+        3298,
+        3762,
+        3633,
+        2601,
+        3171,
+        3248,
+        2716,
+        1821,
+        3633,
+        3178
+      ],
+      "observation_sha256": "56967ae1574d3c1151030a806b78ff2bd114b59988fae864118e5d9d5da0ce7c"
+    }
+  ],
+  "matches": [
+    {
+      "seed": 310003,
+      "side": "CYAN",
+      "win": true,
+      "actions": 26,
+      "opening": "91f6e5775ee405686698e150da32afa7db44ad468cafc3e259d220e1f67656e0"
+    },
+    {
+      "seed": 310003,
+      "side": "MAGENTA",
+      "win": true,
+      "actions": 19,
+      "opening": "656427b7f2bac1bcd182dc39183c66f38763ffab901c444dfebb22c960af18b0"
+    }
+  ]
+}

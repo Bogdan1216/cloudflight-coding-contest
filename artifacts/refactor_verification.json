@@ -1,0 +1,78 @@
+{
+  "scope": {
+    "project_owned_scripts": 38,
+    "official_engine_changed": false,
+    "model_changed": false,
+    "push_performed": false
+  },
+  "checks": {
+    "ruff_lint": "PASS",
+    "ruff_format": "PASS",
+    "pytest": {
+      "passed": 13
+    },
+    "entry_point_imports": 38,
+    "official_search_simulations": 100,
+    "frozen_search_seeds": [
+      310001,
+      310002
+    ],
+    "frozen_complete_game_seed": 310003,
+    "frozen_complete_game_sides": [
+      "CYAN",
+      "MAGENTA"
+    ],
+    "official_validator": "ACCEPTED"
+  },
+  "training_parity": [
+    {
+      "candidate": "A",
+      "optimizer_steps": 2,
+      "batch_size": 128,
+      "tensor_count": 23,
+      "weights_bitwise_identical": true,
+      "sampling_counts_identical": true,
+      "losses_identical": true
+    },
+    {
+      "candidate": "B",
+      "optimizer_steps": 2,
+      "batch_size": 128,
+      "tensor_count": 23,
+      "weights_bitwise_identical": true,
+      "sampling_counts_identical": true,
+      "losses_identical": true
+    },
+    {
+      "candidate": "C",
+      "optimizer_steps": 2,
+      "batch_size": 128,
+      "tensor_count": 23,
+      "weights_bitwise_identical": true,
+      "sampling_counts_identical": true,
+      "losses_identical": true
+    }
+  ],
+  "protected_sha256": {
+    "level-3/colony_one/__init__.py": "6e91a9c40b595b1b6116154365bb052590cd9d6df9ec6fdfc36cfcedcffb7e27",
+    "level-3/colony_one/action.py": "12ef52844501e36d6faf4975212db74c2977783a111b3d60063e28604a02930e",
+    "level-3/colony_one/baselines.py": "19c3126f1e5668df031917fef1a52fa7d0cc4b587fd026d99f6e4c2e794fabe8",
+    "level-3/colony_one/board.py": "a1b23455c22047db17f835c2fad2004754ecf9e5479b17afb1a9bce3281c8f5d",
+    "level-3/colony_one/constants.py": "ba4bcfe9d23ff16e6c9f4828da69945700e94dfd2069a0adc809719d7e73c0ad",
+    "level-3/colony_one/encoding.py": "42098cdbcc686269d1e897cfc7b6083390deb972098b7d5ab11cbc5b17310b58",
+    "level-3/colony_one/env.py": "0bef52825302c38d8c84e6ed02b0502ef1295ab50c1543d0bdda8936fc0044f5",
+    "level-3/colony_one/mcts.py": "1374b55952f08fcbe411307fd96ec62832d2712362b2b649a2307948ffbf355e",
+    "level-3/colony_one/onnx_runner.py": "1df1c257a42ae68b88f2b134b6618ab82dffb180a4576bbd40569d95fe376e08",
+    "level-3/colony_one/pieces.py": "71bcd84583ff2f22fd30d8d340da43385630f3f4872fb500ee36f6b57e6b3588",
+    "level-3/colony_one/renderer.py": "99321cab82df2594272cd32c8db1a8e246f7351a925ae136ee9367ee6a5c4fcc",
+    "level-3/colony_one/rules.py": "77ecc7877e8f82de4c1b7215ca141901778ee8e4e4fe333d5375fc1d59deaa66",
+    "level-3/colony_one/submission_check.py": "1970edac6bc4bf270b9942291b1a2b9b4fc10d2486fc362ea42f039e6ed3bc2a",
+    "level-3/colony_one/submission_policy.py": "0acd6824e388389d2cdfb4276a6dbcbe59eb6f776e7acc1dca10539543514616",
+    "level-3/play/model_vs_model.py": "f477d1470fb1d0e8f7e7e3b83c4644081c5b75232e1f40d2d5c38ede35e8b438",
+    "level-3/tools/validate_submission.py": "8b971adbe378c932e5c8afd218d012e83f84eda3b62bd682c498b813b7b7c28a",
+    "model.onnx": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+    "artifacts/champion_v0.onnx": "d8e41cf7bfe16dc1b9565a9ba50b3853bd9f3992eb9c2d1eff7bd367bc403817",
+    "artifacts/candidate_C.onnx": "a8886f552db6c6c795521e0d0b904333c8e851f969e820a9888df5fa52275c81"
+  },
+  "limits": "Regression coverage and short optimizer parity checks; no new tournament-strength claim. Historical reports have not been regenerated."
+}

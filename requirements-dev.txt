@@ -1,0 +1,3 @@
+-r level-3/training-requirements.txt
+pytest==9.1.1
+ruff==0.17.2

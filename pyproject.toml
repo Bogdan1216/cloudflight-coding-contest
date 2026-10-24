@@ -1,0 +1,18 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+include = ["/*.py", "/level-3/*.py", "/tests/*.py"]
+extend-exclude = ["tmp", "artifacts", ".venv", "tools", "level-3/colony_one", "level-3/tools", "level-3/play"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+# Legacy entry points add the supplied environment directory before engine imports.
+ignore = ["E402"]
+
+[tool.ruff.format]
+line-ending = "lf"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "level-3"]
+addopts = "-q"

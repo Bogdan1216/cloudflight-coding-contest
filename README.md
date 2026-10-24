@@ -95,6 +95,10 @@ public GitHub handle and GitHub `noreply` address.
 
 ## Validate locally
 
+Code layout, lecture principles applied, and regression checks are documented in
+[`CLEAN_CODE.md`](CLEAN_CODE.md). The official environment and current model bytes
+are preserved by the refactor.
+
 From the repository root on Windows:
 
 ```powershell
