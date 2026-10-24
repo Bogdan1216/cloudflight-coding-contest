@@ -76,6 +76,23 @@ The `level-3` directory contains the existing environment and training pipeline;
 its active scene is now Level 4. The original Level 3 scene and evaluation model
 are preserved separately.
 
+## Local replay files and publication privacy
+
+Tournament replay inputs stay outside Git. The replay tools read them from
+`COLONY_REPLAY_DIR`, or from the current user's `Downloads` directory when that
+variable is unset. For example, set your own input directory before running
+the pipeline:
+
+```powershell
+$env:COLONY_REPLAY_DIR = "D:\contest-replays"
+.\.venv\Scripts\python.exe replay_reconstruct.py
+```
+
+Host-specific paths in published reports have been normalized to repository
+paths. Historical source hashes identify the original experiment snapshots;
+model hashes still identify the unchanged ONNX bytes. Git authorship uses the
+public GitHub handle and GitHub `noreply` address.
+
 ## Validate locally
 
 From the repository root on Windows:

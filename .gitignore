@@ -4,6 +4,24 @@ wheel_download/
 __pycache__/
 *.pyc
 
+# Local credentials and private tooling configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+credentials.json
+secrets.json
+token.json
+/.aws/
+/.ssh/
+/.codex/
+/.private/
+/tools/prepare_public_repo.py
+
 # Generated training data, checkpoints and console output
 *.npz
 *.pt
