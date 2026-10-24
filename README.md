@@ -1,6 +1,12 @@
-# Cloudflight Coding Contest 2026 — COLONY: ONE
+# Cloudflight Coding Contest 2026 — AI Track: COLONY: ONE
 
-Policy-value model training and evaluation for Levels 3 and 4.
+My solution for the **Artificial Intelligence (AI) track of Cloudflight Coding
+Contest 2026**, by [Bogdan1216](https://github.com/Bogdan1216).
+
+The project develops policy-value game agents for Levels 3 and 4 using
+reinforcement learning, Monte Carlo Tree Search (MCTS), PyTorch and ONNX.
+The supplied contest environment in `level-3/` retains its original authorship
+and [license](level-3/LICENSE).
 
 ## Submission
 
